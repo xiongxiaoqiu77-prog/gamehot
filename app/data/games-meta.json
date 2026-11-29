@@ -17081,5 +17081,18 @@
     "store_url": "https://apps.apple.com/us/app/field-day/id6754967275?uo=4",
     "store": "appstore"
   },
-  "Melon Sandbox": null
+  "Melon Sandbox": null,
+  "Story of Seasons": {
+    "name": "STORY OF SEASONS: Grand Bazaar",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2508780/677824c9ff62d7a20678ff5583592c1d89de1b57/header.jpg?t=1780524524",
+    "description": "Searching for a peaceful farm life, a fresh mountain breeze, and your own market stall? Look no further than the friendly community of Zephyr Town! Here you’ll grow crops and raise animals, get to know the locals, and sell your wares at the town's bazaar to restore it to its former glory.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2508780/2884143d2e0489a79cb461aa9eb30aa7ae2d73ed/ss_2884143d2e0489a79cb461aa9eb30aa7ae2d73ed.600x338.jpg?t=1780524524",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2508780/f5c9ebb55f9b2c4c7e24cb67551362e05310fcb4/ss_f5c9ebb55f9b2c4c7e24cb67551362e05310fcb4.600x338.jpg?t=1780524524",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2508780/7e43d0c6a7f10e7acb1acde8d003aae8d50acb17/ss_7e43d0c6a7f10e7acb1acde8d003aae8d50acb17.600x338.jpg?t=1780524524",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2508780/0ab6eaaeb247adb7c3f908625e612e50b622405d/ss_0ab6eaaeb247adb7c3f908625e612e50b622405d.600x338.jpg?t=1780524524"
+    ],
+    "store_url": "https://store.steampowered.com/app/2508780",
+    "store": "steam"
+  }
 }
