@@ -17485,5 +17485,19 @@
     ],
     "store_url": "https://apps.apple.com/us/app/star-wars/id960108075?uo=4",
     "store": "appstore"
-  }
+  },
+  "Noor": {
+    "name": "Noor App - نور",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/71/4d/7c714d7b-03de-276e-eee9-995fed99d565/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "تطبيق نور هو بوابتك الرقمية لإدارة عداد الكهرباء ضمن مشروع نور للعدادات الذكية مسبقة الدفع.\n\nمن خلال التطبيق يمكنك تسجيل الدخول باستخدام رقم هاتفك وإضافة عداد واحد أو عدة عدادات إلى حسابك، ثم متابعة الاستهلاك والرصيد لكل عداد، والاطلاع على التقدير المتوقع للاستهلاك القادم.\n\nكما يتيح لك نور تعبئة رصيد العداد من خلال التطبيق، إدارة العدادات المرتبطة بحسابك، وتقديم الشكاوى والاستفسارات إلى خدمة الزبائن بطريقة مباشرة وسهلة.\n\nأهم الميزات:\n• تسجيل دخول باستخدام رقم الهاتف.\n• إدارة عدة عدادات من حساب واحد.\n• متابعة الاستهلاك والرصيد المتبقي.\n• تقدير الاستهلاك المتوقع للشهر القادم.\n• تعبئة الرصيد من التطبيق.\n• إضافة وإزالة العدادات.\n• تقديم الشكاوى والاستفسارات.\n• تجربة رقمية مبسطة لإدارة خدمة الكهرباء.\n\nنور – طريقة أسهل لمتابعة استهلاكك وإدارة رصيد عدادك.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/de/73/25de731a-8018-d50e-2d90-5784f89bf8b5/Apple_iPhone_16_Pro_Max_Screenshot_1__U00282_U0029.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/f1/97/19f197f1-ade5-a099-3ca4-d33c27f7b609/Apple_iPhone_16_Pro_Max_Screenshot_2__U00282_U0029.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2a/7c/cb/2a7ccb02-28a1-3d6f-5bef-800dd1c1c431/Apple_iPhone_16_Pro_Max_Screenshot_3__U00282_U0029.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/9d/40/4d9d400c-cc79-2719-64e8-d1400fe6e6cc/Apple_iPhone_16_Pro_Max_Screenshot_4__U00282_U0029.jpg/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/noor-app-%D9%86%D9%88%D8%B1/id6787681749?uo=4",
+    "store": "appstore"
+  },
+  "Heart and Harmony": null
 }
