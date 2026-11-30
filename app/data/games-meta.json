@@ -17418,5 +17418,32 @@
     ],
     "store_url": "https://apps.apple.com/us/app/trainimals/id6817789447?uo=4",
     "store": "appstore"
-  }
+  },
+  "BTS World": {
+    "name": "BTS WORLD Season 2",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/73/60/7a7360aa-d265-21fe-55f8-562758019aaa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Memories made with BTS create a special world called \"SOWOOZOO\" in a place beyond sight.\n\nHowever, one day, a \"Time Stealer\" who steals time appears and tries to ruin all these memories...\nLet’s turn back time to the starting point of BTS and protect all our memories against the Time Stealer’s intervention!\n\n▶ Member Room\nInteract with BTS anytime, anywhere! Communicate with the members in various themed lobbies for a more special experience.\n\n▶ Story \nRecall the hidden memories of BTS from within your heart.\n\n▶ Card\nOriginal photo cards capturing BTS’s special moments! Along with the memories held in each card, enjoy a journey full of excitement and emotion with the diverse abilities they bring.\n\n▶ SOWOOZOO\nUtilize the skills of the members contained in the photo cards to build the ultimate deck and start an emotional and thrilling journey against the Time Stealer.\n\n▶ BTS LAND\nA world filled with memories of BTS! Create a special space with the amazing memories of BTS that you cherish.\n\n▶ Friendz\nThe more you fill BTS LAND with friendz, the more BTS can grow.\n\n[Product Information and Terms of Use]\n- Additional charges apply when purchasing paid items.\n\n[Recommended Device Specifications]\niPhone X or later / iOS 12 or later\n\n[Smartphone App Access Permissions]\n- We request access permissions to provide the following services while using the app.\n\n[Optional Access Permissions]\n- Camera: Requests camera access to recognize QR codes for adding friends.\n\n[How to Revoke Access]\n- Settings > Privacy > Select the relevant access permission > Choose to grant or revoke access.\n\n[Terms and Conditions]\nhttps://takeonecompany.com/link/views/terms/ko/BPSVCTREWTWB \n\n[Privacy Policy] \nhttps://takeonecompany.com/link/views/terms/ko/BPRIVTGGMYIFH \n\n© 2024. BIGHIT MUSIC / HYBE & TakeOne Company. All Rights Reserved.\n\n- Developer's contact information: \n5th, 6th, 7th, 9th floor, 327 Bongeunsa-ro, Gangnam-gu, Seoul, Republic of Korea",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/78/70/e17870c6-8381-4d05-ea36-8329718256bb/BTSW2_ios_memberroom.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/7e/72/5c7e722a-137d-1941-fd0d-1bd41e519709/BTSW2_ios_story.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/b6/f6/f6b6f677-768a-0045-4589-0e851c10906d/BTSW2_ios_card.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/0b/85/b90b8580-6798-ffc2-eaf4-9a237b12a4f3/BTSW2_ios_sowoozoo.png/392x696bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/bts-world-season-2/id6446383582?uo=4",
+    "store": "appstore"
+  },
+  "Halo 4": {
+    "name": "Halo 4",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1064273/header.jpg?t=1634239399",
+    "description": "Witness the Master Chief’s triumphant return to battle an ancient evil bent on vengeance and annihilation. Shipwrecked on a mysterious world, faced with new enemies and deadly technology, the universe will never be the same.*",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1064273/ss_ca9c5057b4d0e8727b502ce2576d2e03367fc8e3.600x338.jpg?t=1634239399",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1064273/ss_69748afc1fcdfb42e48fcf791504331ddf04cbde.600x338.jpg?t=1634239399",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1064273/ss_802b1857069f6a624db440d0c39c65a06a344f8e.600x338.jpg?t=1634239399",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1064273/ss_b4e501ed7659ff775c1a672c707b5bd80adcf95d.600x338.jpg?t=1634239399"
+    ],
+    "store_url": "https://store.steampowered.com/app/1064273",
+    "store": "steam"
+  },
+  "The Witcher 3: Wild Hunt remaster": null
 }
