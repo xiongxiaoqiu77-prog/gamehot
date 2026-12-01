@@ -17538,5 +17538,31 @@
     ],
     "store_url": "https://apps.apple.com/us/app/best-fiends-match-3-puzzles/id868013618?uo=4",
     "store": "appstore"
+  },
+  "Another Door": {
+    "name": "Another Door",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2786760/a4dc41a64b94e893f81859e19e1b210c79d5ffc9/header.jpg?t=1795098697",
+    "description": "Another Door is a multiplayer, turn-based roguelike with monsters, despair, risk and betrayal. Hide your intentions, bluff to survive and bet on your luck. Will you back out, or venture through Another Door?",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2786760/e5cd6258360ca302ff39760633f65810bdfec9c5/ss_e5cd6258360ca302ff39760633f65810bdfec9c5.600x338.jpg?t=1795098697",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2786760/5701c06104109a76426ae7b4bf877d1f9d56c35b/ss_5701c06104109a76426ae7b4bf877d1f9d56c35b.600x338.jpg?t=1795098697",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2786760/2f2bdb65f38d9078c5b0e3747f7f27dddffd9672/ss_2f2bdb65f38d9078c5b0e3747f7f27dddffd9672.600x338.jpg?t=1795098697",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2786760/01ee96888fa37783ca7a1daf96b68f0bd48e00c3/ss_01ee96888fa37783ca7a1daf96b68f0bd48e00c3.600x338.jpg?t=1795098697"
+    ],
+    "store_url": "https://store.steampowered.com/app/2786760",
+    "store": "steam"
+  },
+  "Dumpster Gang": {
+    "name": "Dumpster Gang",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/ce7686f0081f5fd8a4d4a66e28ef473884cd504b/header_alt_assets_0.jpg?t=1796039923",
+    "description": "Play as a gang of mischievous raccoons in this chaotic co-op sandbox for 1-4 players. Complete ridiculous missions, steal everything you can carry, and outsmart a relentless Exterminator determined to throw your gang behind bars.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/78f2469a13d077c3cb200e0d4b4a84faa2d5c2bb/ss_78f2469a13d077c3cb200e0d4b4a84faa2d5c2bb.600x338.jpg?t=1796039923",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/de523918832d9cf1d42ee0c0162f63c4aac3d6b7/ss_de523918832d9cf1d42ee0c0162f63c4aac3d6b7.600x338.jpg?t=1796039923",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/027635822dfa792d4bf143a1b629d72dad0495be/ss_027635822dfa792d4bf143a1b629d72dad0495be.600x338.jpg?t=1796039923",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/a839a46ea3155b227c51badc9e88a65f346b8aa5/ss_a839a46ea3155b227c51badc9e88a65f346b8aa5.600x338.jpg?t=1796039923"
+    ],
+    "store_url": "https://store.steampowered.com/app/2870790",
+    "store": "steam"
   }
 }
