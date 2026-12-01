@@ -17499,5 +17499,31 @@
     "store_url": "https://apps.apple.com/us/app/noor-app-%D9%86%D9%88%D8%B1/id6787681749?uo=4",
     "store": "appstore"
   },
-  "Heart and Harmony": null
+  "Heart and Harmony": null,
+  "Gears 5": {
+    "name": "Gears 5",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1097840/header.jpg?t=1780003997",
+    "description": "From one of gaming’s most acclaimed sagas, Gears is bigger than ever. With all-out war descending, Kait Diaz breaks away to uncover her connection to the enemy and discovers the true danger to Sera – herself.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1097840/ss_7f5ef63810c77809b65c19734ba66ea56cf15ee2.600x338.jpg?t=1780003997",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1097840/ss_9429a77bad31287dc7c68a6925eb893eeee65f5e.600x338.jpg?t=1780003997",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1097840/ss_4869da09b43f0a38ee69e36c76e9a88d5641f03a.600x338.jpg?t=1780003997",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1097840/ss_fedf48da899ad212d37b0ff7c908d9e93328b13a.600x338.jpg?t=1780003997"
+    ],
+    "store_url": "https://store.steampowered.com/app/1097840",
+    "store": "steam"
+  },
+  "Helldivers": {
+    "name": "War Monitor for Helldivers 2",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/61/47/01614786-2cd6-1293-969b-2ae8bffd2f1b/AppIcon-1x_U007epad-0-1-0-0-85-220-0.png/512x512bb.jpg",
+    "description": "Stay ahead in the intergalactic battle for democracy with the War Monitor for Helldivers 2 companion app, now featuring the addictive Stratagem Hero mini-game! Get real-time updates on the ongoing war, track planet statuses and liberation levels, and view the current Major Order all at your fingertips. Challenge your Stratagem skills and climb the ranks on the Game Center leaderboards. Enhance your Helldivers 2 experience with strategic insights and up-to-the-minute information, ensuring you're always ready for your next mission. Download the Helldivers Companion app War Monitor and do your part!\n\nFeatures:\n\n- Completely FREE with NO ADS! \n- Live updates on the Helldivers 2 intergalactic war\n- Planet status and Major Order monitoring, view history of liberation, defense and player count with beautiful charts!\n- GALAXY MAP! Plan and strategise your next moves, featuring supply lines!\n- SUPER STORE ROTATION! Check the currently available items in the Super Store\n- Armours Weapons, Stratagems and Boosters glossary to check the stats for all the equipment you might need out on the field!\n- View details for each planet showing the current weather/environmental effects, statistics such as total Terminids squished and more \n- News and status updates, with notifications for live updates\n- Check the current major order, and view the current progress\n- Track the location of the DEMOCRACY SPACE STATION and view active effects \n- Widgets! Display current war stats right on your home screen! \n- The exciting STRATAGEM HERO mini-game, with high scores synced between Apple Watch and iPhone! (Now with sounds and custom loadouts!)\n- Leaderboard rankings and Game Center integration for competitive play\n\nPlus, get War Monitor on Apple Watch! Check the status of the war at a glance, and feel like a true Helldiver practicing stratagems right on your wrist!\n\nPlease note this is a continuous work in progress and might be prone to some pesky terminids!\n\nDeveloped by James Poole.\n\nDisclaimer: This app is independently created and is not officially affiliated with Arrowhead Game Studios or Sony. All game content and trademarks are the property of their respective owners.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/10/7c/f0107c6a-0382-878e-7250-30d45e0e4883/392bf094-1c94-496e-a9b9-a3e589563987_Home.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/17/08/8d170867-88ee-e939-209d-3527b287d4d8/069105a6-b637-43a2-bd6e-d9e7be506062_Stratagem.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/9a/9c/f29a9c1e-72f8-90e0-50b6-3a07c70e967c/3050a15b-1823-4799-9c51-c4f16ef41856_Widgets.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/02/f1/3402f1ae-2e5a-efda-1558-5dd5a6d5bc18/23b0fb51-499a-4fb5-9863-40dad4e632a9_Major_Order.png/392x696bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/war-monitor-for-helldivers-2/id6479404407?uo=4",
+    "store": "appstore"
+  }
 }
