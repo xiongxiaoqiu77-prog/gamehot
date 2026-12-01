@@ -17564,5 +17564,58 @@
     ],
     "store_url": "https://store.steampowered.com/app/2870790",
     "store": "steam"
+  },
+  "Star Wars Eclipse": {
+    "name": "Star Wars",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/15/e0/1915e09c-1242-10f0-295b-b30d2e8ecbb6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "The Star Wars app is your official mobile connection to a galaxy far, far away.\nWith a dynamic interface, the Star Wars app immerses you in breaking news, rich media, social updates, special events, and interactive features. Here’s where the fun begins:\n\n-Get instant notifications on big announcements, including trailer releases and movie news\n-Theme your app with Light Side, Dark Side, or Droid interfaces, each containing different designs, sounds, and animations\n-Take and share a Star Wars “selfie” in various iconic costumes and settings, including Jedi, Princess Leia (with hair buns), Han Solo’s carbon freeze, and more\n-Get Star Wars-themed weather and five-day forecasts, featuring in-universe planets and locales\n-Play classic sound clips and sound effects from your favorite Star Wars characters, creatures, weapons, vehicles, and scenes\n-Watch official Star Wars videos, including movie trailers, The Star Wars Show, behind-the-scenes featurettes, and more\n-Read official Star Wars news and blogs from StarWars.com, including creator interviews, and more\n-Share emojis, animated GIFs, and stickers with your friends and family\n\nNOTE: For the best experience, we recommend using this app on an iPhone 5 or higher running iOS 9.0 and above. Headphones are suggested, especially for Force Trainer. Use Wi-Fi if experiencing connection or loading difficulties.\nThis app contains advertising messages as well as advertising for The Walt Disney Family of Companies.\nPrivacy Policy – http://disneyprivacycenter.com\nTerms of Use – http://disneytermsofuse.com\nYour California Privacy Rights – https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/your-california-privacy-rights/\nDo Not Sell My Information – https://privacy.thewaltdisneycompany.com/en/dnsmi\nLEGAL DISCLAIMER: Before you download this experience, please consider that this app contains social media links and content, registration to create or sign in using a Star Wars ID account, and push notifications to let you know when we have updates like breaking news, additional content or new features.\nPlease note that this is an English language app with limited features available in local languages. Some versions include regional social feeds.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/95/07/df/9507df80-73ef-f81a-f546-c23a2e704e31/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/64/79/64/647964ee-05d4-4bba-8de6-197e9de24428/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/e4/da/4e/e4da4e65-3035-c29c-5450-8f93b2a511bc/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/01/10/ce/0110cef3-d0cd-ea1a-fe83-7840800547c2/pr_source.jpg/392x696bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/star-wars/id960108075?uo=4",
+    "store": "appstore"
+  },
+  "Spellcasters Chronicles": null,
+  "EVE Vanguard": {
+    "name": "EVE Vanguard",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1872800/863039483c8c0a0394733374bdbb91f169439b91/header.jpg?t=1794577254",
+    "description": "EVE Vanguard is an extraction-adventure FPS set on the ruthless planets of New Eden. Raid crash sites, assault forward bases and seize exotic tech before colossal Nemesis Drones hunt you down. Every mission is a race against time. Every extraction shapes a larger war. This is only the beginning.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1872800/c618fbda7f81ca37f48e4d679e3891b26eb9f4d2/ss_c618fbda7f81ca37f48e4d679e3891b26eb9f4d2.600x338.jpg?t=1794577254",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1872800/84aae39dfab046c1d00d3b5f9e14a7c532e38987/ss_84aae39dfab046c1d00d3b5f9e14a7c532e38987.600x338.jpg?t=1794577254",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1872800/b3af05fea585e65513cda84ad9e02f2518fb6e6e/ss_b3af05fea585e65513cda84ad9e02f2518fb6e6e.600x338.jpg?t=1794577254",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1872800/800bf71fd3e653d2a7dff3eb46e3e8cceab9b05b/ss_800bf71fd3e653d2a7dff3eb46e3e8cceab9b05b.600x338.jpg?t=1794577254"
+    ],
+    "store_url": "https://store.steampowered.com/app/1872800",
+    "store": "steam"
+  },
+  "Wardens of Avalon": {
+    "name": "Wardens of Avalon",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2409660/5b1a7f8eceba825f0344a5e1a016f5c00475cc20/header.jpg?t=1793023531",
+    "description": "Restore the former glory of a corrupt Camelot in Wardens of Avalon, an Action RPG set in a Dark Arthurian world. As a new member of the Twilight Knights, establish your fiefdom, explore, craft and gear up for thrilling adventures against the fallen Knights of the Round Table, alone or with friends.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2409660/2ee013a5eabfcfa0c53a6f96139309556aeacc73/ss_2ee013a5eabfcfa0c53a6f96139309556aeacc73.600x338.jpg?t=1793023531",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2409660/fe0ee66599e74d9e9802985cb521508cb74239ae/ss_fe0ee66599e74d9e9802985cb521508cb74239ae.600x338.jpg?t=1793023531",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2409660/1d280af7fc7cd1d24c18bab1062b78ebb47b5fa5/ss_1d280af7fc7cd1d24c18bab1062b78ebb47b5fa5.600x338.jpg?t=1793023531",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2409660/369e51a2b0e0974e3ee73275fa846157cd305834/ss_369e51a2b0e0974e3ee73275fa846157cd305834.600x338.jpg?t=1793023531"
+    ],
+    "store_url": "https://store.steampowered.com/app/2409660",
+    "store": "steam"
+  },
+  "Endless Space": {
+    "name": "Endless Space Drift",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/fc/44/2e/fc442e98-6365-a172-811e-dda3f8189940/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    "description": "How about having an endless experience in the depths of space with magnificent spaceships? Choose your ship and try to pass the challenging tracks without hitting any obstacles. Use boosters and don't forget to collect extra points. Different experiences will be waiting for you in each episode. Different ships will be waiting for you in the game store. You can also make your job easier by purchasing boosters. Discover your talent, you can always do better. Hold the records!\n\nFOR ALL YOUR QUESTIONS AND COMMENTS:\nwww.bommogames.com\nsupport@bommogames.com\nbommogames@gmail.com\n\n\n\nOUR SOCIAL MEDIA ACCOUNTS:\nwww.facebook.com/bommogames\nwww.instagram.com/bommogames\nwww.twitter.com/bommogames",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/d0/a4/1a/d0a41a4a-50fd-807e-2989-ee47b58d471b/283329e6-fa80-4853-b78d-49414c671662_3.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/c1/ea/a6/c1eaa671-9252-f15f-1b0a-afd10ce76b4a/3656294a-9cd6-4137-b578-3c71dd3ccd35_1.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/c9/8e/0d/c98e0d5e-031d-8929-8d1a-59ec095e18e8/1cdba5bf-e002-49e5-bb1b-59b739157fa2_5.jpg/406x228bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/34/fe/c9/34fec9b7-cf7b-336d-fa20-89f932036ec0/cc681328-04c3-49ce-8ad2-ab06a81e7d8d_2.jpg/406x228bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/endless-space-drift/id6471442371?uo=4",
+    "store": "appstore"
   }
 }
