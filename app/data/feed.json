@@ -1,590 +1,321 @@
 {
-  "updated": "2026-12-01",
-  "generated_at": "2026-12-01T07:01:31.147436",
+  "updated": "2026-12-02",
+  "generated_at": "2026-12-02T07:01:19.475434",
   "articles": [
     {
-      "id": "2814e059ff",
-      "title": "为什么Riot希望你放下Teamfight Tactics",
-      "summary": "文章拆解Teamfight Tactics如何刻意降低FOMO，让玩家离开时仍感到舒适，并安排可预期的回归节奏。对休闲手游的留存、回归与LiveOps节奏设计有参考价值。",
-      "url": "https://www.deconstructoroffun.com/blog/why-riot-wants-you-to-put-teamfight-tactics-down",
-      "source": "Deconstructor of Fun",
+      "id": "e030cf3718",
+      "title": "当快速转化给广告算法错误信号时",
+      "summary": "文章通过快速小额付费与延迟大额付费玩家对比，说明广告算法若过度依赖早期转化会误判高质量用户。对休闲手游用户获取、ROAS与LTV优化有参考。",
+      "url": "https://www.pocketgamer.biz/when-fast-conversions-give-ad-algorithms-the-wrong-signals/",
+      "source": "Pocket Gamer Biz",
       "category": "深度拆解",
-      "score": 7,
-      "published_at": "2026-11-30T08:45:54",
-      "games": [
-        {
-          "name": "Teamfight Tactics",
-          "desc": "Riot的自走棋/自动战斗游戏，围绕周期性离开与回归设计，并已推出独立客户端和移动端。"
-        },
-        {
-          "name": "League of Legends",
-          "desc": "Riot的MOBA，TFT诞生于其客户端并共享角色，新客户端仍保留跳转入口。"
-        },
-        {
-          "name": "GTA",
-          "desc": "开放世界犯罪游戏系列，文中作为玩家暂时离开TFT后可转去玩的例子提及。"
-        },
-        {
-          "name": "Fire Emblem",
-          "desc": "战术角色扮演游戏系列，文中同为玩家可暂时转去玩的例子。"
-        }
-      ]
+      "score": 8,
+      "published_at": "2026-12-01T14:00:00",
+      "games": []
     },
     {
-      "id": "9678d883ca",
-      "title": "Supercell负责人Ilkka Paananen谈AI、爆款制造、社区反弹与重新看待失败",
-      "summary": "Ilkka Paananen分享Supercell对AI、爆款概率、社区反弹和失败项目的思考，强调少而精的游戏策略。对手游发行、创意管理和LiveOps团队有参考价值。",
-      "url": "https://mobilegamer.biz/supercell-boss-ilkka-paananen-on-ai-hitmaking-community-backlash-and-thinking-differently-about-failures/",
+      "id": "f600639ca9",
+      "title": "Voodoo和Hungry Studio推出自有广告产品",
+      "summary": "Voodoo与Hungry Studio效仿Miniclip，面向更广泛业务推出广告技术产品。反映休闲手游发行商将广告能力产品化，对变现策略有参考。",
+      "url": "https://mobilegamer.biz/voodoo-and-hungry-studio-have-launched-their-own-ad-products/",
       "source": "Mobile Gamer Biz",
       "category": "行业资讯",
       "score": 7,
-      "published_at": "2026-11-30T13:09:37",
+      "published_at": "2026-12-01T10:38:40",
       "games": [
         {
-          "name": "Boom Beach",
-          "desc": "Supercell的策略手游，文中列为早期遭遇内部反对但后来成为爆款的例子。"
-        },
-        {
-          "name": "Clash Royale",
-          "desc": "Supercell的实时卡牌对战手游，同样被列为后来大热的争议新作。"
-        },
-        {
-          "name": "Brawl Stars",
-          "desc": "Supercell的多人竞技手游，推出时也因做法不同而遭遇内部反对。"
+          "name": "Block Blast",
+          "desc": "休闲益智方块消除手游，为Hungry Studio旗舰产品，文章称其2025年12月达7000万DAU和3亿MAU。"
         }
       ]
     },
     {
-      "id": "f9f695c411",
-      "title": "Monster Hunter Outlanders首月收入2000万美元",
-      "summary": "TiMi Studio Group的Monster Hunter Outlanders在iOS和Android首月净玩家支出达2000万美元。可作为动作手游新品首月变现表现的参考数据。",
-      "url": "https://www.pocketgamer.biz/monster-hunter-outlanders-makes-20m-in-first-month/",
+      "id": "9ce6fb4de9",
+      "title": "Helix在Voodoo运营三年后向手游发行商开放广告网络",
+      "summary": "Voodoo旗下Helix作为独立实体向所有手游发行商开放，实施统一规则并隔离Voodoo工作室数据。对休闲手游广告变现与中介选择有参考。",
+      "url": "https://www.pocketgamer.biz/helix-opens-ad-network-to-mobile-game-publishers-after-three-years-at-voodoo/",
       "source": "Pocket Gamer Biz",
       "category": "行业资讯",
-      "score": 6,
-      "published_at": "2026-11-30T15:35:00",
-      "games": [
-        {
-          "name": "Monster Hunter Outlanders",
-          "desc": "Capcom与TiMi的移动独占动作狩猎游戏，首月净收入2000万美元，含抽卡与武器/怪物素材循环。"
-        },
-        {
-          "name": "Monster Hunter Now",
-          "desc": "Scopely Explore的Monster Hunter手游，文中作为日本支出占比65%的对比对象。"
-        }
-      ]
+      "score": 7,
+      "published_at": "2026-12-01T15:55:00",
+      "games": []
     },
     {
-      "id": "f1694e49ef",
-      "title": "Hot Five：Monopoly Go收入突破80亿美元、Tencent利润下降11%、GTA 6如何影响手游",
-      "summary": "汇总一周手游大事，包括Monopoly Go累计收入超80亿美元、Tencent财报变化及GTA 6对手游的潜在影响。可作为休闲手游市场动态和周报参考。",
-      "url": "https://www.pocketgamer.biz/hot-five-monopoly-go-surpasses-8bn-tencents-earnings-fall-11-and-how-gta-6-is-impacting-mobile/",
+      "id": "f926dc543b",
+      "title": "为什么在TikTok上更响亮的广告并不总能胜出",
+      "summary": "AdQuantum创意负责人分析TikTok广告中“越响越好”的误区。对休闲手游买量与广告创意优化有参考，但非游戏设计拆解。",
+      "url": "https://www.pocketgamer.biz/why-louder-ads-dont-always-win-on-tiktok-6154878/",
       "source": "Pocket Gamer Biz",
       "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-01T15:50:00",
+      "games": []
+    },
+    {
+      "id": "f8b0dc2e0e",
+      "title": "Niko Partners：预计2026年亚洲与MENA玩家支出增长4.5%至928亿美元",
+      "summary": "报告预测亚洲与MENA游戏市场2026年玩家支出达928亿美元，同比增长4.5%，玩家数达17.6亿。为出海和休闲手游从业者提供区域市场增长参考。",
+      "url": "https://www.gamesindustry.biz/niko-partners-asia-and-mena-player-spending-forecast-to-grow-45-to-928bn-in-2026",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
       "score": 6,
-      "published_at": "2026-11-30T12:31:00",
+      "published_at": "2026-12-01T15:12:30",
       "games": [
         {
-          "name": "Honor of Kings",
-          "desc": "Tencent的MOBA手游，10月继续位居手游收入榜首。"
-        },
-        {
-          "name": "Monopoly Go",
-          "desc": "Scopely的大富翁主题手游，累计玩家支出突破80亿美元。"
-        },
-        {
-          "name": "Melon Sandbox",
-          "desc": "沙盒创作游戏，文中提到其2026年创作者支付额达137万美元。"
-        },
-        {
-          "name": "GTA 6",
-          "desc": "Rockstar的开放世界犯罪游戏，主机发售日使美国手游支出降至年内最低。"
-        },
-        {
-          "name": "GTA: Vice City - Definitive",
-          "desc": "GTA手游中的Definitive版，在GTA 6发售周以超110万安装成为GTA手游下载最多。"
-        },
-        {
-          "name": "Top Lords",
-          "desc": "10月手游榜单标题中被称“起飞”的手游，正文未展开其类型与特点。"
+          "name": "Grand Theft Auto 6",
+          "desc": "开放世界动作冒险游戏，是《GTA》系列新作，文章称其PC/主机上线将推动玩家支出增长。"
         }
       ]
     },
     {
-      "id": "da68c3c9cf",
-      "title": "Rockstar 员工谈工会承认投票未通过后的看法",
-      "summary": "报道 Rockstar 员工在工会承认投票未通过后的表态，部分投反对票者不满 IWGB 的声明。属于游戏公司劳工与组织动态，对休闲游戏设计、运营和变现无直接参考价值。",
-      "url": "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides",
+      "id": "7490fd6628",
+      "title": "社交游戏增长正从获客转向用户参与",
+      "summary": "文章指出社交游戏增长策略正从买量获客转向用户参与和留存。对休闲游戏而言，这意味着 LiveOps、社群和长期 engagement 的重要性上升，但摘要未提供具体数据或案例。",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbmp5YkYwaUZNSzlDd1JRWUlLazlSNTI4bHVWUjc3VUZ4VXp5Z1BFcHVnNlRfUlhlQ0tpdWR0OVB3elJOUVlndGtxWGExRFlPd0VGWDhrMk9GYW1DYjgxd2VkOVNISzAzQ1Z6QkhwSmIxclhwVW81anh6eEdXX1dZSGlxRG5Pdw?oc=5",
+      "source": "Google News",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-01T12:31:54",
+      "games": []
+    },
+    {
+      "id": "2fdf70bc26",
+      "title": "Blizzard 成立专门团队管理老游戏",
+      "summary": "Blizzard 成立专门团队管理旗下老旧游戏，显示其开始系统化维护历史产品与 IP。该团队的具体职责和运营方式仍有待披露，对休闲手游从业者直接参考有限，但可观察大厂老产品长线维护思路。",
+      "url": "https://www.gamedeveloper.com/production/blizzard-establishes-a-team-dedicated-to-managing-older-titles",
       "source": "Game Developer",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-11-30T16:55:06",
+      "published_at": "2026-12-01T20:15:00",
       "games": [
         {
-          "name": "Grand Theft Auto VI",
-          "desc": "Rockstar Games 的开放世界动作冒险系列新作，文章提到其在工会投票同周发布。"
-        }
-      ]
-    },
-    {
-      "id": "b0919c489a",
-      "title": "Build a Rocket Boy 据称因 MindsEye 失败起诉 YouTuber 索赔近 2 亿美元",
-      "summary": "报道 Build a Rocket Boy 据称起诉一名英国 YouTuber，索赔近 2 亿美元（1.5 亿英镑），管理层希望借诉讼偿还债权人。属于公司法律与行业动态，对休闲游戏从业者仅有一般行业参考。",
-      "url": "https://www.gamesindustry.biz/build-a-rocket-boy-allegedly-sues-youtuber-for-nearly-200-million-over-mindseyes-failure",
-      "source": "GamesIndustry.biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-11-30T20:53:30",
-      "games": [
-        {
-          "name": "MindsEye",
-          "desc": "Build a Rocket Boy 开发的游戏，文章围绕其失败及后续诉讼与债务追偿展开。"
-        }
-      ]
-    },
-    {
-      "id": "3c933921ee",
-      "title": "英国游戏媒体品牌 GameCentral 运营 23 年后关闭",
-      "summary": "Metro 关闭旗下游戏版块 GameCentral，结束 23 年运营。属于游戏媒体行业变动，与休闲游戏设计、运营和变现无直接关系。",
-      "url": "https://www.gamesindustry.biz/metros-gamecentral-shuts-down-after-23-years",
-      "source": "GamesIndustry.biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-11-30T14:49:40",
-      "games": [
-        {
-          "name": "Grand Theft Auto 6",
-          "desc": "Rockstar 的开放世界动作冒险系列作品，文章提到 GameCentral 最后一期 Games Inbox 聚焦其发售。"
-        }
-      ]
-    },
-    {
-      "id": "acfe0fe362",
-      "title": "Level Up Interactive 与 TechTown 推出叙利亚首个 Game Jam，奖金 1 万美元",
-      "summary": "大马士革 TechTown 联合 Level Up Interactive、Evolite Studio 举办为期四天的 ChamJam，围绕叙利亚主题创作可玩游戏，奖金 1 万美元。属于区域游戏生态活动资讯，对休闲游戏分析参考有限。",
-      "url": "https://www.pocketgamer.biz/level-up-interactive-and-techtown-launch-syrias-first-game-jam-with-10000-in-prizes/",
-      "source": "Pocket Gamer Biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-11-30T10:40:00",
-      "games": [
-        {
-          "name": "Noor",
-          "desc": "Evolite Studio 正在开发的下一款游戏，相关链接提到其获得 30 万美元以加速开发。"
-        }
-      ]
-    },
-    {
-      "id": "83e30604c5",
-      "title": "通过区域报告了解全球顶尖游戏产业中心的关键洞察",
-      "summary": "PocketGamer.biz 与 Xsolla 发布多份区域游戏产业中心报告，覆盖全球主要游戏枢纽。属于行业数据与报告推广，可作为市场背景参考，但并非休闲游戏深度分析。",
-      "url": "https://www.pocketgamer.biz/get-key-insights-on-the-worlds-top-games-industry-hubs-with-our-region-reports/",
-      "source": "Pocket Gamer Biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-11-30T10:00:00",
-      "games": []
-    },
-    {
-      "id": "917535348d",
-      "title": "Pocket Gamer Awards 2027 将在伦敦现场揭晓获奖者",
-      "summary": "第 13 届 Pocket Gamer Awards 2027 已开放公众投票，颁奖典礼将于 1 月 19 日在伦敦 Barbican Cinema 1 举行。属于手游行业奖项活动宣传，对休闲游戏从业者了解行业曝光机会有一定参考。",
-      "url": "https://www.pocketgamer.biz/6438542/",
-      "source": "Pocket Gamer Biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-11-30T09:30:00",
-      "games": [
-        {
-          "name": "Heart and Harmony",
-          "desc": "一款吟游诗人神秘 RPG，相关链接称其赢得 PGC Montreal 2026 的 Big Indie Pitch。"
-        }
-      ]
-    },
-    {
-      "id": "cc94797e63",
-      "title": "GTA 6 发售首周占美国 PS5 和全球 Xbox Series 总游玩时长超 40%",
-      "summary": "GTA 6 发售首周在美国 PS5 与全球 Xbox Series 总游玩时长中占比超过 40%，显示头部大作对平台时长的虹吸效应。对手游和休闲品类从业者而言，可作为观察用户时间竞争与档期风险的参照。",
-      "url": "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week",
-      "source": "GamesIndustry.biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-11-30T18:35:30",
-      "games": [
-        {
-          "name": "Grand Theft Auto 6",
-          "desc": "Rockstar开放世界大作，发售首周占美国PS5和全球Xbox Series总游玩时长40%以上。"
+          "name": "Warcraft",
+          "desc": "暴雪基础性的奇幻游戏系列，文章将其列为需要专门团队维护的 legacy 游戏之一。"
         },
         {
-          "name": "Fortnite",
-          "desc": "在GTA 6发售首周两大平台游玩时长榜均排名第二的多人游戏。"
+          "name": "StarCraft",
+          "desc": "暴雪经典科幻即时战略游戏，文章将其列为 legacy 游戏之一。"
         },
         {
-          "name": "Call of Duty",
-          "desc": "在GTA 6发售首周美国PS5榜排名第三、Xbox Series榜排名第四的射击游戏。"
+          "name": "Diablo",
+          "desc": "暴雪经典动作角色扮演游戏系列，文章将其列为 legacy 游戏之一。"
         },
         {
-          "name": "Roblox",
-          "desc": "在GTA 6发售首周美国PS5榜排名第四、Xbox Series榜排名第三的平台/游戏。"
-        },
-        {
-          "name": "GTA 5",
-          "desc": "在GTA 6发售首周两大平台游玩时长榜均排名第五的游戏。"
-        },
-        {
-          "name": "GTA 5 Enhanced",
-          "desc": "GTA 5的增强版，在GTA 6尚未登陆PC时于美国Steam周活榜从第41升至第15。"
-        },
-        {
-          "name": "Counter-Strike 2",
-          "desc": "GTA 6缺席PC时美国Steam周活榜排名第一的射击游戏。"
-        },
-        {
-          "name": "Deadlock",
-          "desc": "美国Steam周活榜排名第二的游戏。"
-        },
-        {
-          "name": "Slay the Spire 2",
-          "desc": "美国Steam周活榜排名第三的游戏。"
-        }
-      ]
-    },
-    {
-      "id": "8e73ea495b",
-      "title": "Mark Darrah：EA 收购 BioWare 是为打造「World of Warcraft 杀手」，Mass Effect 与 Dragon Age 团队只是附赠",
-      "summary": "前 BioWare 制作人 Mark Darrah 称 EA 收购 BioWare 主要目的是打造「World of Warcraft 杀手」，Mass Effect 和 Dragon Age 团队只是附带收获。该文提供大型游戏公司并购史视角，但与休闲手游设计关联较弱。",
-      "url": "https://gameworldobserver.com/2026/11/30/mark-darrah-ea-acquired-bioware-for-the-sake-of-a-world-of-warcraft-killer-with-the-mass-effect-and-dragon-age-teams-coming-along-as-a-bonus",
-      "source": "Game World Observer",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-11-30T12:02:26",
-      "games": [
-        {
-          "name": "Star Wars: The Old Republic",
-          "desc": "BioWare Austin开发的MMO，EA曾希望其成为能复制《魔兽世界》成功的产品。"
+          "name": "Heroes of the Storm",
+          "desc": "暴雪多人在线竞技游戏，文章提到其回归可玩并被纳入 legacy 游戏维护范围。"
         },
         {
           "name": "World of Warcraft",
-          "desc": "当时著名的MMO，EA收购BioWare时想打造能与其匹敌的“魔兽世界杀手”。"
+          "desc": "暴雪长期运营的大型多人在线角色扮演游戏，文章通过前执行制作人身份提及。"
         },
         {
-          "name": "Dragon Age",
-          "desc": "BioWare著名的单人RPG，随BioWare被EA收购而被视为附带资产。"
-        },
-        {
-          "name": "Mass Effect",
-          "desc": "BioWare著名的单人RPG，随BioWare被EA收购而被视为附带资产。"
+          "name": "World of Warcraft: Forever",
+          "desc": "《魔兽世界》的平行宇宙版本，文章称其作为老牌 MMORPG 的新演绎取得巨大成功。"
         }
       ]
     },
     {
-      "id": "9868c688bc",
-      "title": "Rayman Legends Retold 将为未来 Rayman 项目奠定新基础",
-      "summary": "Ubisoft 称重制 Rayman Legends 旨在为未来 Rayman 项目建立新基础。对休闲游戏从业者而言，可观察经典休闲 IP 的重制与续作布局，但与手游/三消直接关联弱。",
-      "url": "https://www.gamesindustry.biz/rayman-legends-retold-will-set-up-new-foundations-for-future-rayman-projects",
-      "source": "GamesIndustry.biz",
+      "id": "1c1f062ad5",
+      "title": "Playstack 的 Harvey Elliott 将在 PGC London 演讲",
+      "summary": "发行《Balatro》《Abiotic Factor》的英国发行商 Playstack 首席执行官 Harvey Elliott 将于 1 月出席 PGC London 并演讲，其同时担任 UKIE 主席。属于手游发行与行业活动资讯，可供关注独立爆款发行策略的从业者跟踪。",
+      "url": "https://www.pocketgamer.biz/playstacks-harvey-elliott-to-speak-at-pgc-london/",
+      "source": "Pocket Gamer Biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-11-30T13:10:10",
+      "published_at": "2026-12-01T15:45:00",
       "games": [
         {
-          "name": "Rayman Legends Retold",
-          "desc": "2013年《Rayman Legends》的重制版，保留原版平台跳跃手感并加入2.5D新关卡，同时为未来Rayman项目奠定基础。"
+          "name": "Balatro",
+          "desc": "文章称其为 Playstack 发行的热门作品之一，未展开说明具体类型或特点。"
         },
         {
-          "name": "Rayman Legends",
-          "desc": "2013年推出的2.5D平台跳跃游戏，以风格化视觉和核心操作手感著称，也是最后一部主线Rayman作品。"
-        },
-        {
-          "name": "Rayman Origins",
-          "desc": "Rayman系列的2D平台游戏，文中提到其与《Rayman Legends》由同一批开发者参与制作。"
-        },
-        {
-          "name": "The Last of Us",
-          "desc": "索尼第一方的高视觉保真游戏，2013年发售，2014年推出重制版，并于2022年推出完全重制版。"
+          "name": "Abiotic Factor",
+          "desc": "文章称其为 Playstack 发行的热门作品之一，未展开说明具体类型或特点。"
         }
       ]
     },
     {
-      "id": "d4e892ecfd",
-      "title": "《GTA 6》原声带登顶 Billboard 200，成首张夺冠的游戏专辑",
-      "summary": "《Grand Theft Auto 6: The Album》空降 Billboard 200 榜首，此前游戏原声从未进入该榜单前 20。这是游戏 IP 跨界音乐与大众文化的标志性事件，对研究 IP 泛娱乐联动与品牌营销的从业者有参考价值。",
-      "url": "https://www.gamesindustry.biz/grand-theft-auto-6-soundtrack-becomes-first-game-album-to-top-the-billboard-200",
-      "source": "GamesIndustry.biz",
+      "id": "f69647e2ee",
+      "title": "《Grand Theft Auto VI》原声带登顶 Billboard Top 100，创游戏行业先例",
+      "summary": "报道《Grand Theft Auto VI》原声带登顶 Billboard Top 100，成为首张达成该成绩的游戏专辑。它体现顶级游戏 IP 的音乐商业化与跨界营销能力，但对三消/消除类手游的直接设计运营参考有限。",
+      "url": "https://www.gamedeveloper.com/audio/grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so",
+      "source": "Game Developer",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-11-30T17:26:40",
+      "published_at": "2026-12-01T18:31:00",
       "games": [
         {
-          "name": "Grand Theft Auto 6",
-          "desc": "开放世界动作冒险游戏，文章讨论其原声带成为首张登顶 Billboard 200 的游戏专辑，并提及其发售后的行业影响。"
+          "name": "Grand Theft Auto VI",
+          "desc": "Rockstar Games 的系列新作，其原声带《Grand Theft Auto VI: The Album》成为首个登顶 Billboard 200 的游戏原声带。"
         },
         {
           "name": "Clair Obscur: Expedition 33",
-          "desc": "回合制角色扮演游戏，其原声带曾进入 Billboard 200 前 50 并最高达到第 29 名。"
+          "desc": "一款其原声带曾进入 Billboard Top 50 的游戏，文中列为少数达到该成绩的游戏专辑之一。"
         },
         {
           "name": "BTS World",
-          "desc": "以 BTS 为主题的移动端养成/经营游戏，其原声带曾进入 Billboard 200 并最高达到第 26 名。"
+          "desc": "一款其原声带曾进入 Billboard Top 50 的游戏，文中列为少数达到该成绩的游戏专辑之一。"
         },
         {
           "name": "Halo 4",
-          "desc": "科幻第一人称射击游戏，其原声带曾进入 Billboard 200 并最高达到第 50 名。"
+          "desc": "一款其原声带曾进入 Billboard Top 50 的游戏，文中列为少数达到该成绩的游戏专辑之一。"
         }
       ]
     },
     {
-      "id": "a7efcbbe09",
-      "title": "CD Projekt Red 的《巫师》IP 第三季度收入增长 44%",
-      "summary": "CDPR 第三季度整体营收与净利润下滑，但《巫师》IP 游戏收入同比增长 44%，受重制版与第三部资料片公布推动。可作为 IP 长线运营与内容更新拉动收入的案例参考，但与休闲手游关联有限。",
-      "url": "https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3",
+      "id": "da2aa342f2",
+      "title": "报道称《Star Wars Eclipse》团队受 Quantic Dream 重组影响",
+      "summary": "报道 Quantic Dream 重组波及《Star Wars Eclipse》项目员工，反映大型叙事游戏公司的成本与项目调整。对休闲手游团队的组织风险与项目管理有间接参考，直接相关性低。",
+      "url": "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring",
       "source": "GamesIndustry.biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-11-30T13:09:10",
+      "published_at": "2026-12-01T12:25:30",
       "games": [
         {
-          "name": "The Witcher 3: Wild Hunt remaster",
-          "desc": "开放世界动作角色扮演游戏重制版，文章称其首发周末并发峰值达 13.8 万，并推动《巫师》IP 收入增长。"
+          "name": "Star Wars Eclipse",
+          "desc": "Quantic Dream 开发的《星球大战》动作冒险游戏，采用分支叙事，报道称其团队受重组影响。"
         },
         {
-          "name": "The Witcher 4",
-          "desc": "《巫师》系列新作，文章在 CDPR 第三季度新项目研发投入中提及。"
+          "name": "Spellcasters Chronicles",
+          "desc": "Quantic Dream 推出的免费游玩 MOBA，上线三个月后停服并引发工作室重组。"
         },
         {
-          "name": "Cyberpunk 2077",
-          "desc": "开放世界科幻角色扮演游戏，第三季度主要销售驱动之一，并在 Steam 创下超过 18.7 万 concurrent 玩家纪录。"
-        },
-        {
-          "name": "Cyberpunk 2",
-          "desc": "《赛博朋克》系列续作，文章在 CDPR 第三季度新项目研发投入中提及。"
-        },
-        {
-          "name": "GTA 6",
-          "desc": "开放世界动作冒险游戏，文章分析其发售对 CDPR 主机端用户群的短期影响。"
+          "name": "Gang of Dragon",
+          "desc": "Nagoshi Studio 开发的一款游戏，文中作为该工作室因 NetEase 撤资而关闭的背景被提及。"
         }
       ]
     },
     {
-      "id": "0fb27a6efd",
-      "title": "《Spec Ops: The Line》开发商 Yager 申请破产",
-      "summary": "德国工作室 Yager Development 已向德国当局提交初步破产申请。该公司自 2021 年起由腾讯游戏控股，是德国规模最大的游戏开发工作室之一。对休闲游戏从业者而言，这条消息主要提供了大厂控股海外工作室经营风险的参考。",
-      "url": "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy",
+      "id": "02a710757c",
+      "title": "Fenris Creations 裁减雷克雅未克团队，并计划在伦敦裁员",
+      "summary": "《Eve Online》开发商 Fenris Creations 在雷克雅未克裁员，并计划在伦敦采取类似措施以恢复可持续经营。属于公司经营动态，对休闲品类设计运营无直接价值，仅反映行业景气。",
+      "url": "https://www.gamesindustry.biz/fenris-creations-reduces-headcount-in-reykjavik-similar-plans-proposed-for-london-studio",
       "source": "GamesIndustry.biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-11-30T16:43:50",
+      "published_at": "2026-12-01T10:48:00",
       "games": [
         {
-          "name": "Spec Ops: The Line",
-          "desc": "Yager 为 2K Games 开发、2012 年发行的广受好评射击游戏。"
+          "name": "EVE Online",
+          "desc": "Fenris Creations 自 2003 年运营的科幻 MMO，将继续更新。"
         },
         {
-          "name": "Dead Island 2",
-          "desc": "Yager 曾主导开发三年、2015 年被发行商移出项目，最终由 Dambuster 于 2023 年发行的作品。"
+          "name": "EVE Frontier",
+          "desc": "EVE 系列游戏，计划进入公开测试后正式上线。"
         },
         {
-          "name": "Dreadnought",
-          "desc": "Yager 参与联合开发的 2017 年战斗飞行模拟游戏。"
-        },
-        {
-          "name": "The Cycle: Frontier",
-          "desc": "Yager 自主发行的 PvE/PvP 多人射击游戏，开发中途转向 PvE 并于 2023 年因财务不可行关闭。"
-        },
-        {
-          "name": "Outriders",
-          "desc": "文章仅提及 Yager 曾参与联合开发的游戏之一，未展开类型说明。"
-        },
-        {
-          "name": "Hyenas",
-          "desc": "Creative Assembly 命运多舛的作品，Yager 曾参与联合开发。"
-        },
-        {
-          "name": "Dune: Awakening",
-          "desc": "Funcom 旗下《沙丘》游戏，Yager 自 2022 年起参与开发，也是 Funcom 裁员后重点专注的作品之一。"
-        },
-        {
-          "name": "Conan Exiles",
-          "desc": "Funcom 旗下游戏，文章提及其为 Funcom 重点专注的作品之一。"
+          "name": "EVE Vanguard",
+          "desc": "EVE 系列游戏，计划进入 Steam 抢先体验。"
         }
       ]
     },
     {
-      "id": "81270eef5a",
-      "title": "招聘动态：Outfit7、Original、Unity、Azur、Dream、Bit Odd 等公司人事变动",
-      "summary": "本期汇总了 Outfit7、Unity、Spyke、Voodoo、Scopely 等移动游戏公司的人事任命与招聘信息。对关注休闲手游厂商组织变化与人才流动的从业者有一定参考价值。",
-      "url": "https://mobilegamer.biz/jobs-digest-moves-and-promotions-at-outfit7-original-unity-azur-dream-bit-odd-and-more/",
-      "source": "Mobile Gamer Biz",
+      "id": "955d11d14f",
+      "title": "法国独立工作室 Runes Studio 完成 200 万欧元融资，将共同投资游戏项目",
+      "summary": "法国独立工作室 Runes Studio 获 200 万欧元融资，将共同投资并持有项目权益，计划到 2031 年每年发行一款游戏。对关注独立游戏投融资与发行合作的手游从业者有一般参考，但与休闲消除玩法关联弱。",
+      "url": "https://www.gamesindustry.biz/french-indie-runes-studio-announces-2m-funding-round-to-co-invest-in-games-and-benefit-from-their-success",
+      "source": "GamesIndustry.biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-11-30T10:19:33",
+      "published_at": "2026-12-01T10:00:50",
       "games": [
         {
-          "name": "Talking Tom",
-          "desc": "Outfit7 旗下知名移动游戏/角色系列，文章提及公司任命该系列高级副总裁。"
+          "name": "Wardens of Avalon",
+          "desc": "Runes Studio 的沙盒游戏首作，将由 Dotemu 旗下 The Arcade Crew 发行。"
         },
         {
-          "name": "Angry Birds",
-          "desc": "Rovio 旗下知名移动游戏系列，文章仅作为 Tams 此前任职背景提及。"
-        },
-        {
-          "name": "Merge Inn",
-          "desc": "Original Games 旗下游戏，公司为其团队任命了新的用户获取负责人。"
-        },
-        {
-          "name": "Royal Match",
-          "desc": "Dream Games 旗下游戏，公司为该作团队任命了绩效营销专员。"
-        },
-        {
-          "name": "Field Day",
-          "desc": "Bit Odd 旗下游戏，公司为其团队聘请了玩家体验负责人。"
-        },
-        {
-          "name": "Yarn Loop",
-          "desc": "Spyke 旗下游戏，公司迎来前 Vertigo Games 数据分析师。"
-        },
-        {
-          "name": "Cube Smash",
-          "desc": "Spyke 旗下游戏，公司迎来前 Vertigo Games 数据分析师。"
-        },
-        {
-          "name": "Knock Out",
-          "desc": "Spyke 旗下游戏，公司迎来前 Vertigo Games 数据分析师。"
-        },
-        {
-          "name": "Monopoly Go",
-          "desc": "Scopely 旗下游戏，公司晋升了高级数据分析师。"
+          "name": "Endless Space",
+          "desc": "Amplitude Studios 的科幻策略游戏，文中作为该开发商身份被提及。"
         }
       ]
     },
     {
-      "id": "fd9ea01722",
-      "title": "竞技格斗手游《Meme Wars》在 PGC Nordics 的 Big Indie Pitch 夺冠",
-      "summary": "YoYo Studios 的竞技格斗游戏《Meme Wars》在 Pocket Gamer Connects Nordics 的 Big Indie Pitch 活动中获得第一名。该活动由 Xsolla 赞助，定位为开发者快速路演平台，属于独立手游融资与曝光动态。",
-      "url": "https://www.pocketgamer.biz/arena-brawler-meme-wars-takes-top-spot-during-the-big-indie-pitch-at-pgc-nordics/",
-      "source": "Pocket Gamer Biz",
+      "id": "77e343a2f0",
+      "title": "业界回应 Valve 取消 Steam Next Fest：“他们砍掉了其他人的腿，而不是解决真正问题”",
+      "summary": "文章汇总业界对 Valve 取消 Steam Next Fest 的批评与讨论，焦点在 Steam 曝光机制和独立游戏发现难题。属于平台生态行业资讯，与休闲手游的直接设计运营关联较弱。",
+      "url": "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest",
+      "source": "GamesIndustry.biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-11-30T13:05:00",
+      "published_at": "2026-12-01T17:53:20",
       "games": [
         {
-          "name": "Meme Wars",
-          "desc": "YoYo Studios 的 3D 移动竞技场格斗游戏，以网络迷因为角色进行快节奏在线对战并包含空中战斗。"
+          "name": "Descenders",
+          "desc": "极限下坡山地自行车游戏，文中作为 No More Robots 旗下作品提及。"
         },
         {
-          "name": "Deadman's Horizon",
-          "desc": "Outlast Games 的作品，在 PGC Nordics 的 Big Indie Pitch 中获得第二名。"
+          "name": "Another Door",
+          "desc": "No More Robots 即将推出的新作，文中仅提及其名称与发行商。"
         },
         {
-          "name": "Trainimals",
-          "desc": "AJS Devs 的作品，在 PGC Nordics 的 Big Indie Pitch 中获得第三名。"
+          "name": "Dumpster Gang",
+          "desc": "Curve 发行的游戏，在十月 Next Fest 约 8,000 款游戏中进入前 20，文中未说明类型。"
         },
         {
-          "name": "Elden Ring",
-          "desc": "FromSoftware 的《艾尔登法环》，其 Colosseum PvP 模式是 Meme Wars 的重要影响来源。"
+          "name": "Wyldheart",
+          "desc": "Curve 发行的游戏，在十月 Next Fest 约 8,000 款游戏中进入前 20，文中未说明类型。"
         }
       ]
     },
     {
-      "id": "f0d09d62d4",
-      "title": "市场观察：MENA地区快速增长的 games industry",
-      "summary": "介绍MENA地区游戏产业增长、Pocket Gamer Connects迪拜与约旦活动，以及区域Top 30厂商。对关注新兴手游市场的从业者有基础参考。",
-      "url": "https://www.pocketgamer.biz/state-of-play-menas-fast-growing-games-industry/",
-      "source": "Pocket Gamer Biz",
+      "id": "3726d075b3",
+      "title": "Valve 取消 2027 年 2 月 Steam Next Fest，以应对审核与入驻流程延迟",
+      "summary": "Valve 因游戏及相关内容大幅增加导致提交审核延迟，取消 2027 年 2 月 Steam Next Fest。该资讯反映平台运营压力，对关注独立游戏与 PC 发行环境的从业者有参考，但与休闲手游核心业务关联一般。",
+      "url": "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes",
+      "source": "GamesIndustry.biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-11-30T15:47:00",
-      "games": [
-        {
-          "name": "Roblox",
-          "desc": "用户生成内容游戏平台，文中提及Savvy协议将其开发者关系工具带给沙特创作者。"
-        },
-        {
-          "name": "Bahamut and the Waqwaq Tree",
-          "desc": "沙特Starvania开发的实体PS5/Switch游戏，计划进入日本和美国零售。"
-        },
-        {
-          "name": "King of Steering",
-          "desc": "UMX Studio的驾驶类手游，与Climbing Sand Dune合计超7000万下载。"
-        },
-        {
-          "name": "Climbing Sand Dune",
-          "desc": "UMX Studio的驾驶类手游，与King of Steering合计超7000万下载。"
-        }
-      ]
-    },
-    {
-      "id": "a8fad1cd28",
-      "title": "「我们需要继续做自己文化的作者」：Geogrify的Kate Edwards谈AI与游戏未来",
-      "summary": "Kate Edwards讨论本地化与文化化、AI对游戏文化表达的影响。内容偏游戏文化与行业观点，与休闲手游机制分析关联较弱。",
-      "url": "https://www.pocketgamer.biz/we-need-to-remain-the-authors-of-our-culture-why-former-microsoft-strategist-kate-edwards-is-wary-of-ai-in-games/",
-      "source": "Pocket Gamer Biz",
-      "category": "泛游戏",
-      "score": 5,
-      "published_at": "2026-11-30T15:46:00",
-      "games": [
-        {
-          "name": "Indiana Jones and the Great Circle",
-          "desc": "动作冒险游戏，PC/主机平台，Kate Edwards团队参与文化顾问工作三年多。"
-        },
-        {
-          "name": "Genshin Impact",
-          "desc": "开放世界RPG，其Natlan地区因文化灵感与原型距离不足而受批评。"
-        }
-      ]
-    },
-    {
-      "id": "6222a18d06",
-      "title": "Tamatem与Xsolla签约，探索Azerbaijan和中亚支付",
-      "summary": "Tamatem与Xsolla合作探索Tamatem Plus支付方案在Azerbaijan和中亚的落地。对手游出海支付基础设施有一般性参考。",
-      "url": "https://www.pocketgamer.biz/tamatem-signs-xsolla-deal-to-explore-payments-in-azerbaijan-and-central-asia/",
-      "source": "Pocket Gamer Biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-11-30T15:01:00",
+      "published_at": "2026-12-01T09:20:40",
       "games": []
     },
     {
-      "id": "39d204da45",
-      "title": "Sphere Studios谈ChronosWorlds成功与国际扩张计划",
-      "summary": "Sphere Studios介绍ChronosWorlds从单机转向多人社交体验的历程，以及通过Huawei AppGallery等渠道扩张。属于手游产品与发行访谈，分析深度一般。",
-      "url": "https://www.pocketgamer.biz/huawei-chronos-world-interview/",
+      "id": "d669286ff6",
+      "title": "Apps Business Summit 加入 PG Connects London",
+      "summary": "Apps Business Summit 将并入 2027 年 1 月 18-19 日举行的 PG Connects London，活动预计汇聚约 3000 名参会者和 290 位演讲者。该资讯适合了解移动应用/游戏行业会议与商务拓展机会，但不涉及玩法或变现拆解。",
+      "url": "https://www.pocketgamer.biz/apps-business-summit-joins-pg-connects-london/",
       "source": "Pocket Gamer Biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-11-30T14:00:00",
+      "published_at": "2026-12-01T09:30:00",
+      "games": []
+    },
+    {
+      "id": "9118aed7e7",
+      "title": "Bath City 足球队以 600 万英镑被收购后更名为“Mobile Games FC”",
+      "summary": "由前 Rovio 高管 Andrew Stalbow 领衔的移动游戏投资人团队收购 Bath City 足球俱乐部，并将其更名为 Mobile Games FC。属于移动游戏资本与品牌跨界趣闻，对休闲游戏从业者有行业关注价值但无直接设计启示。",
+      "url": "https://mobilegamer.biz/bath-citys-football-team-is-now-mobile-games-fc-after-6m-takeover/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-01T12:01:31",
       "games": [
         {
-          "name": "ChronosWorlds",
-          "desc": "Sphere Studios的动作RPG手游，含动态地牢、实时战斗和持久社交枢纽，由单人转向多人并在AppGallery上线。"
+          "name": "Best Fiends",
+          "desc": "一款由 Seriously 开发的移动游戏，文中称 Seriously 为 Best Fiends 的开发商。"
         }
       ]
     },
     {
-      "id": "5ae1d642ea",
-      "title": "Outfit7任命Miika Tams领导Talking Tom & Friends franchise",
-      "summary": "Outfit7任命Miika Tams为Talking Tom & Friends franchise高级副总裁，负责拓展粉丝和IP运营。对休闲手游IP管理有一般性参考。",
-      "url": "https://www.pocketgamer.biz/outfit7-appoints-miika-tams-to-lead-talking-tom-and-friends-franchise/",
+      "id": "76ccc9ec64",
+      "title": "The Sandbox Studio作为AI原生多人游戏创作平台上线",
+      "summary": "Animoca Brands推出AI原生多人游戏创作平台，帮助创作者解决多人基础设施、变现、资产管理和分发等发布难题，并支持手游开发。对关注AI与UGC休闲游戏开发的从业者有参考。",
+      "url": "https://www.pocketgamer.biz/the-sandbox-studio-launches-as-ai-native-multiplayer-game-creation-platform/",
       "source": "Pocket Gamer Biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-11-30T11:09:00",
-      "games": [
-        {
-          "name": "Talking Tom & Friends",
-          "desc": "Outfit7的移动游戏IP/系列，连续十年按下载量全球第一，20多款游戏累计270亿下载。"
-        }
-      ]
+      "published_at": "2026-12-01T15:00:00",
+      "games": []
     },
     {
-      "id": "d8f6574b0f",
-      "title": "全球Top Game Makers在Top 50 Global与Top 30 Regional指南中揭晓",
-      "summary": "介绍PocketGamer.biz与Xsolla合作的全球及区域游戏厂商榜单和报告。可作为手游行业厂商格局的入门参考，但摘要未提供具体分析。",
-      "url": "https://www.pocketgamer.biz/the-worlds-top-game-makers-revealed-in-our-top-50-global-and-top-30-regional-guides/",
+      "id": "13186d88aa",
+      "title": "Google Play与Unity合作通过GameUp Academy培训500名非洲游戏开发者",
+      "summary": "免费五个月项目在尼日利亚、肯尼亚和南非提供Unity开发技能、导师辅导和认证。对关注新兴市场手游人才生态的从业者有参考。",
+      "url": "https://www.pocketgamer.biz/google-play-and-unity-partner-to-train-500-african-game-developers-via-gameup-academy/",
       "source": "Pocket Gamer Biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-11-30T11:00:00",
+      "published_at": "2026-12-01T12:00:00",
       "games": []
     }
   ]
