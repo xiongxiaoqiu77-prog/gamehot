@@ -17630,5 +17630,44 @@
     ],
     "store_url": "https://store.steampowered.com/app/427410",
     "store": "steam"
+  },
+  "Warcraft": {
+    "name": "Warcraft Rumble",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/89/4e/9c894e24-7c05-f76a-082a-58a2934c52ab/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "description": "Warcraft Rumble has arrived, reinventing the RTS genre for mobile gaming. Critically acclaimed and embraced by strategy enthusiasts worldwide—your adventure begins now!\n\nTHE BATTLEFIELD AWAITS!\nWarcraft Rumble is a fast-paced, action strategy game, transforming traditional tower defense into an aggressive tower offense. No prizes for staying defensive in this tower game! Unlock, collect & upgrade your units. Command your army against 70+ bosses in PvE campaign mode or defeat fellow players in epic PvP battles in this all-new Warcraft arcade battle showdown.\n\nQUICK BITES OF EPIC BATTLES!\nQuick, engaging gameplay packed with fun - in a matter of minutes! Command epic battles anytime, anywhere, from quick games to extensive strategy quests.\n\nA TEST OF WITS & WILL!\nA true mobile RTS experience that's fast-paced and brimming with challenges, Warcraft Rumble demands your sharpest strategies. Dive into a rich world of content, from PvP arenas to a gripping PvE campaign, featuring 70+ intense boss fights. Master the art of war with an array of modes and characters. Are you ready to lead?\n\nUNLEASH DEVASTATING POWER WITH 60+ HEROES!\nCollect and upgrade a formidable array of characters. Each unit, from the mighty Horde to the noble Alliance, can be enhanced to wreak havoc upon the enemy. Build your ultimate army and watch your foes crumble in tower defense clashes.\n\nFORGE ALLIANCES. GO FOR VICTORY!\nJoin forces in clans and rise together. In Warcraft Rumble, camaraderie is your greatest asset. Boost your prowess with the strength of your allies and conquer the kingdom as one.\n\nA NOSTALGIC RETURN TO AZEROTH!\nSet in the beloved Warcraft universe, Warcraft Rumble brings back favorite characters and landscapes. From the dark depths of the Blackfathom Deeps dungeon, to the icy realms of Winterspring, experience a rich tapestry of nostalgia and innovation.\n\nYOUR LEGEND AWAITS!\nThe call to arms rings out once more in Warcraft Rumble. Are you prepared to claim victory and carve your name into the annals of history? The challenge has been laid down—join the fray and become a legend in the ultimate action strategy arcade battle.\n\n© 2025 Blizzard Entertainment, Inc. Warcraft Rumble, Warcraft, and Blizzard Entertainment are trademarks or registered trademarks of Blizzard Entertainment, Inc. in the U.S. and other countries.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/e3/56/cde35639-dd75-b8f0-d5b8-7a417a9d07a9/19b1cb48-d9f0-498a-b0cd-d73b1110d4b0_WR_SS_Gold_Plaque_Screen01_enUS_1242x2208_MV.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/4b/0e/604b0eae-6d33-5f90-744e-71a284c6a133/f0f8afbf-2d1d-4782-aa47-ea1ee481404e_WR_SS_Gold_Plaque_Screen02_enUS_1242x2208_MV.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/2a/c7/af2ac7b8-ac36-a886-b3da-c37812113868/a365304c-132e-46b5-b5aa-9cfee4617231_WR_SS_Gold_Plaque_Screen03_enUS_1242x2208_MV.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/61/8b/7c618b07-493b-fc5a-d099-b4a799900466/37a9e939-cffa-4575-bac0-ed77f40e6c0b_WR_SS_Gold_Plaque_Screen04_enUS_1242x2208_MV.png/392x696bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/warcraft-rumble/id1600575058?uo=4",
+    "store": "appstore"
+  },
+  "StarCraft": {
+    "name": "星际数据库 - StarCraft",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/68/a1/6768a1c8-7e83-0c9f-7efe-3fd6d2b9bda3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "description": "星际数据库是一款完全离线、查阅迅速的《星际争霸：母巢之战》资料应用。\n\n无论是刚入门还是赛前复习，整个资料库都装进口袋——无需联网。\n\n三大种族\n异虫、星灵、人类的优势、劣势与背景故事，一目了然。\n\n单位\n所有战斗单位的生命值、护盾、护甲、攻击力、射程、人口与资源消耗，并附技能说明。\n\n建筑\n所有建筑的属性、占地大小，以及可解锁的升级与研究。\n\n地图\n天梯与职业联赛的经典地图，含玩家数量与使用过的官方赛事。\n\n开局流程\n各种族对战的常用开局，附人口节点与操作顺序。\n\n特色\n- 完全离线，无需登录\n- 按种族筛选与搜索\n- 所有图片支持双指缩放、双击与拖动\n- 为快速查阅设计的深色界面\n- 界面支持 10 种语言（单位与地图的详细说明暂无中文，将以英文显示）\n\n星际数据库是粉丝制作的非官方参考应用，与暴雪娱乐没有任何关联，也未获其认可。",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/e7/01/bf/e701bfae-f1ff-e8c5-69fa-4e706510833b/77b23081-3d75-47dc-a050-88a3c5d9a776_5.5_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/c9/fa/ee/c9faee4f-d429-e1f1-4c7d-2eb0f047d775/cd58e804-241c-4492-83b0-39e8481d2ab5_5.5_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/54/7a/c0/547ac0cd-9e69-dd5e-d16e-923e906d4b2b/74b8a3b4-8751-47e8-8de5-38a9e751dc59_5.5_3.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/c2/ef/7c/c2ef7c16-e1f8-802b-cabb-510460b71422/75b51213-e9b5-471e-b967-aa0961be989d_5.5_4.png/392x696bb.png"
+    ],
+    "store_url": "https://apps.apple.com/cn/app/%E6%98%9F%E9%99%85%E6%95%B0%E6%8D%AE%E5%BA%93-starcraft/id6474464704?uo=4",
+    "store": "appstore"
+  },
+  "Heroes of the Storm": {
+    "name": "Database for Heroes of the Storm™ (Builds, Guides, Abilities, Talents, Videos, Maps, Tips)",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple49/v4/19/c1/c4/19c1c4cc-aa02-1f2e-d900-d6d401803d8d/pr_source.png/512x512bb.jpg",
+    "description": "This app was developed for players of popular game Heroes of the Storm®. It's a global database for the game, in which you will find everything you need for a comfortable and good game. Database completely works OFFLINE.  \n \nFeatures:\n• All Heroes\n• Build Editor\n• Guides\n• Abilities\n• Talents\n• Videos\n• Interactive Maps\n• RSS News about the game\n\n- All Heroes\nYou will find all available info for each hero available in the game, including: Stats, Abilities, Talents, Lore, Guides with multiple builds and threats, Tips & Tricks etc.  Easy UI allow you to fast search or filter heroes, for example you can highlight all assassin heroes, of Starcraft franchise, which are easy to play. \n\n- Build editor and Ready to use Builds\nApp contains complete build editor, that allows you to plan your character, save & load builds, and share them with your friends. App also contains ready to use builds for each hero, which you can instantly use in games. \n\n- Guides \nMore than 100 guides, general and heroes specific, for beginners and advanced players. \n\n- Maps \nInteractive maps with description and video for each object, as a how-to-play guide for each map\n\nWe welcome your feedback, good or bad, as well as any suggestions you may have, email us on support@skoroapps.com.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple49/v4/79/1c/16/791c1607-07d7-a9cc-cb58-cbb62432deda/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple7/v4/d0/df/cb/d0dfcb79-1627-6d7d-55ca-083bc06f45d2/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple20/v4/29/13/b4/2913b4a9-4c17-3ab7-2a95-50bd782dfdb0/mzm.ktqauyrl.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple30/v4/b6/6c/8b/b66c8b7f-d6c2-4893-fe16-b6b8abe3219e/mzm.rjuznawp.png/392x696bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/database-for-heroes-of-the-storm-builds-guides/id1034413728?uo=4",
+    "store": "appstore"
   }
 }
