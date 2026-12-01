@@ -17617,5 +17617,18 @@
     ],
     "store_url": "https://apps.apple.com/us/app/endless-space-drift/id6471442371?uo=4",
     "store": "appstore"
+  },
+  "Abiotic Factor": {
+    "name": "Abiotic Factor",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427410/0bccdb269cdbb25c701cd00c3179cc29647e1fb8/header_alt_assets_7.jpg?t=1794854076",
+    "description": "Abiotic Factor is a survival crafting experience for 1-6 players set in the depths of an underground research facility. Caught between paranormal containment failure, a military crusade, and chaos from a dozen realms, the world’s greatest minds must survive against the universe’s biggest threats.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427410/ss_f57e6a13592c1dee5d903218e31d4add71dbaa83.600x338.jpg?t=1794854076",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427410/ss_a0858ca74b521e17bc923f94d6e77c6ff224da2f.600x338.jpg?t=1794854076",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427410/57a1ab194abcbb53d007e2a467b6a3a0118a8e35/ss_57a1ab194abcbb53d007e2a467b6a3a0118a8e35.600x338.jpg?t=1794854076",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427410/702ec91ec4e414f11204895bf661ad3e0d84d69a/ss_702ec91ec4e414f11204895bf661ad3e0d84d69a.600x338.jpg?t=1794854076"
+    ],
+    "store_url": "https://store.steampowered.com/app/427410",
+    "store": "steam"
   }
 }
