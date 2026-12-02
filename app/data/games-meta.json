@@ -17669,5 +17669,19 @@
     ],
     "store_url": "https://apps.apple.com/us/app/database-for-heroes-of-the-storm-builds-guides/id1034413728?uo=4",
     "store": "appstore"
+  },
+  "Underworld 2": null,
+  "D&D": {
+    "name": "D&D Beyond",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/23/e8/9b23e87f-20aa-33da-047a-151a2fb9dd63/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Make your Dungeons & Dragons fifth edition games faster, easier, and more fun wherever your fantasy role-playing adventures lead with the free D&D Beyond app!\nNever enter a D&D campaign without your character sheet - access all your characters online or offline, roll using the built-in dice roller and be ready for skill checks, attack rolls, saving throws, or whatever twists & monsters your DM throws at you.\nManage health and spell slots, access your equipment, and know your proficiencies from the palm of your hand.\nAccess all your Dungeons & Dragons content anywhere you go-adventures, sourcebooks, and more are at your fingertips.\nForgot your favorite 20-sided die? Roll directly in the app and crit in style with themed digital dice sets.\n\n* Start playing D&D fast with premade characters from Baldur's Gate 3 and Lost Mine of Phandelver or use our Guided Character Creator\n* Use your D&D character sheets, spells, and stats on the go\n* Save time with the built-in dice roller to roll any D20, D100, D12, D10, D8, D6 & D4s - we do the math!\n* Pull up monster stats like owlbears, dragons, or mimics or others seen in movies such as Dungeons & Dragons: Honor Among Thieves\n* Offline access to your library--never miss your books, even in areas without wifi\n* Bookmarks and Search so you can find the rules, spells, items, and monsters when you need them!\n* Great for beginners, regular players, and seasoned Dungeon Masters\n* Easy to use digital tools used on shows like Critical Role\n\nMore features coming soon! Check back for updates.\nFind us on Discord, X, Instagram, Facebook, or Pinterest: @dndbeyond or @wizards_dnd\nWatch us: https://www.twitch.tv/dndbeyond  or https://www.youtube.com/c/dndbeyond \n\nD&D Beyond is the official digital toolset and tabletop game companion for Dungeons & Dragons from Wizards of the Coast. \n\nLearn more at http://www.dndbeyond.com\n\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/45/aa/5445aae7-1d72-383e-0bfc-0b4debe095d8/iPhone_8_Plus-00TitleCard_framed.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/e9/9e/33e99e13-a19f-2397-0903-b2388c46e23b/iPhone_8_Plus-01CharacterList_framed.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3f/05/64/3f056472-e168-2b2e-4394-6038795afcab/iPhone_8_Plus-02CharacterSheetAbilities_framed.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/23/18/b723189a-94c6-98d2-7df5-081c9bb923aa/iPhone_8_Plus-03BookContentBookMode_framed.png/392x696bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/d-d-beyond/id1501810129?uo=4",
+    "store": "appstore"
   }
 }
