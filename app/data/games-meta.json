@@ -18229,5 +18229,31 @@
   "Angry Birds: Egg Wars": null,
   "Angry Birds Smash": null,
   "Angry Birds: Once Upon a Slingshot": null,
-  "Angry Birds Tower Defense": null
+  "Angry Birds Tower Defense": null,
+  "Rematch": {
+    "name": "Rematch – Sports Highlights",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/00/b2/4c00b2a8-a1ef-38b1-979a-ab8ba9d9df60/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+    "description": "Capture the moments that matter. Build your game highlight reel in real time.\n\nWhether you’re a proud parent, passionate fan, or an athlete, Rematch brings you closer to the action and the celebration of sports.\n\nNo need to film the whole game or spend hours editing. Just open the app, follow the play, and tap after the big moment happens. Our AI rewinds time to capture the action you just saw — a buzzer-beater, an epic save, or a game-winning goal.\n\nAs you record, your game highlight reel builds itself automatically. At the final whistle, your reel is ready to share instantly with family, friends, teammates, or on social media.\n\nWant to level up your highlights? With Rematch Premium, you unlock powerful tools:\n  • 4K high-definition video quality\n  • AI video stabilization for smoother footage\n  • AI audio filter to remove background noise\n  • More advanced features coming soon\n\nWith Rematch, your camera roll stays clean. Highlights are stored and organized in the cloud, so you only save the clips you want.\n\nRematch also connects you to the Rematch Gallery, your destination for top sports highlights. Search by team, club school, or tournament. Follow Rematchers, get alerts, and join a community built around the love of the game.\n\nSeamless. Instant. Intuitive.\n\nDownload Rematch today and never miss a moment.\n\n---\n\nTerms of Use (EULA): https://www.rematch.tv/us/termsofuse",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/44/a7/a544a73e-7da3-92a7-b250-cf655eb71d8d/iPhone-FR-1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/2d/7d/fe2d7da5-15ff-6b95-241f-e5c149319549/iPhone-FR-2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/3c/af/723cafa9-c943-6ae7-42c9-6a48b92bc26b/iPhone-FR-3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bc/3d/63/bc3d6387-3bf3-7827-f382-8ff78a0c9238/iPhone-FR-4.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/rematch-sports-highlights/id1413806555?uo=4",
+    "store": "appstore"
+  },
+  "Pacific Drive": {
+    "name": "Pacific Drive",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458140/3a5fa1e845c13b48f9e2ed042f4538ac62bd16ed/header.jpg?t=1792430302",
+    "description": "Face the supernatural dangers of the Olympic Exclusion Zone with a car as your only lifeline in this driving survival adventure! Scavenge resources, load up your trusty station wagon, and drive like hell to make it through alive.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458140/ss_a753a13813556eb20e02763e82877485dac848ab.600x338.jpg?t=1792430302",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458140/ss_7dfb1b9087a859b49debadb941269f971b212277.600x338.jpg?t=1792430302",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458140/ss_930c6e45bb3ea4510af967f94650007ea9b73383.600x338.jpg?t=1792430302",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458140/ss_d3a7abac1b8cc4a09aff0ff023998c6aa0404c3c.600x338.jpg?t=1792430302"
+    ],
+    "store_url": "https://store.steampowered.com/app/1458140",
+    "store": "steam"
+  }
 }
