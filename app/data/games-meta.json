@@ -18415,5 +18415,83 @@
     ],
     "store_url": "https://store.steampowered.com/app/1237970",
     "store": "steam"
+  },
+  "Harry Potter": {
+    "name": "Harry Potter: Hogwarts Mystery",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ca/9a/56ca9a63-735b-08fd-595e-62cfc4fe2407/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Your letter has finally arrived! What kind of witch or wizard will you be? A heroic Gryffindor? A cunning Slytherin? A clever Ravenclaw? A loyal Hufflepuff? YOU decide! With countless choices, you’ll be able to carve out your own unique path in Harry Potter: Hogwarts Mystery.\n\nThis is YOUR Hogwarts journey. Whether you’re mastering powerful spells with Dumbledore, brewing potions with Snape, discovering never-before-seen rooms at Hogwarts, forging alliances with new friends, or duelling your rivals, there’s always something new to explore! As part of WBIE’s Portkey Games label, this groundbreaking mobile game puts you at the centre of an all-new story in the Wizarding World.\n\nWITCHCRAFT & WIZARDRY:\n• Learn magical spells and brew powerful potions!\n• Unlock spells, potions, and locations as you advance through the years of Hogwarts!\n• Immerse yourself in the world of Harry Potter!\n• Take your place among witches and wizards!\n\nMYSTERY & ADVENTURE:\n• Use your skills to investigate mysteries at Hogwarts!\n• Discover the puzzling truth behind the Cursed Vaults and your brother's disappearance in an all-new story!\n• Choose carefully—your choices matter!\n\nENTER THE WIZARDING WORLD:\n• Engage in immersive events, play Quidditch, and more!\n• Win the House Cup with your classmates!\n• Conjure your very own Patronus to defeat Dementors!\n• Befriend Magical Creatures like the Niffler!\n\nFRIENDSHIPS THAT MATTER:\n• Embark on quests with fellow witches and wizards!\n• Find romance and fall in love!\n• Form unique relationships with each friend and rival!\n\nEXPRESS YOUR CREATIVITY:\n• Customise your avatar! Select from tons of exciting hair and clothing choices!\n• Design your dream dorm! Show off your house pride and decorate your ideal space!\n• New character customisation and dorm design choices are always being added!\n\nLike us on Facebook: www.facebook.com/HPHogwartsMystery \nFollow us on Twitter: www.twitter.com/HogwartsMystery \nFollow us on Instagram: www.instagram.com/HPHogwartsMystery\n\nStep into the world of witches and wizards. Customize your character, decorate your dorm, and solve puzzling mysteries now! Play Harry Potter: Hogwarts Mystery Today!\n\nPlease note that Harry Potter: Hogwarts Mystery is free to download and play, however, you can purchase some in-game items with real money. If you want to limit this feature, please disable in-app purchases in your device's settings.\n \nUnder our Terms of Service and Privacy Policy, you must be at least 13 years of age to play or download Harry Potter: Hogwarts Mystery. A network connection is also required.\n\nPrivacy Policy: www.jamcity.com/privacy\nTerms of Service: http://www.jamcity.com/terms-of-service/",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/2b/04/af2b04c7-89c0-6a21-12cc-a19333b6ffa7/c1563e96-6da5-4344-be1c-8742e7fcbc59_HP_1382418413_EN_2208x1242_MysteryScreenshots_TransparentKSP_SS_U00231.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/53/ae/fb53aefa-3d79-ab78-ed5b-71a5535bfa36/63a7d60f-2b7b-40a3-a1ae-586f6f91cf72_HP_1382418413_EN_2208x1242_MysteryScreenshots_TransparentKSP_SS_U00232.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/66/1d/75/661d750b-6ca1-2c39-f593-9410635a8d68/808fda9e-ab09-4a34-82a5-24f48f162678_HP_1382418413_EN_2208x1242_MysteryScreenshots_TransparentKSP_SS_U00233.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/4f/fc/c74ffcbc-bae4-1436-750f-2743964fbc18/82eb2714-f3fe-4361-9141-bf4a4473d885_HP_1382418413_EN_2208x1242_MysteryScreenshots_TransparentKSP_SS_U00234.png/406x228bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/harry-potter-hogwarts-mystery/id1333256716?uo=4",
+    "store": "appstore"
+  },
+  "Medal of Honor": {
+    "name": "Medal of Honor™",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/47790/header.jpg?t=1777494872",
+    "description": "Fight Today's War: Elite Special Forces in a gritty combat campaign using the surgical tactics of Tier 1 Operators combined with the sledgehammer force of Army Rangers.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/47790/ss_4be04024e44a72c1f336085a5bb26d94e6b7df1d.600x338.jpg?t=1777494872",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/47790/ss_70a9c0a543b17d60a4a1c884604bb0ca2a2079c9.600x338.jpg?t=1777494872",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/47790/ss_e35adf28af437c7251eff16293dabaf4ab5f2de5.600x338.jpg?t=1777494872",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/47790/ss_455a0a95d26c9eeee9424952dc3b03bb200533ed.600x338.jpg?t=1777494872"
+    ],
+    "store_url": "https://store.steampowered.com/app/47790",
+    "store": "steam"
+  },
+  "Saints Row": {
+    "name": "Saints Row: The Third",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/cf/96/c0cf96f0-71f8-074a-9664-5c55f5eb8e7f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "READ BEFORE BUYING: Please expand this description and read the full list of supported devices below to confirm that your device is supported.\n\nFrom scrappy street gang to their own energy drinks, clothing lines and international brand recognition, The Third Street Saints have come a long way. Now their sights are set on Steelport: a once-proud metropolis brought low by a trifecta of gangs known as the Syndicate.\n\nTailored to touchscreen and optimised for iOS, Saints Row: The Third Remastered is an open world of shameless excess in the palm of your hand.\n\nYOUR CITY, YOUR RULES\nTear up the streets with tanks and hover bikes, build a portfolio of cribs and “legit” businesses, and take Steelport from the Syndicate district-by-district.\n\nCRUSH THE COMPETITION\nWin the arms race against the gun-running Morningstar, lay the smackdown on the Luchadores, and delete the Decker cyber-criminals across 47 madcap missions.\n\nACTION ON EVERY CORNER\nEarn cash and respect by base-jumping, boosting cars, and becoming a gravity-defying insurance fraudster.\n\nWEAPONS OF CRASS DESTRUCTION\nDefeating your enemies is good. Humiliating them is so much better! Beat rivals into submission with outrageous weapons, and reinvent the drive-by with human cannonball cars and flamethrowing Genkimobiles.\n\nIT’S IN YOUR HANDS!\nThe full AAA experience on the go, with customisable touchscreen controls, plus support for gamepads and mouse & keyboard.\n\nOVER-THE-TOP CO-OP\nSteelport is even more fun with homies — play the entire game online with a friend.\n\nTHE FULL PACKAGE\nSaints Row: The Third Remastered comes complete with all its DLC, from Professor Genki’s murderous Genkibowl VII, sci-fi stardom in Gangstas in Space, and even weirder science in The Trouble With Clones. Also in the mix are over 30 more weapons, vehicles, and costumes.\n\n===\n\nSaints Row: The Third Remastered requires iOS 18 or later. You need 22.12GB of free space on your device, though we recommend at least double this to avoid initial installation issues.\n\nSupported iPhones:  \n\n • iPhone 11 / 11 Pro / 11 Pro Max and later\n • iPhone XS / XS Max\n • iPhone SE - 3rd Generation (2022)\n • iPhone Air\n\nSupported iPads:  \n\n • iPad - 10th Generation (2022) and later\n • iPad mini - 6th Generation (2021) and later\n • iPad Air - 4th Generation (2020) and later\n • iPad Pro - 3rd Generation (2018) and later\n\n• If you require assistance, please contact our support team at support@feralinteractive.com\n\n© 2026 Deep Silver, a division of Plaion GmbH, Austria. Originally developed by Deep Silver Volition, LLC. Remastered by Sperasoft Inc., a subsidiary of Keywords International Limited. Sperasoft logo is a trademark of Sperasoft Inc. All rights reserved. Deep Silver, Saints Row, Volition and its respective logos are trademarks of Plaion GmbH. Developed for and published on iOS by Feral Interactive Ltd. iOS and the iOS logo are trademarks of Apple Inc, registered in the U.S. and other countries. Feral and the Feral logo are trademarks of Feral Interactive Ltd. All other trademarks, logos and copyrights are property of their respective owners. All Rights Reserved.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/ae/bb/f7aebb7e-643b-0ff3-2b76-30d1017f4b14/02fBobWork_U002fsaintsrow3_U002fGameData_U002fSaintsRow3_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_1_EN.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/8b/ef/e08bef26-9b1f-d20f-eeb9-afacea1d9e29/02fBobWork_U002fsaintsrow3_U002fGameData_U002fSaintsRow3_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_2_EN.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/f4/0f/c0f40fe9-6892-22a5-112d-2c3969a8858b/02fBobWork_U002fsaintsrow3_U002fGameData_U002fSaintsRow3_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_3_EN.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/60/08/1a/60081ab4-4c04-4d13-9836-1dd1a7bbaf2e/02fBobWork_U002fsaintsrow3_U002fGameData_U002fSaintsRow3_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-6.9-in_4_EN.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/saints-row-the-third/id6480453979?uo=4",
+    "store": "appstore"
+  },
+  "Darksiders": {
+    "name": "Darksiders Genesis",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/710920/header.jpg?t=1788545404",
+    "description": "DARKSIDERS: GENESIS gives players their first look at the world of DARKSIDERS before the events of the original game. Furthermore, it introduces the fourth and last horseman STRIFE, as well as Co-op gameplay for the first time in the history of the franchise.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/710920/ss_5f7f6499178c31a78d5aeacfcac85e9f98fd5010.600x338.jpg?t=1788545404",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/710920/ss_142f17a149aa76273f9193a57945a50dc054433b.600x338.jpg?t=1788545404",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/710920/ss_dab7bb377dbe69615a2f250f7a774d2f34d266dc.600x338.jpg?t=1788545404",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/710920/ss_b9ebc7aa888cc88c73d234891abbbb47d5f4b5d4.600x338.jpg?t=1788545404"
+    ],
+    "store_url": "https://store.steampowered.com/app/710920",
+    "store": "steam"
+  },
+  "Metro 2033": {
+    "name": "METRO 2033 Redux",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg?t=1792681167",
+    "description": "In 2013 the world was devastated by an apocalyptic event, annihilating almost all mankind and turning the Earth's surface into a poisonous wasteland. A handful of survivors took refuge in the depths of the Moscow underground, and human civilization entered a new Dark Age. The year is 2033.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286690/112337526a32cfc5a14e73f739a880c00721d5c7/ss_112337526a32cfc5a14e73f739a880c00721d5c7.600x338.jpg?t=1792681167",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286690/d0e56b1921ffc98e907cdac1f145d89d8ccc18b8/ss_d0e56b1921ffc98e907cdac1f145d89d8ccc18b8.600x338.jpg?t=1792681167",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286690/eed58e62eb84749664126fc07a68c4ddd6a1a37e/ss_eed58e62eb84749664126fc07a68c4ddd6a1a37e.600x338.jpg?t=1792681167",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286690/c10e7d25778201b0e810bffa2bd4a462a4980453/ss_c10e7d25778201b0e810bffa2bd4a462a4980453.600x338.jpg?t=1792681167"
+    ],
+    "store_url": "https://store.steampowered.com/app/286690",
+    "store": "steam"
+  },
+  "Fruit Rabbit Orb Puzzle": {
+    "name": "Fruit Rabbit Orb Puzzle",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/22/11/ca22118e-9e15-1f09-7067-15bd6614a46f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "description": "귀여운 과일토끼와 함께하는 프리미엄 3D 퍼즐 아케이드 허브!\n하나의 앱에서 다채로운 3D 퍼즐과 미니게임을 한 번에 즐겨보세요!\n\n주요 게임 모드\n\n1. 3D 오브 퍼즐 (Orb Puzzle)\n- 동그란 3D 구체를 요리조리 회전시키며 즐기는 스릴 넘치는 중력 매치3 퍼즐!\n- 콤보를 달성하고 시원하게 터지는 피버 타임과 화려한 3D 연출을 감상해보세요.\n\n2. 3D 실린더 타워 (Cylinder Tower)\n- 3D 원통형 기둥을 좌우로 돌려가며 블록을 맞추는 박진감 넘치는 타워 퍼즐!\n- 회전하는 기둥의 블록을 맞추며 즐기는 짜릿한 두뇌 플레이!\n\n3. 과일 테트리스 & 미니게임 (Fruit Arcade)\n- 클래식한 손맛의 과일 테트리스와 다양한 캐주얼 아케이드 게임 수록!\n캐릭터 포토존\n- 귀여운 과일토끼 스티커와 함께 사진을 찍고 나만의 예쁜 사진을 꾸며보세요!\n\n남녀노소 누구나 쉽게 즐길 수 있는 귀엽고 다채로운 3D 과일토끼 퍼즐의 세계로 초대합니다!",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/ac/11/23ac1136-7d1a-6a55-60d9-6983a221a906/screenshot_1_6.5.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/c0/01/bec00197-8a1b-f5c6-d5ab-f98edc1f040b/screenshot_2_6.5.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/c1/f5/a3c1f56b-1fb3-2eba-9bb5-d0fa84a1a203/screenshot_4_6.5.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/0e/90/6f0e90a5-91ef-f227-809c-39a00fbfee2c/screenshot_7_6.5.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/fruit-rabbit-orb-puzzle/id6791042811?uo=4",
+    "store": "appstore"
   }
 }
