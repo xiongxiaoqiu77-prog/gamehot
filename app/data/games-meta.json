@@ -18493,5 +18493,57 @@
     ],
     "store_url": "https://apps.apple.com/us/app/fruit-rabbit-orb-puzzle/id6791042811?uo=4",
     "store": "appstore"
+  },
+  "PUBG: Battlegrounds": {
+    "name": "PUBG: BATTLEGROUNDS",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/841ea38bc58cabb70aef65365cf50bc2d79329d9/header.jpg?t=1796284799",
+    "description": "PUBG: BATTLEGROUNDS, the high-stakes winner-take-all shooter that started the Battle Royale craze, is free-to-play! Drop into diverse maps, loot unique weapons and supplies, and survive in an ever-shrinking zone where every turn could be your last.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/c16e2f2d122cae77a1cbaca19263df0f2d2214fa/ss_c16e2f2d122cae77a1cbaca19263df0f2d2214fa.600x338.jpg?t=1796284799",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/aa1c51a9b45c88e770b443d8d3cd28f3024b0760/ss_aa1c51a9b45c88e770b443d8d3cd28f3024b0760.600x338.jpg?t=1796284799",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/bf9b3de5896d4ec7ef9531938b26946cded81fdf/ss_bf9b3de5896d4ec7ef9531938b26946cded81fdf.600x338.jpg?t=1796284799",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/faa4f9f6caa9613f07fd1193a143f66e0fac489c/ss_faa4f9f6caa9613f07fd1193a143f66e0fac489c.600x338.jpg?t=1796284799"
+    ],
+    "store_url": "https://store.steampowered.com/app/578080",
+    "store": "steam"
+  },
+  "Preface: Undiscovered World": {
+    "name": "Preface: Undiscovered World",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2820060/header.jpg?t=1766067372",
+    "description": "Preface is an immersive tech demo showcasing Melba, PLAYERUNKNOWN Productions' groundbreaking technology generating an Earth-scale world. In this project still in development, experience our machine learning agents creating a planet in real-time, directly on your GPU.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2820060/ss_d823842e8ad349dd600e9e3c158bfa16045cb869.600x338.jpg?t=1766067372",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2820060/ss_fc8c913c9b1f288060bf11c07b01ef24bcc6dd31.600x338.jpg?t=1766067372",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2820060/ss_dc465610ba6a90ecb11a0c5982eb1cc1375b9b8c.600x338.jpg?t=1766067372",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2820060/ss_46ea0a3acf346a56671a9fa0e48a290a795c9848.600x338.jpg?t=1766067372"
+    ],
+    "store_url": "https://store.steampowered.com/app/2820060",
+    "store": "steam"
+  },
+  "Prologue: Go Wayback": {
+    "name": "Prologue: Go Wayback!",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943740/862230cce78633d19b0e89cf013e830d4f26bb52/header.jpg?t=1781718474",
+    "description": "Prologue: Go Wayback! is a single-player open-world emergent survival roguelike where every journey is unique. Traverse a new wilderness that is generated for you every time you play. Chart your path, overcome the elements, and write your own story of exploration.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943740/128550a3685a3d00163eeabc5824b6a286fb8a96/ss_128550a3685a3d00163eeabc5824b6a286fb8a96.600x338.jpg?t=1781718474",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943740/34ddd926a850b26c4b6346693f8e78762f54f779/ss_34ddd926a850b26c4b6346693f8e78762f54f779.600x338.jpg?t=1781718474",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943740/8f64ac647878f234a4c447e838e9df4da93ca69a/ss_8f64ac647878f234a4c447e838e9df4da93ca69a.600x338.jpg?t=1781718474",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2943740/f97df555c60f7a11fe9568a0b173b5d59076f3fe/ss_f97df555c60f7a11fe9568a0b173b5d59076f3fe.600x338.jpg?t=1781718474"
+    ],
+    "store_url": "https://store.steampowered.com/app/2943740",
+    "store": "steam"
+  },
+  "Artemis": {
+    "name": "Artemis Patient Portal",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/d7/1b/25d71b84-e426-6b0b-2061-2d624b95f19d/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
+    "description": "The Artemis Patient Portal provides quick and easy access to important information related to your fertility care at the Everleap Fertility. The Artemis Patient Portal offers instant access to medication instructions, test results, appointments, secure messaging with your care team, and more to ensure you are getting the best care possible - all right at your finger tips.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/ad/a0/4c/ada04cac-8530-c205-bd2a-7bf49e40eef5/d4567520-2257-4d2c-b447-6713d5cfe360_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-04-06_at_16.10.23.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/12/ba/c0/12bac0a9-d4ab-cd96-5f9a-93857c43ee02/tns.crndluij.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/b4/0d/b5/b40db521-48f5-1b7c-793e-7a239fdd9ee2/tns.fvfenzth.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/07/55/51/07555144-ca94-7eac-671d-0e8eef82db10/tns.uzomrqbm.png/392x696bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/artemis-patient-portal/id1507994818?uo=4",
+    "store": "appstore"
   }
 }
