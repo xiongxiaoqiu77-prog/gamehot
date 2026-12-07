@@ -1,540 +1,300 @@
 {
-  "updated": "2026-12-05",
-  "generated_at": "2026-12-05T07:00:47.680086",
+  "updated": "2026-12-08",
+  "generated_at": "2026-12-08T07:00:17.236171",
   "articles": [
     {
-      "id": "439f9f2ccd",
-      "title": "Century Games 正像做 4X 一样做消除游戏",
-      "summary": "文章拆解 Century Games 如何凭借 4X 品类的资金与方法论搭建消除游戏业务，涵盖产品策略、买量、运营与品类扩张思路。对消除/三消从业者理解跨品类打法和头部厂商竞争格局有较高参考价值。",
-      "url": "https://www.deconstructoroffun.com/blog/century-games-playing-puzzle-like-its-4x",
-      "source": "Deconstructor of Fun",
-      "category": "深度拆解",
-      "score": 9,
-      "published_at": "2026-12-04T19:46:18",
+      "id": "7c1bc77bdb",
+      "title": "Playrix悄然大幅裁员，目标从4500人削减至900人以下",
+      "summary": "Playrix曾在2022年达到4500人规模，管理层如今希望将员工数压到900人以下，并于10月进行了新一轮裁减。作为消除类头部厂商，其大幅收缩反映休闲手游市场的成本与增长压力。",
+      "url": "https://mobilegamer.biz/playrix-quietly-slashes-workforce-as-it-aims-to-get-from-4500-staff-to-under-900/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-07T13:01:53",
       "games": [
         {
-          "name": "Whiteout Survival",
-          "desc": "4X 策略手游，Century Games 最成功的 4X 产品，累计收入约 29 亿美元。"
+          "name": "Cafescapes: Match & Story",
+          "desc": "Playrix新近软发布的三消解谜加装修/装饰元游戏手游。"
         },
         {
-          "name": "Kingshot",
-          "desc": "4X 策略手游，与 Whiteout Survival 并列 Century Games 两大 4X 收入来源。"
+          "name": "Snowbound Adventure",
+          "desc": "Playrix新近软发布的三消解谜加装修/装饰元游戏手游。"
         },
         {
-          "name": "Tasty Travels",
-          "desc": "合并类（merge-2）手游，Century Games 消除业务的主要收入来源，2026 年月收入达 3220 万美元。"
+          "name": "Homescapes",
+          "desc": "Playrix旗下三消加房屋翻新/装饰手游，与《Gardenscapes》《Township》共同贡献约每月9600万美元内购收入。"
         },
         {
-          "name": "Family Farm",
-          "desc": "网页农场模拟游戏，Century Games 早期作为休闲发行商时的代表作。"
+          "name": "Gardenscapes",
+          "desc": "Playrix旗下三消加花园翻新/装饰手游，是公司主要营收产品之一。"
         },
         {
-          "name": "Truck Star",
-          "desc": "三消（match-3）手游，Century Games 在多次尝试后找到受众的产品。"
-        },
-        {
-          "name": "Travel Town",
-          "desc": "合并类手游，文中作为 Tasty Travels 的对比对象，称后者并非显著更优但靠营销规模放大。"
+          "name": "Township",
+          "desc": "Playrix旗下城镇建造/经营手游，与《Gardenscapes》《Homescapes》同为公司主要营收产品。"
         }
       ]
     },
     {
-      "id": "6ca04874b7",
-      "title": "GTA 6 发售后移动策略游戏玩家流失最明显，解谜与休闲品类继续增长",
-      "summary": "Freecash 数据显示，在 GTA 6 发售周（11月16-22日），美国和英国移动策略与 RPG 品类玩家数下降，而 puzzle 和 casual 品类仍在增长。对休闲游戏从业者而言，这是观察大作发布对移动品类用户时间与买量竞争影响的有价值数据点。",
-      "url": "https://www.pocketgamer.biz/mobile-strategy-games-see-biggest-player-declines-following-gta-6-launch/",
+      "id": "535a168436",
+      "title": "Zynga CPO：我的日常就是被拒绝",
+      "summary": "Deconstructor of Fun 访谈 Zynga 首席产品官 Scott Koenigsberg，讨论游戏公司为何需要 CPO、AI 是否会压缩产品经理岗位，以及他为何即便认为工作室判断有误也不强行推动。对休闲游戏团队的产品组织、AI 协作和工作室管理有参考价值。",
+      "url": "https://www.deconstructoroffun.com/blog/zyngas-cpo-gets-told-no-for-a-living",
+      "source": "Deconstructor of Fun",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-07T20:19:54",
+      "games": [
+        {
+          "name": "Toon Blast",
+          "desc": "一款卡通风格的三消益智手游，主打轻松关卡与连锁消除。"
+        },
+        {
+          "name": "Match Factory",
+          "desc": "一款以工厂为主题的匹配/分类解谜游戏，强调关卡整理与消除玩法。"
+        },
+        {
+          "name": "Empires & Puzzles",
+          "desc": "一款融合三消战斗与RPG养成的手游，玩家通过消除发动英雄攻击。"
+        },
+        {
+          "name": "Words With Friends",
+          "desc": "一款类似拼字棋的多人文字对战游戏，核心是组词与策略比拼。"
+        },
+        {
+          "name": "Color Block Jam",
+          "desc": "一款方块颜色匹配/解谜游戏，侧重空间规划与关卡突破。"
+        },
+        {
+          "name": "Zynga Poker",
+          "desc": "一款社交德州扑克手游，主打多人牌桌对战与虚拟筹码竞技。"
+        }
+      ]
+    },
+    {
+      "id": "be6c0e5797",
+      "title": "英国就本土游戏行业资金、儿童安全与人才展开调查",
+      "summary": "英国数字、文化、媒体和体育委员会调查游戏行业资金、儿童保护措施和人才问题，重点关注年轻玩家安全；对手游合规、儿童用户运营和英国市场环境有间接参考价值。",
+      "url": "https://www.pocketgamer.biz/uk-opens-inquiry-into-funding-child-safety-and-talent-in-the-local-games-sector/",
       "source": "Pocket Gamer Biz",
       "category": "行业资讯",
-      "score": 7,
-      "published_at": "2026-12-04T11:15:00",
+      "score": 6,
+      "published_at": "2026-12-07T17:28:00",
+      "games": [
+        {
+          "name": "GTA 6",
+          "desc": "侠盗猎车手系列新作，被引用为展示游戏巨大流行度及经济文化意义的例子。"
+        }
+      ]
+    },
+    {
+      "id": "662b65d47b",
+      "title": "过去四年超200家游戏工作室关闭，其中89%位于北美和欧洲",
+      "summary": "过去四年全球超过200家游戏工作室关闭，89%集中在北美和欧洲；相比之下2017-2021年仅58家。行业收缩对休闲游戏公司的招聘、外包和并购环境形成压力，值得关注。",
+      "url": "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-07T15:04:50",
+      "games": []
+    },
+    {
+      "id": "188ec1069f",
+      "title": "英国政府要求加强对儿童的开箱保护",
+      "summary": "英国政府委托研究调查了2300多名家长和近2500名儿童，发现现有开箱保护措施未充分保护儿童，因此要求行业加强保护。对手游开箱/抽卡变现和合规设计有直接影响。",
+      "url": "https://www.pocketgamer.biz/uk-government-demands-stronger-loot-box-protections-for-children/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-07T15:38:00",
+      "games": []
+    },
+    {
+      "id": "965b5bd41f",
+      "title": "Hot Five：Helix开放广告网络、Monster Hunter Outlanders收入2000万美元、Monopoly Go让Chris Evans与Scarlett Johansson重聚",
+      "summary": "一周手游要闻汇总，涵盖Helix开放广告网络、Monster Hunter Outlanders收入表现，以及Monopoly Go的明星营销campaign。Monopoly Go的代言人联动对休闲手游品牌营销有参考价值。",
+      "url": "https://www.pocketgamer.biz/hot-five-helix-opens-ad-network-monster-hunter-outlanders-makes-20m-and-monopoly-go-reunites-chris-evans-and-scarlett-johansson/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-07T11:10:00",
+      "games": [
+        {
+          "name": "Monopoly Go!",
+          "desc": "移动端大富翁主题社交棋盘游戏，通过明星广告和Doomsday联动活动突出社交玩法。"
+        },
+        {
+          "name": "Monster Hunter Outlanders",
+          "desc": "怪物猎人IP移动游戏，首月iOS/Android净玩家支出约2000万美元，采用高级货币、战斗通行证和抽卡变现。"
+        }
+      ]
+    },
+    {
+      "id": "f5728e0e37",
+      "title": "Almedia 2026年收入突破10亿美元",
+      "summary": "柏林公司Almedia靠Freecash在2026年实现超过10亿美元收入，成立六年即达到该里程碑，且自成立以来保持盈利、未依赖外部融资。其激励广告和用户增长模式对手游买量与变现生态有参考意义。",
+      "url": "https://www.pocketgamer.biz/almedia-surpasses-1bn-in-revenue-for-2026/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-07T11:00:00",
+      "games": []
+    },
+    {
+      "id": "26cec56aa5",
+      "title": "Rockstar 将 GTA 6 开发档案捐赠给法国国家图书馆",
+      "summary": "Rockstar 向法国国家图书馆捐赠了 GTA 6 相关文档、草图、音乐和开发资料。该消息属于主机/开放世界大作的公司与文化遗产新闻，对三消/休闲手游的设计、运营和变现直接参考价值有限。",
+      "url": "https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-07T09:28:20",
       "games": [
         {
           "name": "Grand Theft Auto VI（GTA 6）",
-          "desc": "Rockstar的开放世界动作游戏；文章分析其发售周导致美英移动策略和RPG玩家流失。"
+          "desc": "Rockstar 开发的开放世界动作冒险游戏，文章围绕其开发档案捐赠、配乐及发售表现展开。"
         }
       ]
     },
     {
-      "id": "dfcd16c4f9",
-      "title": "球形 3D 球体三消游戏 Fruit Rabbit Orb Puzzle 发布",
-      "summary": "报道一款以球形 3D 球体为棋盘的三消新游 Fruit Rabbit Orb Puzzle 发布，适合关注消除品类玩法差异化的从业者快速了解新品动态。",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzVVZqcmRMMUM5b0VNZzZNT3p4SDhVNl81b3NrZVNIajBzOHNpaFpxUHVZVERmaS1BaXBEWFlsLXRzVnFraUFHaWpFNWhjTXZnRDdzeVVLazVuY3Nn?oc=5",
-      "source": "Google News",
-      "category": "行业资讯",
-      "score": 6,
-      "published_at": "2026-12-04T08:35:36",
-      "games": [
-        {
-          "name": "Fruit Rabbit Orb Puzzle",
-          "desc": "一款以球形3D空间为舞台的三消益智游戏，标题称其已发布。"
-        }
-      ]
-    },
-    {
-      "id": "004dd27f4a",
-      "title": "Steam 的 AI 垃圾游戏问题无法靠算法解决 | 观点",
-      "summary": "文章讨论 AI 生成游戏大量涌入 Steam、Next Fest 质量受影响，以及 Valve 取消 2027 年 2 月 Next Fest 的事件。核心是平台治理与发行生态，对休闲游戏从业者有平台审核与买量环境参考。",
-      "url": "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion",
-      "source": "GamesIndustry.biz",
-      "category": "行业资讯",
-      "score": 6,
-      "published_at": "2026-12-04T11:10:00",
-      "games": []
-    },
-    {
-      "id": "8b31dce675",
-      "title": "英国政府研究显示45%的英国儿童在战利品箱上花钱；四项计划加强保障",
-      "summary": "英国数字、文化、媒体和体育部（DCMS）在研究发现现有保护措施“未完全有效”后，呼吁游戏行业加强对战利品箱的保障。对休闲游戏从业者而言，需关注盲盒/战利品箱合规与未成年人保护对变现设计的影响。",
-      "url": "https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards",
-      "source": "GamesIndustry.biz",
-      "category": "行业资讯",
-      "score": 6,
-      "published_at": "2026-12-04T15:12:20",
-      "games": []
-    },
-    {
-      "id": "73e1cfb9ad",
-      "title": "新游汇总：Petit Planet、Misfitz、Cut The Rope、两款 Century 新作、Mo.co 等",
-      "summary": "本周手游新游汇总涵盖 Petit Planet、Misfitz、Cut The Rope、两款 Century 新作、Mo.co 等，并提及 My Hero Ultra Rumble、Godforge 及 Harry Potter: Magic Awakened 停运等消息。适合从业者快速扫描近期 mobile 新游与市场动态。",
-      "url": "https://mobilegamer.biz/new-game-digest-petit-planet-misfitz-cut-the-rope-two-new-century-games-mo-co-more/",
-      "source": "Mobile Gamer Biz",
-      "category": "行业资讯",
-      "score": 6,
-      "published_at": "2026-12-04T11:46:51",
-      "games": [
-        {
-          "name": "Petit Planet",
-          "desc": "HoYoverse的“舒适银河生活模拟”游戏，已全球上线iOS、Android和PC并支持跨平台。"
-        },
-        {
-          "name": "Misfitz",
-          "desc": "Antihero Studios开发的类Brawl Stars提取射击游戏，计划12月8日上线。"
-        },
-        {
-          "name": "Cut the Rope Remastered",
-          "desc": "Zeptolab的移动解谜经典重制版，结束Apple Arcade独占后以2.99美元登陆App Store和Google Play。"
-        },
-        {
-          "name": "Revenge Coast",
-          "desc": "Century Games的合并加改造解谜游戏，似乎以分手后故事为背景。"
-        },
-        {
-          "name": "Lily Manor: Merge & Story",
-          "desc": "Century Games的合并加改造解谜游戏，叙事氛围看起来更阴森。"
-        },
-        {
-          "name": "Mo.co",
-          "desc": "Supercell的怪物狩猎游戏，回归测试后推出首个大型更新，包含Dragonling World和七区域战役。"
-        },
-        {
-          "name": "My Hero Ultra Rumble",
-          "desc": "Bandai Namco基于《我的英雄学院》的24人 battle royale 游戏，已在全球iOS和Android上线。"
-        },
-        {
-          "name": "Godforge",
-          "desc": "Fateless开发的类Raid: Shadow Legends游戏，12月8日起在iOS、Android和PC进行第二次测试。"
-        },
-        {
-          "name": "Harry Potter: Magic Awakened",
-          "desc": "网易的中国限定卡牌战斗游戏，运营约三年后即将关闭。"
-        },
-        {
-          "name": "Ghost on the Shore",
-          "desc": "Application Systems Heidelberg的第一人称冒险游戏，12月15日仅在iOS上线并免费开始。"
-        },
-        {
-          "name": "Brawl Stars",
-          "desc": "Supercell的多人竞技射击游戏，文中被用来形容Misfitz的风格。"
-        },
-        {
-          "name": "Raid: Shadow Legends",
-          "desc": "被用作Godforge竞品对比的回合制RPG/抽卡游戏。"
-        },
-        {
-          "name": "Genshin Impact",
-          "desc": "HoYoverse的开放世界动作RPG，文中以“Genshin Impact maker”指代HoYoverse的知名度。"
-        }
-      ]
-    },
-    {
-      "id": "38e11c9461",
-      "title": "Machina Games 融资525万美元种子轮，用于开发解谜游戏",
-      "summary": "Machina Games 从 E2VC、Arcadia 和 Play Ventures 获得525万美元种子轮融资，将在 Istanbul 和 London 开发并推出新的移动解谜游戏。资金将用于把最强原型推进到上线与 LiveOps，对 puzzle 赛道创业团队有参考价值。",
-      "url": "https://www.pocketgamer.biz/machina-games-raises-525m-seed-round-to-develop-puzzle-games/",
-      "source": "Pocket Gamer Biz",
-      "category": "行业资讯",
-      "score": 6,
-      "published_at": "2026-12-04T15:48:00",
-      "games": [
-        {
-          "name": "Card Shuffle Sort",
-          "desc": "Machina创始团队此前在Lion Studios/AppLovin参与推出的游戏之一。"
-        },
-        {
-          "name": "Sort Dash",
-          "desc": "Machina创始团队此前在Lion Studios/AppLovin参与推出的游戏之一。"
-        }
-      ]
-    },
-    {
-      "id": "a4380f7c72",
-      "title": "使用 Godot Engine 的开发者现在无需通过 W4 Games 即可移植到主机",
-      "summary": "W4 Games 将其主机移植技术捐赠给 Godot 基金会，相关移植工具将免费开放。对使用 Godot 的开发者而言，主机发行门槛和成本有望降低，但文章不涉及休闲游戏玩法、数值或变现分析。",
-      "url": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",
-      "source": "Game Developer",
+      "id": "21c3a5a188",
+      "title": "CD PROJEKT RED 对收购其他公司持开放态度，但不计划出售自身",
+      "summary": "CD PROJEKT RED CFO 谈及并购策略，表示未来可能收购其他公司但不计划出售自身；属于游戏公司动态，对休闲手游直接参考有限。",
+      "url": "https://gameworldobserver.com/2026/12/07/cd-projekt-red-is-open-to-acquiring-other-companies-but-does-not-plan-to-sell-itself",
+      "source": "Game World Observer",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-04T18:09:10",
+      "published_at": "2026-12-07T11:46:12",
       "games": [
         {
-          "name": "Thief",
-          "desc": "经典潜行类第一人称游戏，以光影隐蔽、偷窃与沉浸式关卡设计著称。"
-        },
-        {
-          "name": "System Shock",
-          "desc": "科幻沉浸式模拟/第一人称射击冒险游戏，强调探索、黑客与生存恐怖。"
-        },
-        {
-          "name": "Brazen Blaze",
-          "desc": "VR多人动作格斗游戏，主打快节奏近身对战与场景破坏。"
-        },
-        {
-          "name": "PUBG: Battlegrounds",
-          "desc": "战术竞技大逃杀射击游戏，以百人空降搜刮并争夺最后生存为核心。"
+          "name": "The Witcher 3: Wild Hunt — Remastered",
+          "desc": "《巫师3：狂猎》的重制版本，在文章配图说明中被明确提及。"
         }
       ]
     },
     {
-      "id": "a5531ab3f9",
-      "title": "行业初现复苏迹象、Angry Birds 扩张、Monster Hunter 收入破 2000 万美元，以及打造 007 First Light｜一周观点",
-      "summary": "PocketGamer.biz 每周观点汇总，讨论移动游戏行业回暖迹象、Angry Birds 的扩张、Monster Hunter 收入突破 2000 万美元，以及 007 First Light 的开发。对休闲游戏从业者而言，可用于把握移动游戏市场与 IP 动态，但缺乏三消/消除品类的深度拆解。",
-      "url": "https://www.pocketgamer.biz/week-in-views-007-first-light-industry-greenshoots-angry-birds-monster-hunter-outlanders/",
-      "source": "Pocket Gamer Biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-04T18:00:00",
-      "games": [
-        {
-          "name": "Angry Birds",
-          "desc": "Rovio 旗下的休闲物理弹弓益智游戏/IP，文章称其借第三部电影上映扩展至 Fortnite、Roblox 等平台并推出两款新手游。"
-        },
-        {
-          "name": "Monster Hunter",
-          "desc": "卡普空的动作狩猎游戏系列，文章提到其收入突破 2000 万美元。"
-        },
-        {
-          "name": "007 First Light",
-          "desc": "詹姆斯·邦德题材游戏，文章标题提及正在打造该项目。"
-        },
-        {
-          "name": "Fortnite",
-          "desc": "Epic Games 的大逃杀与社交游戏平台，文章称 Angry Birds IP 将扩展至该平台。"
-        },
-        {
-          "name": "Roblox",
-          "desc": "用户生成内容游戏平台，文章称 Angry Birds IP 将扩展至该平台。"
-        }
-      ]
-    },
-    {
-      "id": "482e3b7435",
-      "title": "PUBG: Battlegrounds 创作者 Brendan Greene 的 PlayerUnknown Productions 申请破产",
-      "summary": "报道称，Brendan Greene 在 PUBG 成功后创立的独立工作室 PlayerUnknown Productions 已申请破产并随后关闭。该消息属于游戏公司/工作室动态，与三消和消除类休闲游戏的设计、运营关联较弱，从业者可仅作行业风险观察。",
-      "url": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
-      "source": "Game Developer",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-04T17:00:06",
-      "games": [
-        {
-          "name": "PUBG: Battlegrounds",
-          "desc": "Brendan Greene 创作的大逃杀/战术竞技游戏。"
-        },
-        {
-          "name": "Preface: Undiscovered World",
-          "desc": "以 Early Access 形式推出的可玩演示，展示机器生成的真实尺度世界。"
-        },
-        {
-          "name": "Prologue: Go Wayback",
-          "desc": "基于 Preface 技术并加入生存玩法的免费游戏。"
-        },
-        {
-          "name": "Artemis",
-          "desc": "工作室计划中的高野心虚拟世界项目，破产时完成度约 30%。"
-        }
-      ]
-    },
-    {
-      "id": "a09f6d5d56",
-      "title": "2026年12月游戏业人事汇总：Twin Harbour Interactive 任命 Philip Brook 为 CEO",
-      "summary": "GamesIndustry.biz 的常规人事汇总，记录 Twin Harbour Interactive 任命 Philip Brook 为 CEO 等高管变动。内容属于游戏公司人事动态，对休闲游戏玩法、变现和 LiveOps 的直接参考价值较低。",
-      "url": "https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo",
+      "id": "d511b37bdb",
+      "title": "行业老兵 Bing Gordon 与 Danny Bilson 谈 GTA 6、Saints Row 及游戏设计的永恒价值",
+      "summary": "访谈围绕延期一年的游戏往往更糟、GTA 6 与 Saints Row 等案例展开，并讨论毕业生技能、好莱坞式制作模式和 AI 对开发的影响。内容属行业观点与制作管理讨论，对休闲游戏从业者仅有间接参考价值。",
+      "url": "https://www.gamesindustry.biz/the-games-that-had-delays-of-a-year-usually-got-worse-industry-veterans-bing-gordon-and-danny-bilson-on-gta-6-saints-row-and-the-eternal-value-of-game-design",
       "source": "GamesIndustry.biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-04T08:51:30",
+      "published_at": "2026-12-07T17:20:50",
       "games": [
         {
-          "name": "Supremacy",
-          "desc": "Twin Harbour Interactive 旗下拥有长期玩家社区的游戏。"
-        }
-      ]
-    },
-    {
-      "id": "a44b854b6a",
-      "title": "Twitch 任命 Stephen Gillett 为新任 CEO",
-      "summary": "Twitch 宣布由 Stephen Gillett 接任 CEO，他将于 2027 年 1 月上任，接替 Dan Clancy。该消息是平台公司高管变动，与休闲游戏研发运营关联有限。",
-      "url": "https://www.pocketgamer.biz/twitch-names-stephen-gillett-as-new-ceo/",
-      "source": "Pocket Gamer Biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-04T15:15:00",
-      "games": [
-        {
-          "name": "World of Warcraft",
-          "desc": "暴雪的大型多人在线角色扮演游戏。"
-        },
-        {
-          "name": "Overwatch",
-          "desc": "暴雪的团队英雄射击游戏。"
-        }
-      ]
-    },
-    {
-      "id": "949da5bbae",
-      "title": "PG Connects London：一张门票，两天，六场活动！",
-      "summary": "介绍 Pocket Gamer Connects London 2027 的会议安排、规模与 networking/学习机会。属于行业会议资讯，未涉及三消或消除类休闲游戏的具体设计或商业化拆解。",
-      "url": "https://www.pocketgamer.biz/pg-connects-london-1-ticket-2-days-6-events/",
-      "source": "Pocket Gamer Biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-04T14:00:00",
-      "games": []
-    },
-    {
-      "id": "f18e5833f2",
-      "title": "资深高管 Bing Gordon 与 Danny Bilson 谈 AI 工具、教育与好莱坞模式",
-      "summary": "Bing Gordon 和 Danny Bilson 讨论 AI 工具、人才教育以及好莱坞式制作模式对游戏行业的启示，对休闲游戏团队评估 AI 工作流和工业化生产有间接参考。",
-      "url": "https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model",
-      "source": "GamesIndustry.biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-04T17:05:00",
-      "games": [
-        {
-          "name": "The Sims",
-          "desc": "EA 的生活模拟游戏系列，Bilson 在 EA 期间曾参与相关作品。"
-        },
-        {
-          "name": "Harry Potter",
-          "desc": "基于《哈利·波特》IP 的游戏系列，Bilson 在 EA 期间曾参与相关作品。"
-        },
-        {
-          "name": "Medal of Honor",
-          "desc": "EA 的军事射击游戏系列，Bilson 在 EA 期间曾参与相关作品。"
+          "name": "GTA 6（Grand Theft Auto 6）",
+          "desc": "开放世界游戏，文中称其经多年延期打磨而达到近乎完美的完成度。"
         },
         {
           "name": "Saints Row",
-          "desc": "THQ 旗下的开放世界犯罪题材游戏系列，Bilson 在 THQ 后期负责核心系列。"
+          "desc": "文章回顾该系列从巅峰走向衰落的历程。"
         },
         {
-          "name": "Darksiders",
-          "desc": "THQ 旗下的动作冒险游戏系列，Bilson 在 THQ 后期负责核心系列。"
+          "name": "Sid Meier's Alpha Centauri",
+          "desc": "EA 曾发行的 Firaxis 作品，文中作为 Sid Meier 相关项目被提及。"
         },
         {
-          "name": "Metro 2033",
-          "desc": "末日生存射击游戏，Bilson 在 THQ 后期负责核心系列。"
-        },
-        {
-          "name": "World of Warcraft",
-          "desc": "暴雪的大型多人在线角色扮演游戏，文中称两人仍有游玩习惯。"
-        },
-        {
-          "name": "World of Warcraft Forever",
-          "desc": "文中提及的《魔兽世界》相关名称，称其让两人的魔兽游玩习惯重新燃起。"
-        },
-        {
-          "name": "GTA 6",
-          "desc": "Rockstar 的《侠盗猎车手》系列最新作，文中作为广泛话题之一被提及。"
+          "name": "Civilisation（Civilization）",
+          "desc": "Sid Meier 创作的策略游戏系列，文中提及其创作者曾长期尝试恐龙题材游戏。"
         }
       ]
     },
     {
-      "id": "e5975c9666",
-      "title": "Activision 收购 Methodical Games，主导下一部 Halo 作品开发",
-      "summary": "Activision 收购 Raleigh 的 Methodical Games，交易金额未披露，后者将主导下一部 Halo 的开发。该消息属于主机/3A 公司动态，与休闲三消手游的设计运营关联较弱。",
-      "url": "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
+      "id": "43a76408f6",
+      "title": "Epic称Drake的Fortnite演唱会吸引超1900万同时在线用户，创游戏史上最大活动纪录",
+      "summary": "Fortnite「Out of Time」章节收官活动以Drake虚拟演唱会压轴，同时在线用户突破1900万，刷新游戏内活动纪录。对休闲游戏从业者而言，这是观察大型LiveOps事件如何通过明星IP联动、章节节点制造流量峰值的典型案例，可作为活动节奏与内容排期的参考。",
+      "url": "https://www.gamesindustry.biz/epic-says-drakes-fortnite-concert-attracted-over-19m-concurrent-users-becoming-largest-event-in-games-history",
       "source": "GamesIndustry.biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-04T14:15:50",
+      "published_at": "2026-12-07T12:26:00",
       "games": [
-        {
-          "name": "Halo",
-          "desc": "微软旗下科幻第一人称射击系列，下一部作品将由Activision旗下Methodical Games主导开发。"
-        },
-        {
-          "name": "Call of Duty",
-          "desc": "动视旗下第一人称射击系列，Methodical创始人曾在Infinity Ward负责其玩法工程。"
-        },
         {
           "name": "Fortnite",
-          "desc": "Epic的多人沙盒/大逃杀游戏，Methodical设计总监曾在Fortnite团队工作15年。"
+          "desc": "Epic Games旗下的大逃杀/沙盒生存游戏，支持跨平台并常举办大型虚拟演唱会与赛季活动。"
         },
         {
-          "name": "Titanfall",
-          "desc": "Respawn的科幻机甲第一人称射击游戏，Methodical团队成员拥有其开发经验。"
-        },
-        {
-          "name": "Gears of War",
-          "desc": "微软第三人称射击系列，Methodical团队包含有该系列经验的资深开发者。"
-        },
-        {
-          "name": "Destiny",
-          "desc": "Bungie的科幻刷宝射击游戏，Methodical团队拥有相关开发经验。"
-        },
-        {
-          "name": "Apex Legends",
-          "desc": "Respawn的英雄大逃杀射击游戏，Methodical团队拥有相关开发经验。"
+          "name": "Roblox",
+          "desc": "用户生成内容为主的游戏平台，支持玩家创建和参与虚拟世界及演唱会等活动。"
         }
       ]
     },
     {
-      "id": "7291643bf0",
-      "title": "Playtika 今年第二次裁员15%，约375个岗位受影响",
-      "summary": "移动游戏开发商 Playtika 宣布进一步裁员，约375个岗位面临风险，这是其今年第二次裁员15%。对休闲手游从业者而言，反映头部休闲公司成本收缩与组织调整趋势。",
-      "url": "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
+      "id": "00d81ac765",
+      "title": "Cognition收购健身手游开发商Talofa Games，正式进军游戏行业",
+      "summary": "AI工具公司Cognition收购健身手游开发商Talofa Games，其创始人Jenny Xu将以Devin for Gaming切入游戏AI应用。文章展示了AI Agent在移动游戏研发与运营中的落地尝试，对关注AI降本增效的手游团队有一定参考价值。",
+      "url": "https://www.pocketgamer.biz/cognition-acquires-talofa-games-with-expansion-into-games-industry/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-07T12:15:00",
+      "games": [
+        {
+          "name": "Monster Walk",
+          "desc": "Talofa Games开发的健身走路手游，采用计步器机制鼓励玩家日常步行。"
+        },
+        {
+          "name": "Run Legends",
+          "desc": "Talofa Games于2023年推出的健身手游，将运动与游戏玩法结合。"
+        },
+        {
+          "name": "Pokémon Go",
+          "desc": "Niantic开发的基于地理位置的AR手游，以在现实世界中捕捉宝可梦为核心玩法。"
+        }
+      ]
+    },
+    {
+      "id": "886de63019",
+      "title": "英国《2025年就业权利法案》：不公平解雇改革临近，将改变游戏公司招聘、管理和离职方式",
+      "summary": "系列文章第三篇分析《2025年就业权利法案》对英国游戏企业用工的影响，重点涉及不公平解雇改革。对在英国有团队的休闲游戏公司有合规和人力资源管理参考价值。",
+      "url": "https://www.gamesindustry.biz/uk-employment-rights-act-2025-unfair-dismissal-reform-is-almost-here-and-it-will-change-how-games-companies-hire-manage-and-part-ways-with-staff",
       "source": "GamesIndustry.biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-04T12:15:50",
-      "games": [
-        {
-          "name": "June's Journey",
-          "desc": "Playtika旗下的一款长寿休闲游戏，被CEO称为公司最强、最持久的休闲作品之一。"
-        }
-      ]
-    },
-    {
-      "id": "72e6a3bf12",
-      "title": "新游发布汇总：Petit Planet、My Hero Ultra Rumble、Tacet 等",
-      "summary": "本期汇总近期值得关注的移动新游，包括 Petit Planet、My Hero Ultra Rumble、Tacet 等，并介绍开发商、发行商与入选理由。可作为从业者跟踪新游上线和品类变化的轻量资讯。",
-      "url": "https://www.pocketgamer.biz/new-release-roundup-petit-planet-my-hero-ultra-rumble-tacet-and-more/",
-      "source": "Pocket Gamer Biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-04T15:46:00",
-      "games": [
-        {
-          "name": "Petit Planet",
-          "desc": "HoYoverse的舒适生活模拟游戏，玩家作为Planet Tender种植Luca Seed并发展星球生态。"
-        },
-        {
-          "name": "Tacet: A Musical Puzzle",
-          "desc": "Synthetica的音乐match-3解谜游戏，匹配石块会生成音乐短语并逐步组成乐曲。"
-        },
-        {
-          "name": "My Hero Ultra Rumble",
-          "desc": "Bandai Namco基于《我的英雄学院》的24人团队battle royale游戏，已登陆iOS和Android。"
-        },
-        {
-          "name": "Firsts",
-          "desc": "Bleppo Games推出的每日迷你填字/六边形网格解谜游戏。"
-        },
-        {
-          "name": "Word Salad",
-          "desc": "被提及为此前走红的文字游戏，Firsts紧随其热度推出。"
-        },
-        {
-          "name": "Genshin Impact",
-          "desc": "HoYoverse的开放世界动作RPG，文中以“Genshin Impact fame”指代公司知名度。"
-        },
-        {
-          "name": "Honkai: Star Rail",
-          "desc": "HoYoverse的太空幻想RPG，被提及为HoYoverse此前的动作类作品。"
-        },
-        {
-          "name": "Zenless Zone Zero",
-          "desc": "HoYoverse的都市动作RPG，被提及为HoYoverse此前的动作类作品。"
-        }
-      ]
-    },
-    {
-      "id": "214b633fd1",
-      "title": "仅五家游戏开发商和发行商回应《数字公平法案》公众咨询",
-      "summary": "文章指出欧盟委员会《数字公平法案》公众咨询中仅有五家游戏开发商和发行商回应。对从业者而言，这反映游戏行业在消费者保护与数字公平监管议题上的参与度偏低，值得关注后续合规影响。",
-      "url": "https://www.pocketgamer.biz/just-five-games-developers-and-publishers-responded-to-the-digital-fairness-act-consultation/",
-      "source": "Pocket Gamer Biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-04T13:00:00",
+      "published_at": "2026-12-07T09:00:00",
       "games": []
     },
     {
-      "id": "49250583ae",
-      "title": "HoYoverse 全球上线 Petit Planet",
-      "summary": "HoYoverse 在 PC、iOS 和 Android 全球推出其首款舒适银河生活模拟游戏 Petit Planet，并支持跨平台。该作进入 cozy/life sim 赛道，对关注休闲化、跨平台和轻度模拟品类的从业者有参考意义。",
-      "url": "https://www.pocketgamer.biz/hoyoverse-launches-petit-planet-worldwide/",
+      "id": "166476ddfc",
+      "title": "Spyke、Agave与Heron创始人加入PGC London土耳其力量座谈会",
+      "summary": "土耳其三家领先手游公司Spyke Games、Agave Games和Heron Games的创始人将与投资人Akin Babayigit在PGC London同台。对关注新兴休闲手游团队和土耳其生态的从业者有会议信息价值。",
+      "url": "https://www.pocketgamer.biz/turkiye-power-panel-spyke-agave-heron-pgc-london/",
       "source": "Pocket Gamer Biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-04T10:44:00",
+      "published_at": "2026-12-07T15:42:00",
       "games": [
         {
-          "name": "Petit Planet",
-          "desc": "HoYoverse的舒适银河生活模拟游戏，全球上线PC、iOS和Android并支持跨平台，计划2027年登陆Switch 2。"
-        },
-        {
-          "name": "Terraria",
-          "desc": "沙盒冒险游戏，文中作为与Petit Planet进行艺术交流/联动的IP之一。"
-        },
-        {
-          "name": "Story of Seasons",
-          "desc": "农场生活模拟游戏系列，文中作为与Petit Planet进行艺术交流/联动的IP之一。"
+          "name": "Find the Cat",
+          "desc": "Agave Games旗下移动游戏，是该公司2024年底完成1800万美元A轮融资时被提及的产品。"
         }
       ]
     },
     {
-      "id": "10d65739cb",
-      "title": "Apple 公布2026年 App Store Awards 获奖名单",
-      "summary": "Apple 公布2026年 App Store Awards 获奖应用与游戏，覆盖 iPhone、iPad、Mac、Apple Arcade、Vision Pro、Watch 和 TV 等平台，并包含文化影响力奖项。属于平台年度奖项资讯，可用于观察 Apple 推荐偏好与移动游戏风向。",
-      "url": "https://www.pocketgamer.biz/apple-reveals-winners-of-the-2026-app-store-awards/",
+      "id": "dc52fa6e87",
+      "title": "EA扩大与Coda合作，为EA App引入25种本地支付方式",
+      "summary": "EA与Coda扩大合作，在亚洲和中东九个市场为EA App接入25种本地支付方式，并支持本地货币购买。该动态对游戏支付本地化和新兴市场变现策略有参考意义。",
+      "url": "https://www.pocketgamer.biz/ea-expands-coda-partnership-to-bring-25-local-payment-methods-to-ea-app/",
       "source": "Pocket Gamer Biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-04T10:39:00",
+      "published_at": "2026-12-07T12:43:00",
       "games": [
         {
-          "name": "Ball x Pit",
-          "desc": "结合打砖块玩法与动作、策略和复古风格的独立游戏，获iPhone年度游戏。"
+          "name": "EA Sports FC",
+          "desc": "EA旗下足球体育游戏系列，可在EA App购买、下载和启动。"
         },
         {
-          "name": "Arknights: Endfield",
-          "desc": "融合动作RPG战斗与工厂建造的游戏，获iPad年度游戏。"
+          "name": "Battlefield",
+          "desc": "EA旗下射击游戏系列，可在EA App购买、下载和启动。"
         },
         {
-          "name": "Big Walk",
-          "desc": "获Apple 2026 Mac年度游戏。"
+          "name": "Apex Legends",
+          "desc": "EA旗下免费英雄射击/大逃杀游戏，可在EA App获取。"
         },
         {
-          "name": "PowerWash Simulator",
-          "desc": "获Apple Arcade年度游戏。"
-        },
-        {
-          "name": "Cueva de las Manos",
-          "desc": "获Apple Vision Pro年度游戏的解谜游戏。"
-        },
-        {
-          "name": "and Roger",
-          "desc": "关于痴呆症患者及其照护者的互动故事游戏，入选文化影响力类别。"
-        },
-        {
-          "name": "Consume Me",
-          "desc": "探讨青少年压力的半自传式生活模拟游戏，入选文化影响力类别。"
-        },
-        {
-          "name": "Tiny Bookshop",
-          "desc": "通过二手书店体验鼓励读者发现书籍和作者的游戏，入选文化影响力类别。"
+          "name": "The Sims",
+          "desc": "EA旗下生活模拟游戏系列，可在EA App购买和管理内容。"
         }
       ]
     }
