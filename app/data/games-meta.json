@@ -18650,5 +18650,18 @@
     "store_url": "https://store.steampowered.com/app/2204130",
     "store": "steam"
   },
-  "Civilisation（Civilization）": null
+  "Civilisation（Civilization）": null,
+  "Sea Hero Quest": {
+    "name": "Sea Hero Quest",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/1e/3d/db1e3d36-ba31-63e1-31bc-5f23f2155c0c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Sea Hero Quest is a daily navigation game, building on the success of the original citizen science project. When you play, you're contributing your data to ongoing research into how humans navigate. Gameplay from Sea Hero Quest has already supported over 30 peer-reviewed studies.\n\nA new quest is available free, every day. Plus subscribers also see their personal spatial navigation score the next day, alongside how it compares with others of the same demographics.\n\nThis is an early release, so expect changes as we keep building. Thanks for taking part.\n\nTerms of Use (EULA): https://seaheroquest.com/terms",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/4e/51/9c4e518f-d132-dd67-8fea-3cfa72a1ec2f/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/d9/22/95d92279-dca9-19b8-ca5e-6ec168e7f03a/mzl.cfxckddh.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/17/3e/a0173e8d-c95c-01aa-e4ee-871588691ba9/mzl.ukbqldci.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/22/aa/4222aa54-c7aa-1410-4dfa-e3582c78dd9a/mzl.zpvjtzcy.png/392x696bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/sea-hero-quest/id1034383306?uo=4",
+    "store": "appstore"
+  }
 }
