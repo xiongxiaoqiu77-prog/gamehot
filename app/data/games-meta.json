@@ -18636,5 +18636,19 @@
     ],
     "store_url": "https://apps.apple.com/us/app/run-legends-make-fitness-fun/id1585730648?uo=4",
     "store": "appstore"
-  }
+  },
+  "Sid Meier's Alpha Centauri": {
+    "name": "Sid Meier's Alpha Centauri™ Planetary Pack",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2204130/header.jpg?t=1777484858",
+    "description": "Sid Meier's Alpha Centauri™ Planetary Pack includes the original Alpha Centauri and the expansion, Alien Crossfire.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2204130/ss_91a900a0e2712af4efa71f7c30879d23fc1069e6.600x338.jpg?t=1777484858",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2204130/ss_e9026f9029b96532bdc7e19697e748616ffaa7d9.600x338.jpg?t=1777484858",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2204130/ss_9650d33a41dd0082b4b92a071c0b0806e0e74b2a.600x338.jpg?t=1777484858",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2204130/ss_e288309ab23ae6610998f9f1937388f8a2a839fd.600x338.jpg?t=1777484858"
+    ],
+    "store_url": "https://store.steampowered.com/app/2204130",
+    "store": "steam"
+  },
+  "Civilisation（Civilization）": null
 }
