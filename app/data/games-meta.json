@@ -18723,5 +18723,48 @@
     ],
     "store_url": "https://store.steampowered.com/app/4488770",
     "store": "steam"
+  },
+  "HORSES": {
+    "name": "Star Stable: Horses",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/61/f2/b861f2e8-4922-c540-7a14-fee0e741a9a5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Welcome to the world of Star Stable Horses! Care for your very own adorable foal and watch as they grow into beautiful horses you can ride, train, and take on amazing adventures within the land of Jorvik! \n\nIt's time to take your stable to the next level, with the Stable Styling Update! We've got brand-new decorations to customize your paddock and inside your barn. Make your stable truly YOU!\n\n• Complete fun daily tasks to keep your foal healthy and happy!\n• Watch your newborn foal grow up to become a beautiful horse!\n• Dress up horses with bows in the Beauty Salon!\n• Grow treats to feed your horses and foals in your own Garden!\n• Keep up to 21 horses in your very own horse stable!\n• Watch your horses play together in the paddock!\n• Choose your ideal horse breed & variation!\n• App Only Exclusive Coat Colors!\n• New horses and game content added frequently!\n\nBut once your foal is all grown up the fun’s just getting started, as it can join you on amazing adventures in Star Stable Online, the worlds biggest online horse game and available on desktop and mobile!*\n\nFor all the latest Star Stable news, visit us at:\n\nwww.starstable.com/ssh\nInstagram.com/StarStableOnline\nFacebook.com/StarStable\nTwitter.com/StarStable\n\n*A Star Stable Online account and Star Coins are necessary for transferring.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5a/4d/ee/5a4dee82-3779-2671-f6a2-47e8104e21b0/screenshot_01_news_feature_2208_x1242_IOS_EN.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/b0/73/97b0739e-bf5c-f998-e4d4-7d24dae09dce/309c2ad2-f72c-4e95-835b-c4e2d7d80f90_5.5_paddock.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/cf/e0/1bcfe03f-b2b2-3374-216e-38874e53d408/02bd865c-d26f-4578-858e-d920efd95843_5.5_minigame_brush.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/83/51/9f8351f2-21b2-9224-48dd-0fce15cf5969/81cd5943-df20-4508-be88-c472a3c1f887_5.5_farming.png/406x228bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/star-stable-horses/id1126342383?uo=4",
+    "store": "appstore"
+  },
+  "Star Wars Galactic Racer（Galactic Racer）": null,
+  "007: First Light": null,
+  "Zero Parades: For Dead Spies": null,
+  "Blood of the Dawnwalker": null,
+  "Clive Barker's Hellraiser: Revival": {
+    "name": "Clive Barker's Hellraiser: Revival",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/d1e7111b93b6a8b3eb029908887648348c2c55e6/header.jpg?t=1796037896",
+    "description": "Experience a new chapter in the legendary horror series like never before. Clive Barker's Hellraiser: Revival takes first-person action horror survival to the next level. Wield the powers of the Genesis Configuration puzzle box to survive your bargain with the infamous Pinhead.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/ee693688114623ede11637a3aceeb24636b85fae/ss_ee693688114623ede11637a3aceeb24636b85fae.600x338.jpg?t=1796037896",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/957f5c82ab19603419738c47e96f4a4c750e8214/ss_957f5c82ab19603419738c47e96f4a4c750e8214.600x338.jpg?t=1796037896",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/678f626dbe4c7aee9a9be3adc7d8fe40749b14ce/ss_678f626dbe4c7aee9a9be3adc7d8fe40749b14ce.600x338.jpg?t=1796037896",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/21d919f04b42d75acc471040851b9b34fe39fee1/ss_21d919f04b42d75acc471040851b9b34fe39fee1.600x338.jpg?t=1796037896"
+    ],
+    "store_url": "https://store.steampowered.com/app/1551980",
+    "store": "steam"
+  },
+  "Penguin Colony": {
+    "name": "Penguin Colony",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3695930/635ab46535a91159e6e08bbbdb3b057f3e095e29/header.jpg?t=1795802856",
+    "description": "Cosmic horror, through the eyes of a penguin. Rival human factions have come to your home in the Antarctic, seeking an ancient and inconceivable being. Observe their descent into insanity in this faithful re-imagining of H.P. Lovecraft’s At the Mountains of Madness, and other stories.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3695930/90f0a3e4fd46e4f530ea5d830842a40c3eb884d7/ss_90f0a3e4fd46e4f530ea5d830842a40c3eb884d7.600x338.jpg?t=1795802856",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3695930/1eeda18fb93b8026d4aff96a435f19973482ec85/ss_1eeda18fb93b8026d4aff96a435f19973482ec85.600x338.jpg?t=1795802856",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3695930/38d9b21f07bc05fe293ae7db9f0ecadf56a454e5/ss_38d9b21f07bc05fe293ae7db9f0ecadf56a454e5.600x338.jpg?t=1795802856",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3695930/5297d0f1c90e94a40d931ea2a616dfbeaae37bdb/ss_5297d0f1c90e94a40d931ea2a616dfbeaae37bdb.600x338.jpg?t=1795802856"
+    ],
+    "store_url": "https://store.steampowered.com/app/3695930",
+    "store": "steam"
   }
 }
