@@ -18766,5 +18766,20 @@
     ],
     "store_url": "https://store.steampowered.com/app/3695930",
     "store": "steam"
+  },
+  "Batman: Arkham Shadow": null,
+  "Marvel's Iron Man VR": null,
+  "République": {
+    "name": "République",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/38/6c/32/386c328d-7c19-407e-06c6-f97ba57330dc/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-9.png/512x512bb.jpg",
+    "description": "République’s massive Fall 2018 update includes over 1000 fixes and new features, including:\n\n•\tFREE EPISODE ONE: Players can now access Episode 1: Exordium free of charge! Episodes 2-5 can unlocked with a single in-app purchase\n•\t3 Unique Costumes: For the very first time on mobile, players can access three costumes for Hope that not only look cool, but change the way you play…\no\tRunner: Hope becomes ultra-fast, and a timer records your speedrun progress\no\tPrizrak: Unlocks unlimited TASER® shots\no\tStudent: Turns off auto-save and randomizes weapon drops. Players must collect Tapes to save their game at Beast terminals. For hardcore République players only!\n•\tBluetooth Gamepad Support + New Control Scheme: mobile players can now control Hope directly with a Bluetooth gamepad, just like the console version\n•\tLightning fast speeds: République now runs at 60FPS on iPhone X\n•\tImproved performance, frame rate, and visuals across all devices\n•\tFREE documentary series: Our six-part documentary, THE MAKING OF RÉPUBLIQUE, is now available for free\n•\tAnd much, much more! \n\nDeveloped over five years by industry veterans (Metal Gear Solid, Halo, F.E.A.R.), RÉPUBLIQUE is a thrilling and topical stealth-action game that explores the perils of government surveillance in the Internet Age.\n\n•\tPOLYGON - \"A must-play experience in 2014.\"\n•\tIGN - \"Special, new, and necessary.\"\n•\tTOUCH ARCADE (5/5) - \"Shaping up to be a masterpiece.\"\n•\tWINNER - “Excellence in Storytelling,” International Mobile Game Awards\n•\tTHE WASHINGTON POST - \"Sets a new benchmark for mobile game quality.\"\n\nYou receive a call from Hope, a woman trapped inside a mysterious totalitarian state. By hacking into the nation's elaborate surveillance network and taking control, you guide Hope through a web of danger and deception across five thrilling episodes.\n\n•\tOne Touch stealth action gameplay\n•\tImmersive puzzles and strategic choices\n•\tInnovative, interactive developer commentary (in-app purchase)\n•\tFully translated in English, French, German, Spanish, Russian and Portuguese\n•\tIncredible voiceover performances, starring:\n     o\t  Rena Strober\n     o\t  David Hayter (Metal Gear Solid)\n     o\t  Jennifer Hale (Mass Effect, BioShock Infinite)\n     o\t  Dwight Schultz (killer7, Star Trek)\n     o\t  Khary Payton (Metal Gear Solid 4)\n\nTechnical Notes:\n\n• Not optimized for iPhone 4\n• Close all running apps to improve performance and stability",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/82/86/03/828603f0-10fb-148a-a383-5419f36f0f6c/mzl.tcrvqokn.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/b4/c8/61/b4c8611f-115f-ebc7-0dc2-141997b37a28/mzl.tahnnyty.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/3a/03/fe/3a03fe5d-dc4b-53bb-797e-f34d8e2e713f/mzl.mrbknzyt.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/23/07/91/23079198-f8fb-452c-42cd-615881f8ce25/mzl.gfnezqiq.png/406x228bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/r%C3%A9publique/id687888390?uo=4",
+    "store": "appstore"
   }
 }
