@@ -18682,5 +18682,46 @@
   "League of Legends: Wreck the Nexus": null,
   "Teamfight Tactics: Spatula Smackdown": null,
   "Creatures of Sonaria": null,
-  "World // Zero": null
+  "World // Zero": null,
+  "Arkheron": {
+    "name": "Arkheron",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/30aa0db1b4ee4eb19c72add82f8453f17053d309/header.jpg?t=1796697311",
+    "description": "Arkheron is a fast-paced, team-based PvP game where items grant powerful abilities to master. Combine them to outplay rival teams with skill and creativity as you fight your way up the Tower. Every run challenges you to adapt, survive, and master new combinations.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/42a64d60af20b506400349ddec966b61cf410b56/ss_42a64d60af20b506400349ddec966b61cf410b56.600x338.jpg?t=1796697311",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/429efecf880539f588dad4fc0363709da61eef8c/ss_429efecf880539f588dad4fc0363709da61eef8c.600x338.jpg?t=1796697311",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/c3669a7770e576344d96ca1828a851a66ff44590/ss_c3669a7770e576344d96ca1828a851a66ff44590.600x338.jpg?t=1796697311",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/fd144c09c0b460d6f8c7c2f115817dd596242eb3/ss_fd144c09c0b460d6f8c7c2f115817dd596242eb3.600x338.jpg?t=1796697311"
+    ],
+    "store_url": "https://store.steampowered.com/app/3333850",
+    "store": "steam"
+  },
+  "Starcraft": {
+    "name": "StarDB - StarCraft Info",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/68/a1/6768a1c8-7e83-0c9f-7efe-3fd6d2b9bda3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "description": "StarDB is a complete, offline database for the classic real-time strategy game StarCraft: Brood War.\n\n■ 43 Units\n- Cost, HP, shields, armor, supply, cargo size\n- Build time, attack cooldown, range, movement speed, sight, unit size\n- Damage type (Normal / Concussive / Explosive) with the damage ratio per unit size\n- How and when to use each unit, plus what it is strong and weak against\n- Abilities and special powers explained\n\n■ 51 Buildings\n- Base stats and construction time\n- Upgrades and their costs\n\n■ 27 Build Orders\n- All nine matchups, mirrors included (PvP, TvT, ZvZ)\n- One beginner, one intermediate and one advanced build per matchup\n- Supply timings with step-by-step notes\n\n■ 24 Maps\n- Official maps used in Proleague, Starleague, MSL and ASL\n- Minimap, player count, creator, map size, tileset\n- Search and filter by name or player count\n\n■ Races\nZerg, Protoss and Terran with their strengths and weaknesses\n\n■ More\n- Works fully offline\n- Filter by race, search in both Korean and English\n- High-resolution image viewer (pinch-to-zoom, double-tap)\n- Clean dark theme\n\nStarDB is an unofficial fan-made reference and is not affiliated with or endorsed by Blizzard Entertainment.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/04/48/5604488f-fd34-3645-9e03-dc4a6393f36f/en_6.7_1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/54/f9/0254f998-64a0-581b-f9d3-9f00396ee130/en_6.7_2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/fa/11/16fa11b4-a688-f923-7065-d6b7f06f1c7c/en_6.7_3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/48/b8/84/48b88494-ce53-2389-e980-2b8011d19195/en_6.7_4.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/stardb-starcraft-info/id6474464704?uo=4",
+    "store": "appstore"
+  },
+  "Starcraft: Brood War": null,
+  "Warcraft III: Reign of Chaos": null,
+  "Vaultbreakers": {
+    "name": "Vaultbreakers Demo",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4488770/51fb578fe949ecab3ddfb9762d3937d7ff7c0545/header.jpg?t=1795190864",
+    "description": "Vaultbreakers is a top-down Extraction RPG where you go on PvE or PvPvE adventures. Build your haven, loot ancient artifacts that shape your playstyle, and explore a vast, corrupted world, alone or with friends. Use preparation, knowledge, and skills to clear your path to the Dragonvault.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4488770/4d04004ea1bb3446f57c8020d8dbad482c686987/ss_4d04004ea1bb3446f57c8020d8dbad482c686987.600x338.jpg?t=1795190864",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4488770/2c681595e508ba9d93c83942c45ad5b8b66a267d/ss_2c681595e508ba9d93c83942c45ad5b8b66a267d.600x338.jpg?t=1795190864",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4488770/abd94c45c96fc525532601520fb3a36dfa12dbd7/ss_abd94c45c96fc525532601520fb3a36dfa12dbd7.600x338.jpg?t=1795190864",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4488770/aaca7c3ed735fabc12cc228ba0bfd48c62566698/ss_aaca7c3ed735fabc12cc228ba0bfd48c62566698.600x338.jpg?t=1795190864"
+    ],
+    "store_url": "https://store.steampowered.com/app/4488770",
+    "store": "steam"
+  }
 }
