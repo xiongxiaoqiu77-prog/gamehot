@@ -19034,5 +19034,23 @@
     ],
     "store_url": "https://apps.apple.com/us/app/siriusxm-music-sports-news/id317951436?uo=4",
     "store": "appstore"
-  }
+  },
+  "Indiana Jones and the Fate of Atlantis": null,
+  "Monkey Island 2": null,
+  "Indiana Jones and his Desktop Adventures": null,
+  "Star Wars: Yoda Stories": {
+    "name": "Star Wars",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/15/e0/1915e09c-1242-10f0-295b-b30d2e8ecbb6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "The Star Wars app is your official mobile connection to a galaxy far, far away.\nWith a dynamic interface, the Star Wars app immerses you in breaking news, rich media, social updates, special events, and interactive features. Here’s where the fun begins:\n\n-Get instant notifications on big announcements, including trailer releases and movie news\n-Theme your app with Light Side, Dark Side, or Droid interfaces, each containing different designs, sounds, and animations\n-Take and share a Star Wars “selfie” in various iconic costumes and settings, including Jedi, Princess Leia (with hair buns), Han Solo’s carbon freeze, and more\n-Get Star Wars-themed weather and five-day forecasts, featuring in-universe planets and locales\n-Play classic sound clips and sound effects from your favorite Star Wars characters, creatures, weapons, vehicles, and scenes\n-Watch official Star Wars videos, including movie trailers, The Star Wars Show, behind-the-scenes featurettes, and more\n-Read official Star Wars news and blogs from StarWars.com, including creator interviews, and more\n-Share emojis, animated GIFs, and stickers with your friends and family\n\nNOTE: For the best experience, we recommend using this app on an iPhone 5 or higher running iOS 9.0 and above. Headphones are suggested, especially for Force Trainer. Use Wi-Fi if experiencing connection or loading difficulties.\nThis app contains advertising messages as well as advertising for The Walt Disney Family of Companies.\nPrivacy Policy – http://disneyprivacycenter.com\nTerms of Use – http://disneytermsofuse.com\nYour California Privacy Rights – https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/your-california-privacy-rights/\nDo Not Sell My Information – https://privacy.thewaltdisneycompany.com/en/dnsmi\nLEGAL DISCLAIMER: Before you download this experience, please consider that this app contains social media links and content, registration to create or sign in using a Star Wars ID account, and push notifications to let you know when we have updates like breaking news, additional content or new features.\nPlease note that this is an English language app with limited features available in local languages. Some versions include regional social feeds.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/95/07/df/9507df80-73ef-f81a-f546-c23a2e704e31/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/64/79/64/647964ee-05d4-4bba-8de6-197e9de24428/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/e4/da/4e/e4da4e65-3035-c29c-5450-8f93b2a511bc/pr_source.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/01/10/ce/0110cef3-d0cd-ea1a-fe83-7840800547c2/pr_source.jpg/392x696bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/star-wars/id960108075?uo=4",
+    "store": "appstore"
+  },
+  "RTX: Red Rock": null,
+  "The Ghosts of Evelyn Stone: Beyond": null
 }
