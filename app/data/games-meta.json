@@ -19052,5 +19052,21 @@
     "store": "appstore"
   },
   "RTX: Red Rock": null,
-  "The Ghosts of Evelyn Stone: Beyond": null
+  "The Ghosts of Evelyn Stone: Beyond": null,
+  "GTA IV": null,
+  "High Tail": null,
+  "Mecha Chameleon": null,
+  "Global": {
+    "name": "Global CU",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/ce/0c/fbce0cbc-4d54-67f5-f1fe-af936ec042ec/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "description": "Global CU\n\nTake advanced control of your finances with enhanced card management, budgeting tools, and the ability to connect your other financial accounts—all in one place. Say hello to your everyday financial app!\n\n• Advanced card controls: Set how, where, and how much your card can be used, online, in-store, contactless, or at ATMs, at home or abroad, with custom spending limits. \n\n• Merchant controls: See merchants who stored your card for faster checkout and manage recurring payments to spot and cancel unwanted subscriptions. \n\n• Card security: Instantly lock or unlock your card and set or reset your debit card PIN anytime. \n\n• Card notifications: Get alerts on card spending and view pending and recent transactions to catch unauthorized charges quickly. \n\n• Money management: Deposit checks, pay bills, transfer funds between institutions, send money to friends, and track your spending. \n\n• Direct deposit switch: Set up or switch your paycheck in minutes and get paid up to 3 days sooner with Global's Early Payday. \n\n• Budgeting and tracking: See where your money goes with personalized budgets and automatic transaction categorization. \n\n• Stay informed: Set custom alerts for spending, low balances, large deposits or withdrawals, budget overages, and bill and debt payment reminders. \n\nSupport\nContact the Member Service Center 24/7/365\n800-525-9094\nGlobalCUMSC@globalcu.org\n\nInsured by NCUA.\n© 2026 Global Federal Credit Union. All Rights Reserved.\nThe Global Credit Union Logo is a registered trademark of Global Federal Credit Union.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/45/5f/ca455f98-9779-448c-c4d4-71f56e99581c/01_Splash_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/c9/0e/d6c90eae-5fed-9127-88d0-fa0cc3321c72/02_Splash_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/37/42/293742b2-e5b5-a0a4-d2a1-ac92260f9746/03_Account_Details.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/ae/63/ebae637b-0834-e1fd-a97b-00832c2671df/04_Transaction_details.png/392x696bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/global-cu/id1658819363?uo=4",
+    "store": "appstore"
+  }
 }
