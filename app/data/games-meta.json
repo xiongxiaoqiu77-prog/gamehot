@@ -19204,5 +19204,33 @@
     ],
     "store_url": "https://store.steampowered.com/app/3949040",
     "store": "steam"
-  }
+  },
+  "War Fantasy": {
+    "name": "War Fantasy",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4657920/1fdf2641f610b451f1ec29d68f44c99699ba062d/header.jpg?t=1786841789",
+    "description": "A psychological horror game where a demented commanding officer controls your every move, and the line between war simulation and real war dissolves into impossible, stunning spaces. You are not a soldier. You are being made into one.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4657920/4f8f68361ac751798e207567f96328dc863ffdbe/ss_4f8f68361ac751798e207567f96328dc863ffdbe.600x338.jpg?t=1786841789",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4657920/dcdc9f6e8043f15a7c7484b5b45c5d1b40180ef2/ss_dcdc9f6e8043f15a7c7484b5b45c5d1b40180ef2.600x338.jpg?t=1786841789",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4657920/b68739007faa49127be8f98adc8d8d1050bde4f5/ss_b68739007faa49127be8f98adc8d8d1050bde4f5.600x338.jpg?t=1786841789",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4657920/56e40f59443cd554530f4c3c76663b37064ddac7/ss_56e40f59443cd554530f4c3c76663b37064ddac7.600x338.jpg?t=1786841789"
+    ],
+    "store_url": "https://store.steampowered.com/app/4657920",
+    "store": "steam"
+  },
+  "The Stanley Parable": {
+    "name": "The Stanley Parable: UD",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/78/87/24788750-47d0-03cd-2ca9-9faa944e1bb5/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    "description": "The Stanley Parable: Ultra Deluxe is an expanded re-imagining of the critically acclaimed, award winning indie game The Stanley Parable from 2013.\n\nEverything that was in the original Stanley Parable is here, preserved just like it was back in 2013. But The Stanley Parable: Ultra Deluxe also dramatically expands the world of the original game with new content, new choices, and new secrets to uncover. The labyrinth has just gotten bigger.\n\n\nIn addition, the game has been visually upgraded to reflect modern technology while faithfully preserving the tone of the original game. Accessibility features have also been added to the game, including localization of in-world text, colorblind options, and content warnings.\n\nAnd just as before, the impeccable voicework of Kevan Brighting will accompany you every step of the way.\n\nIn The Stanley Parable: Ultra Deluxe, everything you remember has been recreated, yet it's different somehow. We've been here before, haven't we? Is Stanley still the same as he was back then? Or is it you who has changed?",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/c1/ce/f3c1ceaa-47ad-687b-f18b-de9a7547fa56/99920111-16eb-4015-b7b0-e5e1334fbb25_TSPUD_Screenshot_04_Vertical.PNG/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/82/6f/23826f33-4078-4415-b70a-d5aec91b5d56/3273a473-9ff2-4ee8-a193-02375cd59cd2_TSPUD_Screenshot_03_Vertical.PNG/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ce/51/e5/ce51e5ec-9528-7e51-eba3-0fd1bf3f6dcb/eda5968c-f275-4b64-b0be-02328cf54cc6_TSPUD_Screenshot_12_Vertical.PNG/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/80/ec/4180ecce-5b3c-b815-1f71-af19b47d840c/8d8ecbba-73a3-4fa8-a82b-4737f4ec21f5_TSPUD_Screenshot_19_Vertical.PNG/392x696bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/the-stanley-parable-ud/id6479513152?uo=4",
+    "store": "appstore"
+  },
+  "Call of Duty: Modern Warfare": null,
+  "Warzone Mobile": null
 }
