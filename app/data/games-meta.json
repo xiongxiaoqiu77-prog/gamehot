@@ -19512,5 +19512,145 @@
     "store_url": "https://store.steampowered.com/app/359550",
     "store": "steam"
   },
-  "Lagos Life": null
+  "Lagos Life": null,
+  "Spirit City: Lofi Sessions": {
+    "name": "Spirit City: Lofi Sessions",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2113850/dde323de28b5db2af88e7fda53ed3c4dc34280bf/header.jpg?t=1795444799",
+    "description": "Spirit City: Lofi Sessions is a gamified focus tool, set to a soothing lofi soundtrack. Discover and collect Spirits, customize your cozy virtual space, and facilitate your real-life tasks with a collection of handy features designed to improve concentration and ease stress.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2113850/7d288079dbc0eb12cb613ff81680f811f2d7fc42/ss_7d288079dbc0eb12cb613ff81680f811f2d7fc42.600x338.jpg?t=1795444799",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2113850/07fc8ec7afb3d57d20a2f1a1bea603b6ea900db7/ss_07fc8ec7afb3d57d20a2f1a1bea603b6ea900db7.600x338.jpg?t=1795444799",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2113850/64d244abbf941fea7c7e888dd768dc3da5b2ba1d/ss_64d244abbf941fea7c7e888dd768dc3da5b2ba1d.600x338.jpg?t=1795444799",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2113850/3e658bb6f05cfa15d8868645a22c04a4fc5fda53/ss_3e658bb6f05cfa15d8868645a22c04a4fc5fda53.600x338.jpg?t=1795444799"
+    ],
+    "store_url": "https://store.steampowered.com/app/2113850",
+    "store": "steam"
+  },
+  "Between Horizons": {
+    "name": "Between Horizons – A Sci-Fi Detective Adventure",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1921980/f2d93b23eed05fc2216f3759d08505c9dcab177b/header.jpg?t=1795971300",
+    "description": "Between Horizons is a narrative 2.5D sci-fi detective adventure. 33 years into the Zephyr's journey, its mission is suddenly jeopardized. Can you find the culprit before it's too late? Experience an enthralling story set in a semi-open world that branches and ends based on your choices.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1921980/ss_e3e2cb0292d23ba3f1f4ebc5453ddffc371d04db.600x338.jpg?t=1795971300",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1921980/ss_131fc57dbceb1c3260c046672c995735b81432a9.600x338.jpg?t=1795971300",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1921980/bc055507626a05b63d33beefd1d0fe3a3d2b07ff/ss_bc055507626a05b63d33beefd1d0fe3a3d2b07ff.600x338.jpg?t=1795971300",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1921980/e4e692b620f939f7b1613e8df913dc675cc2aba9/ss_e4e692b620f939f7b1613e8df913dc675cc2aba9.600x338.jpg?t=1795971300"
+    ],
+    "store_url": "https://store.steampowered.com/app/1921980",
+    "store": "steam"
+  },
+  "Drywall Eating Simulator": {
+    "name": "Drywall Eating Simulator",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749110/71d09187549dccf91e31e6bde5f68c24c32f6690/header.jpg?t=1796315986",
+    "description": "A bite-sized (literally) comedic adventure where you relieve the stress of ordinary life by biting through walls. Therapy is expensive, but drywall is plentiful.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749110/8363ce9b117a4c3bea37d8cb647b5efebf7b8370/ss_8363ce9b117a4c3bea37d8cb647b5efebf7b8370.600x338.jpg?t=1796315986",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749110/7f7dbf2793d311d10875d45e594ce5a8509760e5/ss_7f7dbf2793d311d10875d45e594ce5a8509760e5.600x338.jpg?t=1796315986",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749110/defb9d2f37f58fa99aea77d3e7397d8f53302354/ss_defb9d2f37f58fa99aea77d3e7397d8f53302354.600x338.jpg?t=1796315986",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749110/ec3db2aba5365d532058a748f9cadc36d64af88a/ss_ec3db2aba5365d532058a748f9cadc36d64af88a.600x338.jpg?t=1796315986"
+    ],
+    "store_url": "https://store.steampowered.com/app/3749110",
+    "store": "steam"
+  },
+  "Tainted": {
+    "name": "Tainted Grail Companion",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/aa/46/d2aa46a9-436c-c37d-38f4-9d00bb3a1f86/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "description": "Our Companion offers Tainted Grail player easy access to a full, up-to-date, dynamic Exploration Journal and other useful features.   \n\nACTIVE EXPLORATION JOURNAL\nAn entire Exploration Journal at your fingertips, with easy location picker and clickable choices.\n\nREQUIREMENT CHECKS\nConfirmation boxes with choice requirements reduce the chance for mistakes. \n\nCAMPAIGN HELP\nAre you stuck in your Chapter with no idea how to progress? Our Help feature offers players additional hints and information, depending on their current Chapter of the game. \n\nOFFICIAL SUNDTRACK \nOfficial Tainted Grail music to get you into the mood for exploration. \n\nLATEST UPDATES\nOur live Exploration Journal in the Tainted Grail Companion was updated with every issued fix and patch, and will always remain the most current edition of the Journal.\n \nMORE TO COME\nStay tuned for news about voiceover, as well as support for other languages and other Tainted Grail campaigns.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/5e/6a/cc5e6afa-c344-30ac-2121-992faa87a81c/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/92/2e/27922ecf-70b5-b9eb-a50c-2151b6254e09/e0fa8779-d6c1-4ae6-af28-f5e7ece368dd_1242x2208.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/ee/e3/f8eee36f-a66b-50a5-c383-03276864c753/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/ab/8b/22ab8bf5-b80a-8a28-014b-e438fdd09a9b/pr_source.png/392x696bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/tainted-grail-companion/id1514558549?uo=4",
+    "store": "appstore"
+  },
+  "Heidi's Legacy": {
+    "name": "Heidi's Legacy: Mountains Calling",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3589430/a271122a44c92214ba5e15212077db8a87a93445/header.jpg?t=1796825289",
+    "description": "Heidi's Legacy is a cozy narrative sim where you care for goats, craft mountain goods, and help villagers rebuild their lives. Experience a peaceful pastoral life, inspired by the Heidi novels, celebrating nature, healing, community, and self-discovery.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3589430/ea442afe3b4c111d75082517ab2d86628ea9221c/ss_ea442afe3b4c111d75082517ab2d86628ea9221c.600x338.jpg?t=1796825289",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3589430/cc0285a2a637904782920b2afe4e040ab0bfa4dd/ss_cc0285a2a637904782920b2afe4e040ab0bfa4dd.600x338.jpg?t=1796825289",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3589430/264c8b6cf614d1eb9ba8f82250cbebb077c139e3/ss_264c8b6cf614d1eb9ba8f82250cbebb077c139e3.600x338.jpg?t=1796825289",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3589430/1a91ca336d62e32eb60837706bea088e6b5d3c13/ss_1a91ca336d62e32eb60837706bea088e6b5d3c13.600x338.jpg?t=1796825289"
+    ],
+    "store_url": "https://store.steampowered.com/app/3589430",
+    "store": "steam"
+  },
+  "Oh Apollo": {
+    "name": "Oh Apollo!",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4406930/f9f4a14c372178f5eddb6de7edab463d8feccb71/header.jpg?t=1796906575",
+    "description": "A hilarious cozy oracle sim set in ancient Greece! Tell (and shape!) the future, befriend a sassy God, and restore your temple back to former glory.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4406930/e6df7d0db7509143fa2505fd3e8dcc2170b892ea/ss_e6df7d0db7509143fa2505fd3e8dcc2170b892ea.600x338.jpg?t=1796906575",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4406930/1f8ef421add53d99913cbac895791daa7a6f4886/ss_1f8ef421add53d99913cbac895791daa7a6f4886.600x338.jpg?t=1796906575",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4406930/190525c0f9f19a496cb950146633bdf361d23889/ss_190525c0f9f19a496cb950146633bdf361d23889.600x338.jpg?t=1796906575",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4406930/0948176e7208b9a210366c6723a4230ba35b2559/ss_0948176e7208b9a210366c6723a4230ba35b2559.600x338.jpg?t=1796906575"
+    ],
+    "store_url": "https://store.steampowered.com/app/4406930",
+    "store": "steam"
+  },
+  "Lost & Found: A This Bed We Made Story": {
+    "name": "Lost & Found: A This Bed We Made Story",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4333200/caf57de3c95418c29f8d3bfdc4e22e8bf87b9cd6/header.jpg?t=1786585491",
+    "description": "Lost &amp; Found is a standalone, short story game taking place aboard a 1960s transatlantic ship. Play as Sophie Roy in her new job as a stewardess, and help solve a curious series of thefts in this narrative-driven mystery set after the events of This Bed We Made.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4333200/bda85db898c09ac5c206af2af8fb2e3cc13d42a9/ss_bda85db898c09ac5c206af2af8fb2e3cc13d42a9.600x338.jpg?t=1786585491",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4333200/aeee9fd8b10bbc67eba780d29c702172a54a7622/ss_aeee9fd8b10bbc67eba780d29c702172a54a7622.600x338.jpg?t=1786585491",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4333200/000732cc43510c71cc52424c947c4df979296711/ss_000732cc43510c71cc52424c947c4df979296711.600x338.jpg?t=1786585491",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4333200/9878e2c73cef2cbf802538708cf478e68146eea9/ss_9878e2c73cef2cbf802538708cf478e68146eea9.600x338.jpg?t=1786585491"
+    ],
+    "store_url": "https://store.steampowered.com/app/4333200",
+    "store": "steam"
+  },
+  "Drawnsters": {
+    "name": "Drawnsters",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4999030/3c603d3cd091298dca574624a3da82a8cb945cc5/header.jpg?t=1796919256",
+    "description": "Drawnsters is a party game where you and your friends make up monster cards and battle them to the death!! The monster cards, not the friends.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4999030/e0e06f9a9b0fb9336065abf0d4eb41d48c10f845/ss_e0e06f9a9b0fb9336065abf0d4eb41d48c10f845.600x338.jpg?t=1796919256",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4999030/449e52756355d6c4562633e1b0949ee4c2f49ffc/ss_449e52756355d6c4562633e1b0949ee4c2f49ffc.600x338.jpg?t=1796919256",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4999030/0a969ada362683ce537db0e61295678048b2c25e/ss_0a969ada362683ce537db0e61295678048b2c25e.600x338.jpg?t=1796919256",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4999030/b55719cf1eab54787752dff7f1c037c6088443d7/ss_b55719cf1eab54787752dff7f1c037c6088443d7.600x338.jpg?t=1796919256"
+    ],
+    "store_url": "https://store.steampowered.com/app/4999030",
+    "store": "steam"
+  },
+  "Wish Upon a Llama": {
+    "name": "Wish Upon A Llama",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2262630/b5c24badf75380c16ae29ff8e5181dfcf256f6b4/header.jpg?t=1796947654",
+    "description": "Wish Upon A Llama is a cozy life sim RPG for animal lovers! As Llama Town's rancher, breed and raise adorable furry friends while rekindling a forgotten bond between the community and animals. Get to know the townsfolk, build lasting friendships, and perhaps discover romance. Adventure awaits!",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2262630/ss_c77428d0045d09a0363a75cf73296eba0d4c8f92.600x338.jpg?t=1796947654",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2262630/69946033ad3ade60687839e295daf3132e046111/ss_69946033ad3ade60687839e295daf3132e046111.600x338.jpg?t=1796947654",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2262630/dbf65dc33eee387ae669117a1d4ce79c70b08347/ss_dbf65dc33eee387ae669117a1d4ce79c70b08347.600x338.jpg?t=1796947654",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2262630/905631661ac385886d5a0e3ee1ac4024f4b9dd09/ss_905631661ac385886d5a0e3ee1ac4024f4b9dd09.600x338.jpg?t=1796947654"
+    ],
+    "store_url": "https://store.steampowered.com/app/2262630",
+    "store": "steam"
+  },
+  "Hitman World of Assassination": {
+    "name": "HITMAN World of Assassination",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/9b/87/899b8712-713e-4f28-e40f-d67c0ab70dbf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "description": "Become Agent 47, the ultimate stealth assassin.\n\nTravel to massive sandbox locations full of opportunities, from exquisite palais in Paris to beautiful coastal town of Italy to complete your contracts.\n\nPlay the ICA Training Facility missions (tutorial) and Sebastian Principle Escalation in Dubai for free. Unlock additional content in the app. \n- More than 100 hours of content available, for endless replayability. \n- Use disguises, gadgets, distractions, and the environment for flawless executions. Creativity is your deadliest weapon.\n- Replay missions to complete difficult challenges and unlock additional gear.\n \nHITMAN Freelancer\nPush your skills further in a high-risk roguelike mode that rewards careful planning lethal precision, and customize your own safehouse as you progress.\n \nOptimized for mobile. Controller supported. Keyboard and mouse not supported.\n \nHITMAN World of Assassination full application is approximately 48GB.\n\nImportant Note: The installation process requires that you have at least twice the size of the application in free storage space available. We recommend downloading the data in an environment with good connectivity.\n\nEstimated download time based on connection speed:\n- 10 Mbps - Over 6 hours\n- 100 Mbps - 30 to 40 minutes\n- 3000 Mbps - 8 - 10 minutes\n\nEach Location varies between ~2-4 GB, excluding shared game data. Locations can be downloaded, installed or deleted separately.\nThis is managed in the “Store” menu, select the Location and “Delete Game Data”, at the bottom left of the screen.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/ff/49/5eff4940-fbda-9538-5504-8a7a2a667b6d/iPhone-Screenshot-1_2736x1260.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/38/0c/ac380c81-28e1-954e-b26d-f27f49692ee3/iPhone-Screenshot-2_2736x1260.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/61/c6/3e61c657-b2a4-7aa8-cea3-e24eb0d1a0ab/iPhone-Screenshot-3_2736x1260.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/75/1e/34/751e34e4-7c4f-2f0c-c28c-bc2d53c93b9b/IPhone_6_9_Inch_2796x1290.jpg/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/hitman-world-of-assassination/id6742786366?uo=4",
+    "store": "appstore"
+  },
+  "Far Cry 6": {
+    "name": "Far Cry 6 - HD Textures",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2432590/header.jpg?t=1706822045",
+    "description": "The HD texture pack for Far Cry® 6 allows for a better visual experience in the game.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2432590/ss_cc9d7211c90049ab56c43bd9bf8f581a2400f7d2.600x338.jpg?t=1706822045"
+    ],
+    "store_url": "https://store.steampowered.com/app/2432590",
+    "store": "steam"
+  }
 }
