@@ -1,20 +1,36 @@
 {
-  "updated": "2026-12-12",
-  "generated_at": "2026-12-12T07:00:34.918096",
+  "updated": "2026-12-13",
+  "generated_at": "2026-12-13T07:00:02.948143",
   "articles": [
     {
-      "id": "550a494993",
-      "title": "迪士尼的 Fortnite 交易将儿童引向游戏成瘾经济",
-      "summary": "Bloomberg 报道迪士尼与 Fortnite 合作如何把儿童用户带入游戏成瘾经济，涉及游戏变现、儿童保护和行业伦理。对休闲游戏从业者理解用户获取、付费设计与合规风险有参考价值。",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaTNXdlI3MmdpYUxJUDhpc2Y5WVROUUpERGVJS0V2R0x5VE1TLVJhTHRGaHFhN2g4eDZsRmd0ZGFuU0NSU25xYWpwUThUdU0zRzhqNUJXT2ExdWpQd212QU1YaTFPejdWb3pwVmxnMm9sUG16WE5fT1kzM2pjNzdXSHNFWjhReXBUYnZrU3h1MFFMLTR0QzZ4c3BMcW9jS3F5alg3b21QVU1wV1J1MFRLbF9ycjJsRlpTR2tQd1VIS09fdw?oc=5",
-      "source": "重点游戏-Disney Solitaire",
+      "id": "403c8335cd",
+      "title": "游戏行业未能参与欧盟《数字公平法案》| Week in Mobile Games 播客",
+      "summary": "本期播客围绕欧盟《数字公平法案》与手游行业最新动态展开讨论，分析行业未能有效参与监管沟通的问题。对休闲游戏从业者而言，有助于跟踪欧洲合规风向及可能影响玩法、运营的政策变化。",
+      "url": "https://www.pocketgamer.biz/week-in-mobile-games-podcast-114/",
+      "source": "Pocket Gamer Biz",
       "category": "行业资讯",
-      "score": 7,
-      "published_at": "2026-12-11T10:00:00",
+      "score": 6,
+      "published_at": "2026-12-12T15:30:00",
       "games": [
         {
-          "name": "Fortnite",
-          "desc": "一款融合大逃杀与沙盒建造玩法、具有虚拟社交和微交易体系的多人在线游戏。"
+          "name": "Crusader Kings 3",
+          "desc": "Paradox Interactive 的中世纪历史大战略游戏，结合王朝管理、角色扮演与政治阴谋。"
+        },
+        {
+          "name": "Angry Birds",
+          "desc": "Rovio 的物理弹射益智游戏系列，以弹弓发射鸟类攻击猪的堡垒为核心玩法，并扩展到影视。"
+        },
+        {
+          "name": "Honor of Kings",
+          "desc": "腾讯的 5v5 MOBA 手游，主打英雄对战、团队竞技和移动端多人竞技。"
+        },
+        {
+          "name": "PUBG Mobile",
+          "desc": "战术竞技射击手游，以百人空降、搜集装备并生存到最后为核心玩法。"
+        },
+        {
+          "name": "Top Lords",
+          "desc": "相关移动游戏榜单标题中提及的领主/策略题材游戏，正文未展开具体玩法。"
         }
       ]
     }
