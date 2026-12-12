@@ -19232,5 +19232,164 @@
     "store": "appstore"
   },
   "Call of Duty: Modern Warfare": null,
-  "Warzone Mobile": null
+  "Warzone Mobile": null,
+  "Lost Order": {
+    "name": "Lost Order",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2467240/f16ed8d77d420da2b25f0b9d89bd0fabe45d85ab/header.jpg?t=1796992877",
+    "description": "Take to the streets of Goldhaven and uncover its secrets in this cinematic RPG, featuring highly strategic turn-based battles and a gripping story brought to life with stunning visuals.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2467240/001b5574eacd693ee01cb33774df2ed5792383f2/ss_001b5574eacd693ee01cb33774df2ed5792383f2.600x338.jpg?t=1796992877",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2467240/25262565792adac6c9a11901489c59ec39651399/ss_25262565792adac6c9a11901489c59ec39651399.600x338.jpg?t=1796992877",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2467240/f7d11418ef7d5502cacdaab6fae53fde6303ad21/ss_f7d11418ef7d5502cacdaab6fae53fde6303ad21.600x338.jpg?t=1796992877",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2467240/3fe6cdf707fbbc28eb19b2bd969191d73a804d7e/ss_3fe6cdf707fbbc28eb19b2bd969191d73a804d7e.600x338.jpg?t=1796992877"
+    ],
+    "store_url": "https://store.steampowered.com/app/2467240",
+    "store": "steam"
+  },
+  "Farmland Match": {
+    "name": "Farmland Match",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/5f/13/055f13d4-9371-0824-c667-1c08cd4bdf96/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "description": "About This Game\n\nWelcome to Farmland Match! Join Mia as you match tiles, blast bombs, and solve puzzles to restore a run-down farm and rescue the animals that call it home!\n\nTeam up with handy carpenter Noah and sweet-hearted Maggie. Buddy the dog, Clara the hen, Bella the cow, and more furry and feathered friends need your help!\n\n- Thousands of fun match-3 levels\n- Easy to learn, satisfying to master\n- Outsmart tricky obstacles\n- Unlock powerful boosters\n- Restore fields, coops, barns, and more\n- Compete in events and climb the leaderboards\n\nDownload now and start your farm adventure!",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/44/fd/5444fd96-3e59-6c43-3631-1a2238e4ed72/new-3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/23/5c/70235c3b-ace1-9be0-d9f8-83b946aedb95/new-4.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/ae/f4/c1aef444-b382-ce7d-124f-baf55ddbb605/new-5.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/06/83/8b068396-5f11-1d8b-f44b-68a21d2f4b8f/new-1.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/farmland-match/id6785421213?uo=4",
+    "store": "appstore"
+  },
+  "Bugsnax+": {
+    "name": "Bugsnax",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/44/45/6a44458f-ff26-84f7-cfca-a07d6bc7b2b3/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/512x512bb.jpg",
+    "description": "Catch mysterious living snacks and feed them to your friends in this unusual island adventure!\n\nBugsnax takes you on a journey to Snaktooth Island, home of the legendary half-bug half-snack creatures, Bugsnax. Invited by intrepid explorer Elizabert Megafig, you arrive to discover your host nowhere to be found, her camp in shambles, and her followers scattered across the island alone... and hungry!\n\nIt's up to you to solve the mysteries of Snaktooth Island: What happened to Lizbert? What are Bugsnax and where do they come from? But most of all, why do they taste SO GOOD?",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/ef/ee/88/efee88c6-e8a0-7363-e104-063ed64ab296/2f5c8c0f-15d0-4385-9475-1354bcfd13d4_IMG_0021.PNG/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/00/81/49/008149d3-6a27-c9e5-a733-6990321249ad/5885d192-c97f-4a6a-aca9-927d2eb31b08_IMG_0002.PNG/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/93/9a/04/939a04b0-54d9-340a-8979-90ae98c45fb3/207ea4f6-4a4e-4dcf-ad3e-f9936b9afc9b_IMG_0004.PNG/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/12/cb/dd/12cbddc2-4dcd-cf3c-9924-81ff5dcb2026/e8052219-92f5-43ad-9cab-98d39cb0cedd_IMG_0019.PNG/406x228bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/bugsnax/id1449161497?uo=4",
+    "store": "appstore"
+  },
+  "Gothic II": {
+    "name": "Gothic II Complete Classic",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/d7/fd/81d7fd52-a3ed-e153-3e4d-94345c35cda4/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "description": "The barrier has fallen, but Khorinis has not become safer. Escaped convicts and bandits have spread across the island, and the kingdom faces an even more perilous threat. Return as the Nameless Hero in Gothic II Complete Classic, now on iOS with touch controls.\n\nExplore the city, its farms and the land beyond. Join one of three guilds, develop your skills through practice and decide how to approach more than 100 quests. The people you meet have their own routines, and your choices can lead you through the story in different ways.\nWith more than 50 hours of gameplay, over 200 weapons and spells, and more than 500 characters, there is plenty to find in Khorinis—and plenty best left alone until you are prepared. Gothic II Complete Classic includes the Night of the Raven expansion.\n\nFeatures:\n- Tailor-made touch controls and optimized UI for mobile play\n- Optional gamepad support\n- Full Game Center integration with achievements and cloud saves",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3f/42/f1/3f42f135-2060-e2a0-f7d8-d11face3cf78/02_2688x1242bb.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/a2/c6/7da2c66d-1edf-a6c3-fd62-4e6404e0432c/11_2622x1206.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/a3/08/22a308ee-54e3-e7d8-9bee-127a04532ec3/01_2688x1242bb.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/d3/53/93d3531d-a471-81f6-a283-57b2c73926d7/12_2622x1206.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/gothic-ii-complete-classic/id6754279858?uo=4",
+    "store": "appstore"
+  },
+  "ReStory": {
+    "name": "ReStory: Chill Repair Shop™",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/ed/89/46ed894b-8702-904c-d644-368bfb6288d6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "In this game, you run an electronics repair shop, meticulously restore nostalgic Y2K-era devices, including officially licensed Atari consoles, and interact with customers to experience a branching storyline with multiple endings that depend on your choices.\n\nGreet customers, take their devices in for repairs, manage your finances, and surf the web for spare parts. Relax and enjoy running your own small shop in a game created with love and respect for the one-of-a-kind vibe of the Japanese urban life in the mid-2000s.\n\nFix a variety of nostalgic devices inspired by iconic game consoles, handhelds, phones, cameras, music players, and home appliances. Carefully take each gadget apart, clean it, replace faulty parts, and assemble it back together using your trusty toolset.\n\nThe way you interact with each customer can change their lives forever. Will you report on a disturbing find inside the former gangster’s phone, or help a lovestruck student confess to his crush? Make your own choices and see how they impact the branching storyline.\n\nKey Features\n\n- relaxing electronics repair shop management\n- a wide range of nostalgic 2000s devices to repair\n- in-depth device cleaning and restoration system\n- Y2K-era web browser to hunt for spare parts\n- a variety of in-person and online orders to fulfill\n- multiple tools for device repairs\n- iconic Atari consoles, officially licensed for the game\n- customers with unique stories and dialogues\n- replayable branching storyline with choices impacting the ending\n- a distinct, chill vibe of urban life in Japan",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/c8/db/65c8db59-c11d-7d74-59ef-0f5c17769cc8/IMG_0343.PNG/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/e8/36/5fe836f8-92c5-8ede-4b76-879a3ab1e6d6/IMG_0356.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/c7/47/66c7471f-882d-a64a-c336-76b0a9a4df9d/IMG__U04300345.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/3a/2e/7b3a2e71-8e5d-1643-7952-9f9d55388f01/IMG_0335.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/restory-chill-repair-shop/id6831212598?uo=4",
+    "store": "appstore"
+  },
+  "Dead Account: Two Blue Flames": null,
+  "Don't Starve: Newhome": null,
+  "Coin Master - Board Adventure": {
+    "name": "Coin Master - Board Adventure",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/aa/bc/93aabc61-f33f-e8ce-c509-3961d4376788/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Roll, raid, and rule the board!\n\nWelcome to Coin Master: Board Adventure, where every dice roll takes you closer to riches, revenge, and all-out fun! Collect coins, attack villages, build your empire, and explore wild new boards full of surprises. It’s not just a board game - it’s a bold adventure!\n\nROLL THE DICE, MAKE YOUR MOVE\nEvery roll brings a new opportunity. Land on coin tiles to stack your fortune, shields to protect your village, or raid tiles to steal from your Coin Master friends! Just like a real board game, your strategy—and a little luck—will decide your fate.\n\nBUILD YOUR WAY TO THE TOP\nUse your loot to upgrade buildings, complete themed villages, and grow your collection. From fantasy kingdoms to tropical getaways, every board you explore unlocks new worlds to conquer.\n\nROLL AND ATTACK\nLanding on the attack tile? Time to strike! Attack villages across the map, break through defenses, and send your rivals back to square one. It's payback with a bonus.\n\nCOLLECT COINS, RAID FRIENDS\nRaid your friends’ boards and dig up massive treasures. Want more? Steal coins, disrupt their progress, and climb the ranks. Being nice won’t win you this game!\n\nCOLLECT CARDS, COMPLETE SETS\nLove collecting? Get hooked on rare card games! Gather themed cards as you play, complete sets, and earn powerful rewards. Trade with friends to finish your collection faster.\n\nPLAY CASUAL, COMPETE HARD\nWhether you're in for a quick spin or an all-day binge, Coin Master: Board Adventure delivers fun at your own pace. Play solo or team up with friends to swap cards, trade boosts, and dominate events together!\n\nWhy Players Love Coin Master: Board Adventure:\n\n- Exciting roll and attack gameplay\n\n- Strategic board movement\n\n- Build epic villages and unlock new boards\n\n- Collect coins and spend them wisely\n\n- Battle friends\n\n- Fun and competitive casual game style\n\n- Exciting card collecting and trading\n\n- Constant events, bonuses, and surprises\n\nIt’s your turn.\nAre you ready to roll your way to glory, fortune, and board domination?\nDownload Coin Master: Board Adventure now and become the master of the board!\n\nTerms of Service: https://static.moonactive.net/legal/terms.html?lang=en\nPrivacy Notice: https://static.moonactive.net/legal/privacy.html?lang=en",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/aa/96/adaa9649-fd55-c8b5-23bf-196e0d7cc30c/CMB00811_SCS.SplashNew.PiggyWildWest_1206_2622_LNG_EN.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/1c/5d/cf1c5d3e-a654-d390-09c7-14eef5951a1c/CMB_00263_Piggy_Holding1_Dice_Boss_1242_2688_LNG_EN_VER_v1_c2db928ade__U00282_U0029__U00283_U0029.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/cd/35/edcd3538-044b-f3c9-efd8-849bf495337e/CMB00675_SCS.Friends.Chest.Board.Screenshot_1206_2622_LNG_EN.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/55/b2/e955b2c5-b088-1ea4-63aa-41629ca15239/CMB00668_SCS.Egypt.Island.UI.Screenshot_1206_2622_LNG_EN.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/coin-master-board-adventure/id6745761596?uo=4",
+    "store": "appstore"
+  },
+  "Reality Bay": {
+    "name": "Reality Bay: Merge & Discover",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/77/30/c7773074-d39b-f29e-463c-c58f138ed662/NewAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Lights, camera, action! Step onto the set of Reality Bay, the ultimate destination for aspiring directors and puzzle lovers. In this world of glitz and glamour, you hold the power to transform a struggling studio into a global powerhouse by merging your way to the top.\n\nExplore the backlots of Reality Bay, where you can combine tools, props, and costumes into superior equipment while you produce the next big blockbuster. Reveal industry secrets, navigate studio drama, and help the talented cast and crew of Reality Bay reach their full potential!\n\n\nReality Bay FEATURES:\n\nMatch Items:\n• Discover fantastic objects through incredible of levels!\n• Freely drag items around the studio board and match 2 of a kind to evolve them into professional-grade gear!\n• Fulfill production requests from the crew to unlock incredible items!\n\nMeet the Cast and Crew:\n• Discover unique characters who work in Reality Bay, from eccentric directors to diva starlets!\n• Match objects to upgrade them and unlock more and more items to support you on your journey!\n\nStudio Expansion:\n• A disastrous production left the studio in ruins—collect coins and restore the sets to their former glory!\n• Design and upgrade dozens of soundstages and improve the backlot beyond your wildest dreams!\n\nWhether you are crafting a sci-fi epic or a classic romance, every merge brings you closer to the red carpet. Are you ready to take your place in director’s chair?\n\nFollow Reality Bay on Facebook and Instagram for exclusive offers and bonuses!\nFacebook: facebook.com/realitybayGame/\nInstagram: instagram.com/realitybaygame/\n\nTerms of Service: https://static.moonactive.net/legal/terms.html\nPrivacy Notice: https://static.moonactive.net/legal/privacy.html\nThe game contains in-game purchases (including randomized items)\n\nQuestions about the game? Contact us in the game by clicking on Settings > Contact Us\nOur support is also ready and waiting at:  https://support.realitybaygame.com/",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/a1/40/7ca14057-7154-aade-0c71-b5e870e9b9de/RBM00116_SCS.Sidewalk.Snow.SplashScreen_1206_2622_LNG_EN-fdd54a7f-de41-4cc7-b863-5d1150613d47.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/78/db/7478db44-a733-84ab-30bb-c7e052e72a35/RBM00052_SCS.Set.GameLaunch.WithoutCTA_02_1206_2622_LNG_EN-f3fcc2f3-94d9-4384-b5af-d8bc3cf631f3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/cf/15/3dcf15af-0c83-577d-047f-ea0f777de076/RBM00102_SCS.SplitScreen.Sadvertising.Board_1206_2622_LNG_EN-0b175375-0bb9-4e63-a6eb-40b2edd89a6d.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/d9/18/b4d91864-c4f9-d931-995c-f15ebc4fe9bc/RBM00037_SCS.UI.Screen.IOS_01_1206_2622_LNG_EN-79dcdbea-0cd4-4c26-b560-311fd6d04c8a.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/reality-bay-merge-discover/id6757261926?uo=4",
+    "store": "appstore"
+  },
+  "Besiege Together": {
+    "name": "Besiege Together",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352490/0280990bd914862f04aadc14913632ab4e1674a1/header.jpg?t=1796949280",
+    "description": "Besiege Together is a co-op castle-sieging game where you build imaginative war machines, then scramble to operate them without dying. Embark on an endless crusade of physics destruction, unlocking an arsenal of building blocks and equipment with your plunder.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352490/8ec76ec1b7947224faecdef7037ecfb1f12f70c9/ss_8ec76ec1b7947224faecdef7037ecfb1f12f70c9.600x338.jpg?t=1796949280",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352490/a8bcd1d0489beb50a67f6037b2fb43daf9bab3dc/ss_a8bcd1d0489beb50a67f6037b2fb43daf9bab3dc.600x338.jpg?t=1796949280",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352490/b0790c936016bc14dadfa2db6ef5a63892b3a6e4/ss_b0790c936016bc14dadfa2db6ef5a63892b3a6e4.600x338.jpg?t=1796949280",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352490/c6f77ec22b15ef9a59c3584a4714a12c413c1a71/ss_c6f77ec22b15ef9a59c3584a4714a12c413c1a71.600x338.jpg?t=1796949280"
+    ],
+    "store_url": "https://store.steampowered.com/app/3352490",
+    "store": "steam"
+  },
+  "Alien: Isolation 2": {
+    "name": "Alien: Isolation",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/f7/01/58f70113-7310-82af-dc05-619d6f520f37/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    "description": "READ BEFORE DOWNLOADING: Please expand this description and read the full list of supported devices below to confirm that your device is supported.\n\nWhen she left Earth, Ellen Ripley promised her daughter she would return home to celebrate her 11th birthday. She never made it.\n\nFifteen years later, Amanda Ripley learns that the flight recorder from her mother’s ship has been recovered. Amanda enters Sevastopol space station to finally solve the mystery of her mother’s disappearance, only to confront an unknown menace.\n\nEngage in a terrifying quest for survival as you navigate the labyrinthine Sevastopol station. Unprepared and underequipped, you will need all your wits and daring to get out alive.\n\nTWO MISSIONS FREE\nPlay missions 1 and 2 for free, then unlock the complete game and all DLC via a single in-app purchase.\n\nA SURVIVAL HORROR MASTERPIECE\nThe stunning AAA visuals, arresting narrative and terrifying atmosphere of Creative Assembly’s classic – faithfully replicated on mobile. This is the complete survival horror experience brought to mobile without compromise. \n\nTAILORED FOR MOBILE \nRun, hide and survive using a redesigned interface, offering total touchscreen control and full customisation options. Resize and reposition on-screen buttons and joysticks, or play with a gamepad or any iPadOS-compatible mouse & keyboard.\n\nINSPIRED BY THE 1979 FILM ‘ALIEN’\nA game that returns to the roots of Ridley Scott’s sci-fi horror masterpiece, using its atmosphere, art direction and production values to deliver the same terrifying thrills.\n\nIMPROVISE AND SURVIVE\nExplore Sevastopol station and scavenge for hidden resources, crafting items and tech to improvise weapons and deterrents against the ultimate threat.\n\nADAPT TO THE ALIEN’S MOVES\nTo evade the Alien as it hunts you down, make calculated moves and use your environment, from crawling through ventilation ducts to hiding in the shadows.\n\nTHE COMPLETE COLLECTION\nBuy the full game with all seven DLCs included, such as ‘Last Survivor’ — a recreation of Ellen Ripley’s final mission on board the Nostromo.\n\n===\n\nAlien: Isolation requires iOS 16.5 or later and 11GB of storage. For installation we recommend having at least 22GB of free space.\n\nSupported iPhones:\n\n • iPhone 8 Plus\n • iPhone X and later\n • iPhone SE 2 (2020) and later\n\nSupported iPads:\n\n • iPad mini 5 (2019) and later\n • iPad Air 3 (2019) and later\n • iPad 7 (2019) and later\n • iPad Pro 1st gen (2015), 12.9\" model only\n • iPad Pro 2nd gen (2017) and later\n\n• If you require assistance, please contact our support team at support@feralinteractive.com\n\n© 2024 20th Century Studios. Alien: Isolation game software, excluding 20th Century Studios elements © SEGA. Originally developed by The Creative Assembly Limited. Creative Assembly and the Creative Assembly logo are either registered trademarks or trademarks of The Creative Assembly Limited. SEGA and the SEGA logo are either registered trademarks or trademarks of SEGA Corporation. Developed for and published on iOS by Feral Interactive. iOS and the iOS logo are trademarks of Apple Inc., registered in the U.S. and other countries. Feral and the Feral logo are trademarks of Feral Interactive Ltd. All other trademarks, logos and copyrights are property of their respective owners. All rights reserved.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/03/34/20/033420a8-2e52-cafc-9fa1-a89ee160480c/856e5aec-89d6-4f4d-9f60-a45cf1a1ef78_rk_U002falienisolation_U002fGameData_U002fAlienIsolation_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-5.5-in_1_EN.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/bd/28/8c/bd288c42-b74c-143e-f183-c78a1eb0c738/fccf0e20-5e2d-4f21-b6af-c2993dc7fe9a_rk_U002falienisolation_U002fGameData_U002fAlienIsolation_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-5.5-in_2_EN.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/79/72/8f/79728fff-4a58-3762-17fd-5b3613219cf9/1b270382-bc1a-4bbf-abc5-2796be45bb41_rk_U002falienisolation_U002fGameData_U002fAlienIsolation_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-5.5-in_4_EN.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/c6/77/3e/c6773e66-18f4-29f3-285e-4a648a3518e2/04fc5c70-e3e4-4f6b-ae81-dee806059c43_rk_U002falienisolation_U002fGameData_U002fAlienIsolation_U002fProduction_U002fArtwork_U002f_U002f_U002fScreenshots_U002fScreenshot_iOS-5.5-in_3_EN.png/406x228bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/alien-isolation/id1573029040?uo=4",
+    "store": "appstore"
+  },
+  "Microlandia": {
+    "name": "Microlandia",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/54/af/7654af62-f9c9-4011-2bbb-049d29346f4f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "description": "Microlandia is a city builder that combines a cute, classic look with a deep socioeconomic simulation under the hood, modeled after real-world research and statistics.\n\nBuild a city from the ground up\n\nPlan a city where people will live and work. Lay down roads and a bus network. Build housing, businesses and public works of many types, each with its own functions, upsides and tradeoffs.\n\nEvery citizen counts\n\nAll residents of your city are simulated one by one. No fake crowds, no statistical approximations. Each one holds a job at a real company, pays rent to a greedy landlord, and can get sick and need a hospital with real staffing and capacity. If they go broke and jobless for long enough, they consider a career in the criminal underworld. None of this is random: it is all side effects of your choices as mayor.\n\nPolicy matters\n\nYou set the rates for income, sales and corporate taxes. You can charge for business licenses, bus fares, parking and more. Raise them too high and the cost of living becomes unbearable. Lower them too far and you won't collect enough. Every decision matters and shapes your economy. And watch your approval rating: citizens vote, and you lose the game when they elect another mayor.\n\nThe city talks back\n\nA newspaper covers everything that happens in your city. Crime reports with real addresses. Exact figures. Every story emerges from what's actually happening in your city, and you will be blamed for all the bad news. Every seven years, a random incident tests your planning: heatwaves, recessions, pandemics and more.\n\nInspired by real cities\n\nWe model the simulation on research and data from sources like the World Bank, the OECD and the US Bureau of Labor Statistics. The challenges you face exist in (and teach us about) real life. All the simulation's parameters and their sources are published on our website.\n\nFeatures\n\n• Every citizen, household and company is simulated one by one.\n• Set income, sales and corporate taxes, plus fees and licenses, then live with the economy you create.\n• Win or lose elections: your approval rating is the only win condition.\n• A newspaper that covers your city and pins the bad news on you.\n• Random incidents that test your plans: heatwaves, recessions, pandemics and more.\n\nActive development\n\nThe game is under active development and we have ambitious plans for years to come. There will never be DLC or a Microlandia 2. We'll keep updating and improving the base game. And there will never be in-game purchases either, because we think they're the worst invention since pineapple on pizza.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/b3/69/85b369fb-0b96-562b-4210-0feb5f9d2836/01_civic_center_iphone.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/46/31/51463129-a168-d529-22b6-b269cae7ea3f/02_company_inspector_iphone.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/b1/ab/d3b1aba4-4a9d-c540-606b-0d86b1998253/03_approval_rating_iphone.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/1a/62/fd1a6237-8e80-74e5-1ffa-e006dfe5ec1f/04_marina_night_iphone.jpg/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/microlandia/id6778278525?uo=4",
+    "store": "appstore"
+  },
+  "Last Defense: WW2": {
+    "name": "Last Defense: WW2",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/7b/80/e17b8000-6015-48cd-2d6e-bd4e3d01d4f3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Last Defense: WW2 is a casual strategy tower defense game inspired by historical battles. Deploy your forces, merge and upgrade your units, and hold the line against waves of enemies.\n\nEach campaign opens a new chapter of military history. Plan your defenses, adapt as the battle unfolds, and fight your way through World War II, one battle at a time.\n\nFeatures:\n\n• Deploy, merge and upgrade your units to build stronger defenses\n• Play through campaigns inspired by WW2 battles from 1942 to 1945\n• Hold the line from the Pacific to the final battle for Berlin",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/ca/54/98ca5439-9364-258b-8f02-98542bd45d66/1320x2868_Appstore_1_eng.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/d1/33/2ed133e1-5946-1098-f40c-1cce1ed9e010/1320x2868_Appstore_2_eng.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/ac/01/82ac019d-11cb-9cb1-510f-83860535237c/1320x2868_Appstore_3_eng.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/3a/4c/8b3a4ce5-de05-2cf6-fb6d-4a59552aa8d1/1320x2868_Appstore_4_eng.jpg/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/last-defense-ww2/id6752376311?uo=4",
+    "store": "appstore"
+  },
+  "Laila’s Arcane Quarry": null,
+  "Gothic II Complete Classic": {
+    "name": "Gothic II Complete Classic",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/32/ae/3a32ae64-e461-2b6b-2558-c300c7b894a2/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "description": "The barrier has fallen, but Khorinis has not become safer. Escaped convicts and bandits have spread across the island, and the kingdom faces an even more perilous threat. Return as the Nameless Hero in Gothic II Complete Classic, now on iOS with touch controls.\n\nExplore the city, its farms and the land beyond. Join one of three guilds, develop your skills through practice and decide how to approach more than 100 quests. The people you meet have their own routines, and your choices can lead you through the story in different ways.\nWith more than 50 hours of gameplay, over 200 weapons and spells, and more than 500 characters, there is plenty to find in Khorinis—and plenty best left alone until you are prepared. Gothic II Complete Classic includes the Night of the Raven expansion.\n\nFeatures:\n- Tailor-made touch controls and optimized UI for mobile play\n- Optional gamepad support\n- Full Game Center integration with achievements and cloud saves",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/5e/91/845e9117-dc39-6c3a-6801-7a366c7a72c4/02_2688x1242bb.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/a0/b6/f6a0b670-9260-d7ad-631b-9a03184f1946/11_2622x1206.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/a0/c9/10a0c974-b0f5-44b5-ab37-a5e2c8001bf0/01_2688x1242bb.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/2e/5c/d12e5cd9-fa1f-7df6-eebe-1d71b55e78f5/12_2622x1206.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/gothic-ii-complete-classic/id6754279858?uo=4",
+    "store": "appstore"
+  }
 }
