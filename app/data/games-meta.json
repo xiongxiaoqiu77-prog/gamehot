@@ -19391,5 +19391,126 @@
     ],
     "store_url": "https://apps.apple.com/us/app/gothic-ii-complete-classic/id6754279858?uo=4",
     "store": "appstore"
-  }
+  },
+  "Marvel’s Wolverine": null,
+  "Mina the Hollower": {
+    "name": "Mina the Hollower",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875580/368fcff2cd8f5ef01c5a89060a49f9a333076a87/header.jpg?t=1793298887",
+    "description": "Take control of Mina, a renowned Hollower hurtled into a desperate mission to rescue a cursed island. Whip foes, burrow through the ground, and explore a pixel-perfect world in Mina the Hollower, a brand new game from the developers who brought you Shovel Knight!",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875580/636e604435af8a62f88589f15c8ef24f38000e51/ss_636e604435af8a62f88589f15c8ef24f38000e51.600x338.jpg?t=1793298887",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875580/2eb987d2d3d02f525c51d03493664ca77d90fd45/ss_2eb987d2d3d02f525c51d03493664ca77d90fd45.600x338.jpg?t=1793298887",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875580/b6545db6c83bf061a4b5bcb11ebb5188b1378321/ss_b6545db6c83bf061a4b5bcb11ebb5188b1378321.600x338.jpg?t=1793298887",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875580/be908f3334a85c7f7d05611f12f7bc489ca4746e/ss_be908f3334a85c7f7d05611f12f7bc489ca4746e.600x338.jpg?t=1793298887"
+    ],
+    "store_url": "https://store.steampowered.com/app/1875580",
+    "store": "steam"
+  },
+  "Orbitals": {
+    "name": "Orbitals",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/1e/fd/cc/1efdcce9-7341-eca5-07da-54f395cb623f/AppIcon-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
+    "description": "Delve into Newtonian Gravity with a fun interactive playground!\nOrbit is a sandbox to explore the effects of gravity, and learn a bit of physics on the way. Made for all ages, the app was created for my Swift Student Challenge 2022 submission",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/4e/c1/50/4ec150d2-eb2b-734e-f426-4131fb1f7165/44915ff7-a89c-4d64-aa92-d4444a8fc245_Frame_802.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/04/56/0f/04560f1a-9430-871a-f2d2-1b9226d073ea/a7c9cd2e-be7d-49ad-8bbc-8f7a3ed0865f_Frame_798.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/e3/04/2c/e3042cca-e3b3-f378-915d-a61c4c035d91/fcf4b2dd-7fff-401f-aad4-476ed07242fc_Frame_809.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/e0/77/c7/e077c78c-f963-9ada-7b8d-96dccfe87d8b/70b527e5-e4f2-408f-a4ab-f15daef55ca3_Frame_800.png/392x696bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/orbitals/id1620464132?uo=4",
+    "store": "appstore"
+  },
+  "Memento Mori": {
+    "name": "Memento Mori: Death Clock",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/e3/4c/c1e34cae-d2bc-471c-c32f-c3fb9c183776/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
+    "description": "Memento Mori: Death Clock — Your Life in Perspective\n\nHow much time do you really have left? Memento Mori: Death Clock transforms an ancient philosophical practice into a powerful daily reminder. Visualize your remaining time and make every moment count.\n\nKey Features:\n• Life Countdown — See your remaining time in years, months, days, hours, or seconds\n• Life Blocks — Beautiful visual grid showing your life progress at a glance\n• Home Screen Widgets — Keep your life countdown always visible\n• Customizable — Adjust your life expectancy for a personalized experience\n• Daily Reflection — The Stoic practice of remembering mortality to live more fully\n\nWhy Memento Mori?\nThe Stoics believed that reflecting on death isn't morbid — it's liberating. By acknowledging that time is limited, you naturally focus on what truly matters. Marcus Aurelius, Seneca, and other great thinkers practiced this daily.\n\nMemento Mori: Death Clock isn't about fear. It's about clarity, purpose, and living with intention. Every glance at your countdown is a gentle nudge to stop procrastinating, cherish relationships, and pursue your goals.\n\nStart your journey toward a more intentional life today.\n\nNeed help or feedback? Contact us at support@reku.dev\n\nPrivacy Policy: https://reku-indie.notion.site/Privacy-Policy-1438c096503c8035abe8f74372011fa3?pvs=4\nTerms & Conditions: https://reku-indie.notion.site/Terms-and-Conditions-1438c096503c809ba50dd773fc4d8c4f?pvs=4",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/f8/19/5ff819a0-2614-a02c-4916-9f7f5cee4bb9/MementoMori-01.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/12/07/54120744-cd57-81ef-66f5-7f931f0a48f7/MementoMori-02.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/54/c7/d954c729-e644-6868-c7cc-1ae1e3b62669/MementoMori-03.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/02/42/fa/0242fa9b-7246-cd31-4abd-8be290c6fcaa/MementoMori-04.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/memento-mori-death-clock/id6738378679?uo=4",
+    "store": "appstore"
+  },
+  "BioShock": {
+    "name": "BioShock",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/2927f0fa5a7a94999fb6244afd47a1a2ea3bca39/header.jpg?t=1797026376",
+    "description": "Descend into a drowned utopia, surface the truth behind its fall, and confront a nightmare born from an impossible dream. BioShock returns, rebuilt from the ground up with new horrors to face, depths to explore, and secrets the city never gave up.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/0cf6c046d0484f1648dfcc2a05edef9ddcaff213/ss_0cf6c046d0484f1648dfcc2a05edef9ddcaff213.600x338.jpg?t=1797026376",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/4d157047a5fe157856289c954242c794b35a6867/ss_4d157047a5fe157856289c954242c794b35a6867.600x338.jpg?t=1797026376",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/3c4d998bef4361f0b51c35d6aad23130b8199d41/ss_3c4d998bef4361f0b51c35d6aad23130b8199d41.600x338.jpg?t=1797026376",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4029400/c1a1982641452b80c0ef13ac79b3794a4b4129e7/ss_c1a1982641452b80c0ef13ac79b3794a4b4129e7.600x338.jpg?t=1797026376"
+    ],
+    "store_url": "https://store.steampowered.com/app/4029400",
+    "store": "steam"
+  },
+  "Star Wars: Knights of the Old Republic remake": {
+    "name": "STAR WARS: Knights of the Old Republic Remake™",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/fa411a23deec184b78aaed02276b5c480f1ec013/header.jpg?t=1796961790",
+    "description": "Rediscover STAR WARS: Knights of the Old Republic Remake™, rebuilt with all-new visuals and sound. Set four thousand years before the Galactic Empire, create your character and journey with iconic companions aboard the Ebon Hawk.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/e8aef7e63209ddf793ea656fa28b7b90624ad837/ss_e8aef7e63209ddf793ea656fa28b7b90624ad837.600x338.jpg?t=1796961790",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/3001a026734fa0fe67dbfaf5522e2557fe882583/ss_3001a026734fa0fe67dbfaf5522e2557fe882583.600x338.jpg?t=1796961790",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/921fe7b8194a34d2960cdc50fc096e789d7b329e/ss_921fe7b8194a34d2960cdc50fc096e789d7b329e.600x338.jpg?t=1796961790",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715540/91e601dc08b303256d8d042d6929eeea4d0b6ac8/ss_91e601dc08b303256d8d042d6929eeea4d0b6ac8.600x338.jpg?t=1796961790"
+    ],
+    "store_url": "https://store.steampowered.com/app/2715540",
+    "store": "steam"
+  },
+  "Ace Attorney: Next Chapter": {
+    "name": "Ace Attorney: Next Chapter",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785190/344d9b96c246016d5f6b73ad151829fb775561ab/header.jpg?t=1796977624",
+    "description": "Marking the first new entry since 2017's The Great Ace Attorney 2: Resolve, this title features series creator Shu Takumi as director and writer, along with longtime art director and character designer Kazuya Nuri. Our team of series veterans are hard at work!",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785190/14add19e1a1ceadd19d8b4031a710e17a015eb88/ss_14add19e1a1ceadd19d8b4031a710e17a015eb88.600x338.jpg?t=1796977624",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785190/1e7710c787bba17035c01a7b22f583f2af14decb/ss_1e7710c787bba17035c01a7b22f583f2af14decb.600x338.jpg?t=1796977624",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785190/75da6e03f8dce3ea455c46aa04b8b3219f9fddac/ss_75da6e03f8dce3ea455c46aa04b8b3219f9fddac.600x338.jpg?t=1796977624",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785190/8ea2470a4a648d5f15953dfd17eff9914ef5e5c7/ss_8ea2470a4a648d5f15953dfd17eff9914ef5e5c7.600x338.jpg?t=1796977624"
+    ],
+    "store_url": "https://store.steampowered.com/app/5785190",
+    "store": "steam"
+  },
+  "The Simpsons: Hit & Run remake": null,
+  "Resident Evil Veronica": {
+    "name": "Resident Evil Veronica",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/28045d733a3ada082858b5b1a5149e33ee40f378/header.jpg?t=1796970339",
+    "description": "Resident Evil Veronica is a remake of 2000's Resident Evil Code: Veronica. In 2027, madness and intrigue, love and hate all combine to create a chilling new entry in survival horror.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/5f574a15cb682397b7a03ff06a09969e65201c9d/ss_5f574a15cb682397b7a03ff06a09969e65201c9d.600x338.jpg?t=1796970339",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/a9caac1b58c088ee5ca7fcc41068fbe35d16e199/ss_a9caac1b58c088ee5ca7fcc41068fbe35d16e199.600x338.jpg?t=1796970339",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/1bbd0659e0318713e518a80db33dc7190d192947/ss_1bbd0659e0318713e518a80db33dc7190d192947.600x338.jpg?t=1796970339",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824610/3ab23ddf1330d9ffb2697a0fae666ad8684e889c/ss_3ab23ddf1330d9ffb2697a0fae666ad8684e889c.600x338.jpg?t=1796970339"
+    ],
+    "store_url": "https://store.steampowered.com/app/4824610",
+    "store": "steam"
+  },
+  "Spyro: A Realm Beyond": null,
+  "Little Nightmares VR: Altered Echoes": {
+    "name": "Little Nightmares VR: Altered Echoes",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2482940/d452a2c46f521825dead1bd5fda5a2b6a31d6379/header.jpg?t=1796987844",
+    "description": "Little Nightmares VR: Altered Echoes is a dark atmospheric adventure‑puzzle game where you embody Dark Six, a mysterious figure with the shape of a little girl. Navigate in a disturbing world, solve intricate puzzles, and escape terrifying giant foes in a desperate search to become whole again.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2482940/1aeb7b409be5b1b79997eb91a1f0731739711349/ss_1aeb7b409be5b1b79997eb91a1f0731739711349.600x338.jpg?t=1796987844",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2482940/01b3046d2197c209ece7ad4df218d4a5cbf04107/ss_01b3046d2197c209ece7ad4df218d4a5cbf04107.600x338.jpg?t=1796987844",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2482940/b0a8e3be5cb4e1cdcefb4ba05b2e57dfb724fa40/ss_b0a8e3be5cb4e1cdcefb4ba05b2e57dfb724fa40.600x338.jpg?t=1796987844",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2482940/c77783514e3390ab0d4b340c170754202e80472d/ss_c77783514e3390ab0d4b340c170754202e80472d.600x338.jpg?t=1796987844"
+    ],
+    "store_url": "https://store.steampowered.com/app/2482940",
+    "store": "steam"
+  },
+  "Tom Clancy's Rainbow Six": {
+    "name": "Tom Clancy's Rainbow Six Siege",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg?t=1796926598",
+    "description": "Tom Clancy's Rainbow Six Siege is an elite, tactical team-based shooter where superior planning and execution triumph.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/95f0d691f313ccd1b913c1e9c016ffaf89bcd8af/ss_95f0d691f313ccd1b913c1e9c016ffaf89bcd8af.600x338.jpg?t=1796926598",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/7886f2e5f4ee37f7ff86527fdfdf122c58babcc3/ss_7886f2e5f4ee37f7ff86527fdfdf122c58babcc3.600x338.jpg?t=1796926598",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/8bfb6b56f2b976bc50f8086424172156457f396a/ss_8bfb6b56f2b976bc50f8086424172156457f396a.600x338.jpg?t=1796926598",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/707f4f200fe1b17ffc10dc16f9d5388ba5788645/ss_707f4f200fe1b17ffc10dc16f9d5388ba5788645.600x338.jpg?t=1796926598"
+    ],
+    "store_url": "https://store.steampowered.com/app/359550",
+    "store": "steam"
+  },
+  "Lagos Life": null
 }
