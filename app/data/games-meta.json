@@ -19672,5 +19672,46 @@
   "逆转裁判 新作": null,
   "巫师 4": null,
   "最终幻想 7：Revelation": null,
-  "战神：Laufey": null
+  "战神：Laufey": null,
+  "Crowd City": {
+    "name": "Crowd City",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/11/46/171146c4-205c-6b4b-d293-9281c1af3351/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Become the biggest crowd in town!\nGather people accross the city and crush your opponents with your overwhelming leadership!",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/fc/37/13fc3717-1b7a-a189-c314-e2af291c1158/iphone69_05.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/ed/b1/27edb18f-b7b4-0547-5255-a4b183a0ed25/iphone69_03.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/ac/30/80ac30f8-a568-db1b-ea6c-c931ecfa2df4/iphone69_01.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/b9/89/1bb98935-dd2a-82da-9ab5-7032f4d48ab3/iphone69_02.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/crowd-city/id1444062497?uo=4",
+    "store": "appstore"
+  },
+  "Umamusume: Pretty Derby": {
+    "name": "Umamusume: Pretty Derby",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/b5/88/22b58819-8f49-7584-b6c3-8e6beb62ffd4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Umamusume: Pretty Derby is ready to race! Scout featured trainees and supporters as you navigate the immersive sports life simulation through the game's in-depth training system and top-of-the-line 3D graphics!\n\nIntroduction\n-- Umamusume. They are born to run. They inherit otherworldly names, and are inspirited by dreams most dramatic and wonderful. Now, they run ever forward. That, is their destiny. No one knows how the races that lie in their futures will end. Even so, they continue to run, aiming only toward the goal in front of them.\n\n-- Each and every one of the runners sports a unique charm. It's up to you, the trainer, to lead them down the path of victory! You have but one goal—raise your Umamusume to her fullest potential and help turn her greatest dreams into reality. In order to reach these newfound heights, it's your job to participate in—and win—as many races as possible! Triumph awaits those who train hard and work to communicate. Only by cooperating will you take the crown!\n\n-- Experience the thrilling stories of historic racers, such as:\n\nSpecial Week (Voice: Azumi Waki)\nSilence Suzuka (Voice: Marika Kohno)\nTokai Teio (Voice: Machico)\nOguri Cap (Voice: Tomoyo Takayanagi)\nGold Ship (Voice: Hitomi Ueda)\nVodka (Voice: Ayaka Ohashi)\nDaiwa Scarlet (Voice: Chisa Kimura)\nMejiro McQueen (Voice: Saori Onishi)\nSymboli Rudolf (Voice: Azusa Tadokoro)\nRice Shower (Voice: Manaka Iwami)\nHaru Urara (Voice: Yukina Shuto)\nNice Nature (Voice: Kaori Maeda)\n\n...and so many more—over 20 Umamusume are searching for a trainer to help them achieve their goals!\n\n-- Cheer for your favorite Umamusume and immerse yourself in exhilarating races and stunning performances in breathtaking 3D graphics. Up to 18 Umamusume compete in races against each other for first place—watch them go as you tune in to the game's incredibly realistic live commentary. And of course, stick around after the race to support the victor during a dazzling winning concert! Whether on the racetrack or the stage, raise the roof to each exciting new performance!\n\n-- Follow us on X:\nhttps://x.com/umamusume_eng\n\n-- For more information, check out our official website:\nhttps://umamusume.com/\n\n-- Recommended Devices\niOS 14.0 or later:\n- iPhone 15, 15 Plus, 15 Pro, 15 Pro Max\n- iPhone 14, 14 Plus, 14 Pro, 14 Pro Max\n- iPhone 13, 13 mini, 13 Pro, 13 Pro Max\n- iPhone 12, 12 mini, 12 Pro, 12 Pro Max\n- iPhone 11, 11 Pro, 11 Pro Max\n- iPhone X, Xs, Xs Max, XR\n\niPadOS 15.0 or later:\n- iPad (7th, 8th, 9th, 10th generation)\n- iPad mini (5th, 6th generation)\n- iPad Air (3rd, 4th, 5th generation)\n- iPad Pro 11-inch (1st, 2nd, 3rd, 4th generation)\n- iPad Pro 12.9-inch (3rd, 4th, 5th, 6th generation)",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/75/e1/7175e12e-a497-8d3b-11cc-1c98ff559d14/img_55_1.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4b/8f/e2/4b8fe298-bf2d-5f70-7946-80f2309844dd/img_55_2.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/75/e7/1075e771-5612-c8a7-1409-60b78731d306/img_55_3.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/67/36/7767362e-afa7-f2c5-d6f3-eeec4b3da070/img_55_4.jpg/392x696bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/umamusume-pretty-derby/id6480433538?uo=4",
+    "store": "appstore"
+  },
+  "Granblue Fantasy": {
+    "name": "Granblue Fantasy: Relink",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/header.jpg?t=1796263363",
+    "description": "A grand adventure in the skies awaits! Form a party of four from a diverse roster of skyfarers and slash—or shoot or hex—your way to victory against treacherous foes in this action RPG. Take on quests solo or with the help of others in up to 4-player co-op play!",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_cdda0cdcd1f5aec78bb9edea1fa7d80feaf46d77.600x338.jpg?t=1796263363",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_26d3bbdddbf5f1b2c21c59bd0a1fe1fdd109cce4.600x338.jpg?t=1796263363",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_0f2acb9ebaaee9380739587ccf5457047d9adfa6.600x338.jpg?t=1796263363",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_6317bd5cd7153005ee1f089cb2c1dbeec80a06ca.600x338.jpg?t=1796263363"
+    ],
+    "store_url": "https://store.steampowered.com/app/881020",
+    "store": "steam"
+  },
+  "Rage of Bahamut": null,
+  "THE IDOLM@STER Cinderella Girls: Starlight Stage": null
 }
