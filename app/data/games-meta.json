@@ -19768,5 +19768,19 @@
     "store_url": "https://apps.apple.com/us/app/sanrio-kawaii-me-live/id6749342133?uo=4",
     "store": "appstore"
   },
-  "ODIN Q: VALKYRIE’S CALL": null
+  "ODIN Q: VALKYRIE’S CALL": null,
+  "Power Rangers: Legacy Wars": null,
+  "Wreck League": {
+    "name": "Wreck League – Crash Racing",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d7/6e/2f/d76e2fc5-8814-5136-61cc-b03296cf47a5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "description": "Build a car that visibly lives on after every crash. In Wreck League the angle of every hit decides where the damage lands – front, rear, sides, wheels or engine – and the damage stays: it changes how your car drives and waits for you in the garage after the race.\n\nFeatures:\n• Damage that matters: T-bones, head-on hits and scrapes dent your car zone by zone, bumpers and doors fall off, wheels go missing, the engine overheats and smokes.\n• Five formats: races, derbies, elimination, ghost hunts and league finals against bosses with their own driving style.\n• Garage and crew: 10 cars, 30 parts in six slots with real trade-offs, tuning, repairs zone by zone, salvage parts from wrecked rivals.\n• Rivals with character: rammers, racers, tacticians and saboteurs with grudges and bounties.\n• Incidents: oil, rain, scrap showers, tyre walls, blackouts, flame walls and more.\n• Accessible: automatic throttle, steering assist, button steering, left-handed layout, larger text and buttons, high contrast, reduced motion. Fully playable offline in seven languages, on iPhone and iPad.\n\nFree to play: the whole Junkyard League with the driving school, nine events and the final against Bruno “Bulldozer” Brandt, the difficulties Easy, Normal and Hard, garage, crew, collection and achievements. The optional Wreck League Pass subscription (monthly or yearly, auto-renewing) unlocks the Harbor League, the Salt Flats Cup, the daily challenge, new seasons (New Game+) and the Nightmare difficulty. Payment is charged to your Apple Account; the subscription renews automatically unless it is cancelled at least 24 hours before the end of the period, and can be managed in your account settings. Your progress is never deleted.\n\nNo account, no tracking, no ads – your garage stays on your device.\n\nPrivacy Policy: https://tonke.de/data-protection-wreck-league-en.html\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/a7/9b/7fa79b04-8ccb-9b53-c586-8ff0ad6707ce/G-039_en-US_ios_iphone69_01.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/9d/a5/a69da5ac-c34a-02b7-878e-25432edf7fbf/G-039_en-US_ios_iphone69_02.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/ba/75/fbba754f-e291-591f-c612-8ef246c6bdcb/G-039_en-US_ios_iphone69_03.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/e7/8b/88e78b9e-0a44-863b-800b-8f6892e9fbec/G-039_en-US_ios_iphone69_04.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/wreck-league-crash-racing/id6844700191?uo=4",
+    "store": "appstore"
+  }
 }
