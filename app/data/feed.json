@@ -1,438 +1,553 @@
 {
-  "updated": "2026-12-15",
-  "generated_at": "2026-12-15T07:00:04.687679",
+  "updated": "2026-12-16",
+  "generated_at": "2026-12-16T07:00:13.632412",
   "articles": [
     {
-      "id": "2f39460732",
-      "title": "什么是游戏的 LiveOps？F2P 游戏运营策略详解 — GameAnalytics",
-      "summary": "系统解释 LiveOps 在游戏中的含义、日常运作方式、团队应追踪的关键 KPI，以及如何规划、测试与调优 F2P 游戏内的限时活动。对三消等长线休闲产品的活动节奏设计与数据监控有直接的方法论价值。",
-      "url": "https://www.gameanalytics.com/blog/liveops-strategies-for-f2p-games",
-      "source": "GameAnalytics",
+      "id": "5aa99f3b4a",
+      "title": "AI 反编译工具爆出新料：Clash Royale 用机器人伪装真人玩家，Matchington Mansion 围绕“差一点”设计变现",
+      "summary": "创作者 Ayoships 通过反编译声称 Clash Royale 将机器人伪装成真实玩家，并指出 Matchington Mansion 的变现体系建立在高频“差一点成功”的关卡体验之上。这类针对具体产品内部数值与变现钩子的拆解，对三消/休闲品类设计有直接借鉴价值。",
+      "url": "https://mobilegamer.biz/ai-decompiler-makes-fresh-claims-about-clash-royale-bots-and-matchington-mansion-monetisation/",
+      "source": "Mobile Gamer Biz",
       "category": "深度拆解",
-      "score": 8,
-      "published_at": "2026-12-14T15:13:18",
-      "games": []
-    },
-    {
-      "id": "84762d7cf5",
-      "title": "游戏行业正在忽视其最大受众",
-      "summary": "基于 Google 与 Tobias Knoke 的新研究，指出超过一半的成年移动游戏玩家年龄在45岁以上，但营销预算投向该群体的比例不足十分之一；为休闲手游的受众定位与买量策略提供参考，并讨论该研究的不足。",
-      "url": "https://www.deconstructoroffun.com/blog/gaming-biggest-audience",
-      "source": "Deconstructor of Fun",
-      "category": "行业资讯",
-      "score": 7,
-      "published_at": "2026-12-14T11:00:12",
+      "score": 9,
+      "published_at": "2026-12-15T15:39:06",
       "games": [
         {
-          "name": "Royal Match",
-          "desc": "三消益智手游，面向成熟玩家且收入表现突出。"
+          "name": "Clash Royale",
+          "desc": "Supercell 的实时卡牌对战游戏，被指使用机器人伪装真人玩家并操控匹配与成长节奏。"
+        },
+        {
+          "name": "Matchington Mansion",
+          "desc": "Magic Tavern 的三消/装修游戏，被指围绕“差一点过关”设计变现。"
+        },
+        {
+          "name": "Block Blast",
+          "desc": "方块消除类益智游戏，此前被该反编译作者提及。"
         },
         {
           "name": "Candy Crush",
-          "desc": "经典三消益智手游，覆盖大量成熟玩家。"
+          "desc": "经典三消益智游戏，此前被该反编译作者提及。"
+        },
+        {
+          "name": "Subway Surfers",
+          "desc": "无尽跑酷游戏，此前被该反编译作者提及。"
+        },
+        {
+          "name": "Monopoly Go",
+          "desc": "大富翁主题休闲社交棋盘手游，此前被该反编译作者提及。"
+        },
+        {
+          "name": "Royal Kingdom",
+          "desc": "皇家题材三消益智游戏，此前被该反编译作者提及。"
         }
       ]
     },
     {
-      "id": "254600a707",
-      "title": "GameAnalytics 推出 MarketIQ：面向买量创意的市场情报工具",
-      "summary": "MarketIQ 提供免费的应用商店情报，Pro 版增加广告洞察，用于创意调研和竞品广告分析。对休闲手游的 UA 创意研究有一定实用价值，但内容偏产品介绍。",
-      "url": "https://www.gameanalytics.com/blog/marketiq",
-      "source": "GameAnalytics",
-      "category": "行业资讯",
-      "score": 6,
-      "published_at": "2026-12-14T15:06:11",
-      "games": []
-    },
-    {
-      "id": "f7be83be53",
-      "title": "Coin Master 开发商 Moon Active 据报裁员200人，尽管全年收入创纪录",
-      "summary": "Moon Active 在收入创纪录的年份仍裁员约200人，约占员工总数10%；反映头部休闲手游公司在成本控制与组织调整上的压力，值得关注其产品与买量策略变化。",
-      "url": "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year",
-      "source": "GamesIndustry.biz",
-      "category": "行业资讯",
-      "score": 6,
-      "published_at": "2026-12-14T16:26:50",
+      "id": "34ca2e7a85",
+      "title": "Merge-2 的崛起：是什么推动这个 27 亿美元市场的竞争",
+      "summary": "Gradient Universe 创始人在系列文章中分析 27 亿美元规模的 merge-2 市场为何在整体市场下滑时仍增长，涉及品类收入再分配与玩家心理动机。属于合成类休闲品类的专业市场与机制拆解。",
+      "url": "https://www.pocketgamer.biz/the-rise-of-merge-2-and-whats-driving-competition-in-the-27bn-market/",
+      "source": "Pocket Gamer Biz",
+      "category": "深度拆解",
+      "score": 9,
+      "published_at": "2026-12-15T15:45:00",
       "games": [
         {
-          "name": "Coin Master",
-          "desc": "社交 casino 手游，累计玩家消费超过 60 亿美元。"
+          "name": "Gossip Harbor",
+          "desc": "Microfun 的 Merge-2 剧情/装修手游，2026 年前 11 个月收入 10.9 亿美元并占该细分 41%。"
         },
         {
           "name": "Travel Town",
-          "desc": "合并类手游，Moon Active 产品组合之一。"
+          "desc": "Merge-2 游戏，2024 年曾领跑市场，2026 年降至第三。"
         },
         {
-          "name": "Family Island",
-          "desc": "农场/岛屿模拟经营手游，Moon Active 产品组合之一。"
+          "name": "Tasty Travels",
+          "desc": "Merge-2 游戏，2026 年从第 19 名升至第二。"
+        },
+        {
+          "name": "Mystery Town",
+          "desc": "Merge-2 游戏，2026 年进入前八。"
+        },
+        {
+          "name": "Flambé",
+          "desc": "Merge-2 游戏，2026 年进入前八。"
         }
       ]
     },
     {
-      "id": "c966f98795",
-      "title": "Scopely 悄然入股 Godforge 开发商 Fateless",
-      "summary": "文件显示 Monopoly Go 的开发商 Scopely 以约 1400 万美元收购 Fateless 约 22% 股份，并获得「优先收购权」。这是头部休闲大厂通过少数股权锁定外部研发团队的典型做法，值得关注其产品储备与后续并购路径。",
-      "url": "https://mobilegamer.biz/scopely-has-quietly-bought-a-stake-in-godforge-maker-fateless/",
-      "source": "Mobile Gamer Biz",
-      "category": "行业资讯",
-      "score": 6,
-      "published_at": "2026-12-14T15:27:38",
-      "games": [
-        {
-          "name": "Godforge",
-          "desc": "移动端角色扮演游戏，定位为《Raid: Shadow Legends》的竞品，并由社区驱动开发。"
-        },
-        {
-          "name": "Raid: Shadow Legends",
-          "desc": "暗黑奇幻题材移动 RPG/收集游戏，是 Godforge 的对标对象。"
-        },
-        {
-          "name": "Monopoly Go",
-          "desc": "Monopoly 主题的移动休闲游戏，由 Scopely 运营并体现其长线 LiveOps 能力。"
-        }
-      ]
-    },
-    {
-      "id": "563478da20",
-      "title": "Supercell 的 Squad Busters 今日永久停服",
-      "summary": "Squad Busters 在 12 月 1 日从应用商店下架后，于今日正式关闭服务器。头部厂商在休闲竞技赛道的一次高关注失败案例，对评估「休闲化改造核心 IP」的留存与买量经济性有重要借鉴意义。",
-      "url": "https://mobilegamer.biz/supercells-squad-busters-goes-offline-permanently-today/",
-      "source": "Mobile Gamer Biz",
-      "category": "行业资讯",
-      "score": 6,
-      "published_at": "2026-12-14T12:40:08",
-      "games": [
-        {
-          "name": "Squad Busters",
-          "desc": "Supercell 的团队对战休闲游戏，经历重做后仍未能达到预期并永久停服。"
-        },
-        {
-          "name": "Brawl Stars",
-          "desc": "Supercell 的多人竞技手游，被指为 Squad Busters 核心玩法来源之一。"
-        },
-        {
-          "name": "Crowd City",
-          "desc": "Voodoo 的休闲人群竞速游戏，其动态玩法被用于类比 Squad Busters 的改编。"
-        }
-      ]
-    },
-    {
-      "id": "3d366e6b78",
-      "title": "Mobile Mavens 眼中 2026 年的 standout 游戏公司｜下篇",
-      "summary": "行业专家评选 2026 年最值得关注的公司，并探讨中国与土耳其开发团队对全球市场的影响力上升。有助于了解头部厂商格局变化及新游成功率背后的策略取向。",
-      "url": "https://www.pocketgamer.biz/the-mobile-mavens-standout-games-companies-of-2026-part-2/",
+      "id": "d5e4d15225",
+      "title": "Sensor Tower：Roblox、Gossip Harbor 与 Monopoly Go 领跑 11 月畅销榜",
+      "summary": "Sensor Tower 公布 2026 年 11 月全球手游收入榜，Roblox 继续居首，Gossip Harbor 与 Monopoly Go 表现突出。可作为休闲/合成品类格局的月度参考数据。",
+      "url": "https://www.pocketgamer.biz/sensor-tower-roblox-gossip-harbor-and-monopoly-go-top-november-grossing-charts/",
       "source": "Pocket Gamer Biz",
       "category": "行业资讯",
-      "score": 6,
-      "published_at": "2026-12-14T15:43:00",
+      "score": 7,
+      "published_at": "2026-12-15T15:43:00",
       "games": [
         {
-          "name": "GTA VI",
-          "desc": "开放世界动作冒险游戏，被视为 Rockstar/Take-Two 在 2026 年的文化级大作。"
+          "name": "Roblox",
+          "desc": "UGC 游戏平台，2026 年 11 月为全球 App Store 与 Google Play 收入最高的移动游戏。"
+        },
+        {
+          "name": "Gossip Harbor",
+          "desc": "Microfun 的 Merge-2 剧情手游，11 月收入升至第二。"
         },
         {
           "name": "Monopoly Go",
-          "desc": "Monopoly 主题移动休闲游戏，Scopely 以纪律化的 LiveOps 进行长期运营。"
+          "desc": "Scopely 的大富翁主题休闲社交棋盘手游，11 月收入第三。"
         },
         {
           "name": "Pokémon Go",
-          "desc": "基于位置的 AR 收集对战手游，在 Scopely 旗下迎来十周年。"
+          "desc": "AR 宝可梦捕捉手游，11 月收入第九且全球收入增长领先。"
         },
         {
-          "name": "Pixel Flow!",
-          "desc": "Loom Games 开发的移动游戏，Scopely 收购了其多数股权。"
+          "name": "Free Fire",
+          "desc": "Garena 的大逃杀手游，11 月全球下载量第一。"
+        },
+        {
+          "name": "Royal Match",
+          "desc": "Dream Games 的三消/皇家装修益智手游，11 月收入前五。"
+        },
+        {
+          "name": "Honor of Kings",
+          "desc": "腾讯的 5v5 MOBA 手游，11 月收入前五。"
+        },
+        {
+          "name": "Honkai: Star Rail",
+          "desc": "HoYoverse 的回合制 RPG，11 月收入增长第二。"
+        },
+        {
+          "name": "Monster Hunter Outlanders",
+          "desc": "怪物猎人题材移动端动作/生存游戏，上线首月收入增长第三。"
+        },
+        {
+          "name": "Goddess of Victory: Nikke",
+          "desc": "二次元射击 RPG，受四周年更新与联动推动收入增长。"
+        },
+        {
+          "name": "Dandy's World",
+          "desc": "Roblox 上的合作生存恐怖游戏，11 月发布 1.0 版本。"
+        },
+        {
+          "name": "NFL Universe Football",
+          "desc": "Roblox 上的 NFL 主题美式足球游戏，出现在 Roblox 11 月产品阵容中。"
+        },
+        {
+          "name": "Arena of Valor",
+          "desc": "MOBA 手游，其刺客角色 Butterfly 被加入 Honor of Kings。"
         }
       ]
     },
     {
-      "id": "22396dcada",
-      "title": "Hot Five：Playrix 据传大幅裁员、Infinity Nikki 二周年、英国社交媒体禁令不含游戏",
-      "summary": "本周要闻汇总，核心是 Playrix 员工规模据传从 4500 人削减至不足 900 人。对消除三消赛道而言，这是头部厂商成本收缩的重要信号，值得持续跟踪其产品管线与买量策略变化。",
-      "url": "https://www.pocketgamer.biz/hot-five-playrix-reportedly-cutting-staff-infinity-nikkis-second-anniversary-and-uk-social-media-ban-excludes-games/",
+      "id": "544d6fbf51",
+      "title": "Gamefam：Roblox 2026 年 DAU 达 1.38 亿，三年增长 102%",
+      "summary": "Gamefam 报告称 Roblox 2026 年日活达到 1.38 亿，三年翻倍。可作为平台型流量池增长的参考数据。",
+      "url": "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-15T14:07:20",
+      "games": [
+        {
+          "name": "FIFA Super Soccer",
+          "desc": "Roblox 上的 FIFA 品牌足球游戏，是 2026 年访问量最高的品牌游戏，世界杯活动期间获得大量访问。"
+        },
+        {
+          "name": "NFL Universe Football",
+          "desc": "Roblox 上的 NFL 主题美式足球游戏，在品牌游戏访问量中排名第二。"
+        },
+        {
+          "name": "Notoriety: A Payday Experience",
+          "desc": "Roblox 上的 Payday 主题犯罪体验游戏，品牌游戏访问量排名第三。"
+        },
+        {
+          "name": "Sonic Speed Simulator",
+          "desc": "Roblox 上的索尼克主题高速跑酷/模拟游戏。"
+        },
+        {
+          "name": "Spongebob Tower Defense",
+          "desc": "Roblox 上的海绵宝宝主题塔防游戏。"
+        }
+      ]
+    },
+    {
+      "id": "eb22d320ec",
+      "title": "Roblox 开始在移动端推出前贴片视频广告",
+      "summary": "Roblox 向小比例移动玩家推出可在 5 秒后跳过的加载前贴片广告，为创作者增加收入来源。反映平台层面广告变现扩张，对广告变现与加载体验设计有参考意义。",
+      "url": "https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/",
       "source": "Pocket Gamer Biz",
       "category": "行业资讯",
       "score": 6,
-      "published_at": "2026-12-14T13:23:00",
-      "games": [
-        {
-          "name": "Infinity Nikki",
-          "desc": "开放世界换装冒险游戏，二周年时移动端净玩家支出约 6790 万美元。"
-        }
-      ]
-    },
-    {
-      "id": "dcfed9e89a",
-      "title": "Nintendo 将自 1 月起整治 eShop 中误导性及低质量游戏",
-      "summary": "Nintendo 为 Nintendo eShop 推出新的内容准则，针对低质量、误导性和抄袭类游戏进行治理。对关注平台政策与休闲游戏生态的从业者具有参考价值，但内容偏向平台治理资讯，与三消品类设计关联有限。",
-      "url": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
-      "source": "GamesIndustry.biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-14T18:13:10",
+      "published_at": "2026-12-15T13:38:00",
       "games": []
     },
     {
-      "id": "a35c81de75",
-      "title": "EVE Online 遭遇数据泄露，用户邮箱、用户名和角色名被曝光",
-      "summary": "Fenris Creations 披露了一起影响 EVE Online 与 EVE Vanguard 玩家的数据泄露事件，涉及邮箱地址、用户名和角色名。该内容属于游戏行业安全资讯，与休闲消除类游戏关联较弱，但可关注用户数据安全与合规风险。",
-      "url": "https://www.gamesindustry.biz/eve-online-hit-with-data-breach-users-email-addresses-usernames-and-character-names-exposed",
-      "source": "GamesIndustry.biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-14T09:13:50",
-      "games": [
-        {
-          "name": "EVE Online",
-          "desc": "一款以太空科幻为背景的大型多人在线游戏，玩家可驾驶飞船探索星系、参与战斗与玩家驱动的经济体系。"
-        },
-        {
-          "name": "EVE Vanguard",
-          "desc": "《EVE Online》宇宙下的第一人称射击/战斗体验，属于 sci-fi FPS 类型的衍生项目。"
-        }
-      ]
-    },
-    {
-      "id": "c62de18dfa",
-      "title": "《Power Rangers: Battle for the Grid》开发商 nWay 即将关闭",
-      "summary": "nWay 在宣布旗下两款 Power Rangers 游戏下架后不久，进一步确认公司将彻底关闭。这是游戏公司经营困境的最新案例，对关注中腰部工作室生存状况的从业者有一定参考价值。",
-      "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
+      "id": "1f15721abc",
+      "title": "「如果你是少数族裔或女性，他们就会拿出电锯」——《Saros》主演称骚扰可能让他退出游戏演出",
+      "summary": "演员 Rahul Kohli 谈到，他公布在 Housemarque 新作《Saros》中担任主演后，社区反应让他考虑不再参与游戏演出。该文反映了游戏行业在选角与社区舆论方面面临的现实压力，对关注行业生态的从业者有一定参考价值。",
+      "url": "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-",
       "source": "Game Developer",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-14T16:31:00",
+      "published_at": "2026-12-15T19:10:07",
       "games": [
         {
-          "name": "Power Rangers: Battle for the Grid",
-          "desc": "nWay 开发的《恐龙战队》IP 授权格斗游戏，登陆主机等平台并获好评。"
-        },
-        {
-          "name": "Power Rangers: Legacy Wars",
-          "desc": "nWay 推出的《恐龙战队》IP 免费移动端格斗游戏。"
-        },
-        {
-          "name": "Wreck League",
-          "desc": "PvP 机甲格斗游戏。"
-        },
-        {
-          "name": "Brazen Blaze",
-          "desc": "VR 多人动作游戏，文章作者曾参与制作。"
+          "name": "Saros",
+          "desc": "Housemarque 推出的 PlayStation 新作，由 Rahul Kohli 饰演主角 Arjun，并因选角引发社区争议。"
         }
       ]
     },
     {
-      "id": "c30f295c8e",
-      "title": "新游戏展示活动 Discovery Games Week 将于 2027 年 2 月举行",
-      "summary": "在 2027 年 2 月 Steam Next Fest 取消后，业界推出了 Discovery Games Week 作为新的新游展示机会。该消息对关注独立游戏曝光渠道与发行节奏的开发者有参考意义。",
-      "url": "https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027",
-      "source": "GamesIndustry.biz",
+      "id": "dda28dccb4",
+      "title": "讣告：游戏无障碍倡导者 Thomas Westin 去世",
+      "summary": "IGDA 游戏无障碍特别兴趣小组联合创始人 Thomas Westin 去世，文章回顾了他推动游戏无障碍设计的贡献。对休闲与消除类产品而言，无障碍体验已成为留存与用户覆盖的重要一环，该文具有行业参考意义。",
+      "url": "https://www.gamedeveloper.com/design/obituary-game-accessibility-advocate-thomas-westin-passes-away",
+      "source": "Game Developer",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-14T17:00:00",
+      "published_at": "2026-12-15T18:28:46",
       "games": []
     },
     {
-      "id": "e32051cdfc",
-      "title": "AI 驱动游戏引擎 Immens 宣布获得初始投资并公布首个预告片",
-      "summary": "由前 Epic Games 资深团队打造的 AI 驱动 3D 游戏引擎 Immens 公布首支预告片，并获得游戏与科技合作方的未披露金额投资。反映了 AI 原生引擎赛道的新动向。",
-      "url": "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
+      "id": "cd58c56856",
+      "title": "游戏值得为之奋斗：让我们找到前进的道路｜年度回顾",
+      "summary": "作者回顾其创立的 Always Supporting the Games Community (ASGC) 四年来通过 60 多项免费资源帮助 5,500 人找到工作的历程。文章侧重于行业社区与就业支持，而非游戏设计本身。",
+      "url": "https://www.gamesindustry.biz/games-are-worth-fighting-for-lets-figure-out-the-path-forward-year-in-review",
       "source": "GamesIndustry.biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-14T14:59:30",
+      "published_at": "2026-12-15T12:02:10",
       "games": []
     },
     {
-      "id": "a7a8f4574a",
-      "title": "电竞俱乐部 Fnatic 通过预打包交易被原投资方收购，脱离破产管理",
-      "summary": "Fnatic 在收入下滑后进入破产管理，随后由包括 Bootstrap Europe 和创始人 Sam Mathews 在内的投资财团收购。这是电竞行业财务承压的又一信号。",
-      "url": "https://www.gamesindustry.biz/esports-team-fnatic-faces-administration-following-declining-revenue-and-increased-borrowing",
-      "source": "GamesIndustry.biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-14T11:38:40",
-      "games": []
-    },
-    {
-      "id": "4cedb2ec8f",
-      "title": "Women-Led Games 推出最高 2 万美元的女性主导工作室资助计划",
-      "summary": "Women-Led Games 面向女性主导的开发团队提供 5000 至 2 万美元资助，并配套营销与导师支持。属于行业多元化扶持计划的动态。",
-      "url": "https://www.pocketgamer.biz/women-led-games-launches-grants-of-up-to-20000-for-women-led-studios/",
+      "id": "da677dcf6d",
+      "title": "Landfall 的 Rebecca Lautner 将在 PGC London 发表演讲",
+      "summary": "Pocket Gamer Biz 报道 Landfall 首席商务官 Rebecca Lautner 将在 PGC London 分享品牌建设、商务拓展与平台合作经验。属于行业活动/公司动态资讯，对休闲游戏从业者参考价值一般。",
+      "url": "https://www.pocketgamer.biz/landfalls-rebecca-lautner-to-speak-at-pgc-london/",
       "source": "Pocket Gamer Biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-14T15:00:00",
-      "games": []
-    },
-    {
-      "id": "95d19bf344",
-      "title": "人事动态汇总：Scopely、Nexon、Roblox、Apple、SciPlay、AppLovin 等公司变动",
-      "summary": "汇总 Scopely、Nexon、Roblox、Apple、SciPlay、AppLovin 等公司及 King、Hutch、SuperPlay 等厂商的高管与招聘动态；可作为休闲手游行业组织变化的常规情报。",
-      "url": "https://mobilegamer.biz/jobs-digest-moves-and-promotions-at-scopely-nexon-roblox-apple-sciplay-applovin-and-more/",
-      "source": "Mobile Gamer Biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-14T10:48:27",
+      "published_at": "2026-12-15T15:44:00",
       "games": [
         {
-          "name": "Monopoly Go",
-          "desc": "大富翁主题手游，Scopely 旗下产品。"
+          "name": "Totally Accurate Battle Simulator",
+          "desc": "Landfall 旗下的独立热门游戏，文中简称 TABS。"
         },
         {
-          "name": "Pokémon Go",
-          "desc": "AR 位置服务手游，Scopely 团队参与相关业务。"
+          "name": "Content Warning",
+          "desc": "Landfall 旗下的独立热门游戏，由 Evil Landfall 发行。"
         },
         {
-          "name": "Deadpool VR",
-          "desc": "VR 游戏，文中提及 Meta 前 QA 经理曾参与。"
+          "name": "Peak",
+          "desc": "Landfall 与 Aggro Crab 合作的合作攀爬游戏，销量超过 2300 万。"
         },
         {
-          "name": "Fortnite",
-          "desc": "大逃杀/建造射击游戏，Epic Games 旗下作品。"
+          "name": "Haste",
+          "desc": "由 Evil Landfall 发行的游戏。"
+        },
+        {
+          "name": "How to Fish",
+          "desc": "Evil Landfall 支持的外部独立游戏。"
         }
       ]
     },
     {
-      "id": "7bc19fa2c1",
-      "title": "ESA 呼吁美国为游戏开发提供联邦税收抵免",
-      "summary": "ESA 向美国众议院筹款委员会提交意见，呼吁将游戏开发纳入联邦税收激励，以提升美国与其他主要游戏开发市场的竞争力；属于政策与产业环境资讯。",
-      "url": "https://www.pocketgamer.biz/esa-calls-for-federal-tax-credit-for-us-game-development/",
+      "id": "511643cdf3",
+      "title": "Futura Digital 推出法律平台，帮助游戏工作室应对侵权",
+      "summary": "Futura Digital 上线模块化法律平台 Futura Beat，提供侵权监测与商标管理工具，帮助游戏工作室处理知识产权问题。属于游戏行业法律服务资讯，与休闲游戏玩法或变现无直接关系。",
+      "url": "https://www.pocketgamer.biz/futura-digital-launches-legal-platform-to-help-game-studios-tackle-infringements/",
       "source": "Pocket Gamer Biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-14T15:45:00",
+      "published_at": "2026-12-15T10:35:00",
       "games": []
     },
     {
-      "id": "dad0f2de2d",
-      "title": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
-      "summary": "文章比较 iPhone、iPad 和 Mac 等不同屏幕与交互设备上的游戏体验，并介绍多款为 iPhone Duo 适配的游戏；对关注苹果生态休闲游戏适配的从业者有参考价值。",
-      "url": "https://sspai.com/post/120661",
-      "source": "少数派",
-      "category": "泛游戏",
+      "id": "3662e92f1f",
+      "title": "Ubisoft 任命 Roger Collum 为 Creative House 4 总经理，全新架构领导层补齐",
+      "summary": "Ubisoft 宣布 Roger Collum 出任 Creative House 4 总经理，该业务单元负责 Anno、Beyond Good & Evil、Might & Magic 和 Rayman 等系列。这是大厂组织架构调整的常规人事资讯，对三消/休闲品类设计的直接参考价值有限。",
+      "url": "https://www.gamesindustry.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4-completing-leadership-lineup-for-new-structure",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-14T08:12:46",
+      "published_at": "2026-12-15T17:00:30",
       "games": [
         {
-          "name": "绝区零",
-          "desc": "都市题材动作游戏，支持三人小队与招架切换。"
+          "name": "Anno",
+          "desc": "城市建造与经营策略游戏系列，强调岛屿殖民、生产链和贸易管理。"
         },
         {
-          "name": "Pokémon TCG Pocket",
-          "desc": "宝可梦集换式卡牌手游，强调拆包与实境卡体验。"
+          "name": "Beyond Good & Evil",
+          "desc": "动作冒险游戏系列，以奇幻科幻世界观、探索和剧情见长。"
         },
         {
-          "name": "怪物猎人：旅人",
-          "desc": "《怪物猎人》系列衍生动作手游，提供简化与进阶触控方案。"
+          "name": "Might & Magic / Heroes of Might and Magic",
+          "desc": "奇幻角色扮演与回合制策略游戏系列，包含魔法门及英雄无敌子系列。"
         },
         {
-          "name": "inZOI",
-          "desc": "生活模拟游戏，支持 Mods 与触屏小游戏。"
+          "name": "Rayman",
+          "desc": "平台动作游戏系列，以卡通风格、跳跃挑战和奇幻角色为特点。"
         },
         {
-          "name": "水果忍者",
-          "desc": "切水果休闲游戏，文中用于类比触屏手势。"
+          "name": "Total War",
+          "desc": "历史与奇幻题材的大战略加即时战术游戏系列，以宏大战场和战役管理著称。"
         },
         {
-          "name": "鸣潮",
-          "desc": "开放世界动作游戏，适配 iPhone Duo 4.0 版本。"
+          "name": "Tom Clancy's The Division",
+          "desc": "在线射击角色扮演游戏系列，主打都市废墟背景下的合作刷装与战术战斗。"
         },
         {
-          "name": "伊莫",
-          "desc": "文中展示的 iPhone Duo 适配游戏，具体类型未说明。"
+          "name": "Assassin's Creed",
+          "desc": "历史题材动作冒险游戏系列，以刺客组织、开放世界和潜行动作为核心。"
         },
         {
-          "name": "Sanrio Kawaii Me Live!",
-          "desc": "文中展示的 iPhone Duo 适配游戏，具体类型未说明。"
+          "name": "Far Cry",
+          "desc": "开放世界第一人称射击游戏系列，通常设定在偏远地区并强调自由探索与战斗。"
         },
         {
-          "name": "ODIN Q: VALKYRIE’S CALL",
-          "desc": "文中展示的 iPhone Duo 适配游戏，具体类型未说明。"
+          "name": "Tom Clancy's Rainbow Six",
+          "desc": "战术射击游戏系列，强调团队配合、情报与攻防策略。"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon",
+          "desc": "战术射击游戏系列，以小队作战和开放战场行动为特点。"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell",
+          "desc": "潜行动作游戏系列，以谍报渗透、隐匿行动和装备运用为核心。"
+        },
+        {
+          "name": "March of Giants",
+          "desc": "文中仅列为 Ubisoft 品牌/项目，具体游戏类型未作说明。"
+        },
+        {
+          "name": "Brawlhalla",
+          "desc": "免费平台格斗游戏，支持多人在线对战和卡通风格角色。"
+        },
+        {
+          "name": "For Honor",
+          "desc": "近战动作对抗游戏，以阵营战、冷兵器格斗和多人对战为特色。"
+        },
+        {
+          "name": "Growtopia",
+          "desc": "沙盒式多人在线游戏，玩家可建造世界并交易物品。"
+        },
+        {
+          "name": "Howrse",
+          "desc": "马匹饲养与经营模拟游戏，围绕繁育、训练和竞赛展开。"
+        },
+        {
+          "name": "Hungry Shark",
+          "desc": "鲨鱼题材动作街机游戏系列，以吞噬成长和快节奏玩法为特点。"
+        },
+        {
+          "name": "Invincible: Guarding the Globe",
+          "desc": "超级英雄题材移动游戏，基于《无敌少侠》IP展开。"
+        },
+        {
+          "name": "Just Dance",
+          "desc": "音乐舞蹈游戏系列，玩家跟随屏幕动作进行体感或按键舞蹈。"
+        },
+        {
+          "name": "Riders Republic",
+          "desc": "极限运动多人游戏，涵盖自行车、滑雪、滑板等户外竞速与特技。"
+        },
+        {
+          "name": "Skull and Bones",
+          "desc": "海盗题材海上动作游戏，聚焦舰船战斗、掠夺与航海探索。"
+        },
+        {
+          "name": "The Crew",
+          "desc": "开放世界竞速游戏系列，强调车辆改装、多人竞速和地图探索。"
+        },
+        {
+          "name": "Uno",
+          "desc": "经典纸牌游戏数字版，以匹配颜色或数字并率先出完手牌为规则。"
+        },
+        {
+          "name": "Prince of Persia",
+          "desc": "动作冒险与平台跳跃游戏系列，以波斯奇幻设定、跑酷和时之沙机制著称。"
+        },
+        {
+          "name": "Trackmania",
+          "desc": "竞速与时间挑战游戏系列，以赛道编辑器和高精度驾驶为特点。"
         }
       ]
     },
     {
-      "id": "4ce2a1da4e",
-      "title": "Unreal Engine 5.9 发布，支持 AI 智能体",
-      "summary": "Epic Games 发布 Unreal Engine 5.9，加入面向 AI 游戏开发的工具与 AI 智能体支持；属于引擎技术更新，对休闲手游直接应用有限，但反映 AI 辅助开发趋势。",
-      "url": "https://gameworldobserver.com/2026/12/14/unreal-engine-5-9-has-been-released-featuring-support-for-ai-agents",
+      "id": "3f27ea1c03",
+      "title": "《007 First Light》销量突破 500 万份",
+      "summary": "IO Interactive 开发的 James Bond 题材作品在年底前达成重要销量里程碑。这是买断制主机/PC 大作的市场表现信息，与休闲三消品类关联有限，可用于观察 IP 改编与买断制发行的整体市场热度。",
+      "url": "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T16:31:00",
+      "games": [
+        {
+          "name": "007 First Light",
+          "desc": "IO Interactive 开发的 2026 年詹姆斯·邦德题材动作冒险游戏，销量已突破 500 万份并获年度游戏提名。"
+        },
+        {
+          "name": "Hitman",
+          "desc": "IO Interactive 打造的潜行动作刺杀游戏系列。"
+        }
+      ]
+    },
+    {
+      "id": "be12bc8b02",
+      "title": "观点：为何难以估算《Grand Theft Auto VI》的预算",
+      "summary": "文章分析 Rockstar 的财报披露方式如何掩盖了 GTA VI 的实际开发成本。属于行业财务与成本结构观察，对休闲手游从业者的直接参考价值有限。",
+      "url": "https://www.gamedeveloper.com/business/opinion-why-it-s-hard-to-estimate-the-budget-of-grand-theft-auto-vi",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T15:11:02",
+      "games": [
+        {
+          "name": "Grand Theft Auto VI",
+          "desc": "Rockstar Games 开发的开放世界动作冒险游戏，是《Grand Theft Auto》系列新作，文章讨论其可能创纪录的预算。"
+        },
+        {
+          "name": "Grand Theft Auto V",
+          "desc": "Rockstar Games 于 2013 年推出的开放世界动作冒险游戏，是《Grand Theft Auto》系列前作。"
+        }
+      ]
+    },
+    {
+      "id": "cd12dead08",
+      "title": "Roblox 的 AI 代码审查代理每周处理超 3 万次代码变更",
+      "summary": "Roblox 披露其 AI 代码审查代理每周处理 3 万余次评审，过去一个月自主批准了超过 15% 的已合并 PR，累计审查 40 万个 PR、3.5 亿行代码。这为手游团队的研发提效和工具链建设提供了规模化案例参考。",
+      "url": "https://www.pocketgamer.biz/robloxs-ai-agent-now-reviews-over-30000-code-changes-a-week/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T13:52:00",
+      "games": []
+    },
+    {
+      "id": "0ab34673f9",
+      "title": "法国下调电子游戏税收抵免门槛，并纳入 LiveOps 支持（待欧盟批准）",
+      "summary": "法国政府通过 CIJV 税收抵免的两项修订：降低申请门槛以覆盖中小工作室，并把在线运营内容的更新纳入补贴范围。对在法国或欧洲设有工作室、计划长期进行 LiveOps 的休闲游戏公司，这是值得关注的财税政策变化。",
+      "url": "https://www.pocketgamer.biz/france-lowers-video-game-tax-credit-threshold-and-adds-live-ops-support/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T13:47:00",
+      "games": []
+    },
+    {
+      "id": "7c429e95cd",
+      "title": "Nintendo 收紧 eShop 规则，开始打击换皮抄袭与低质量游戏",
+      "summary": "Nintendo 将更新 eShop 发行规范，针对克隆作品和低质量游戏加强限制，GameDiscoverCo 与 Game Developer 均证实了这一点。这反映了平台打击玩法抄袭和换皮的趋势，对休闲消除品类同质化竞争也有借鉴意义。",
+      "url": "https://gameworldobserver.com/2026/12/15/nintendo-is-tightening-the-rules-of-the-eshop-the-company-has-taken-on-the-fight-against-clones-and-low-quality-games",
       "source": "Game World Observer",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-14T12:21:50",
+      "published_at": "2026-12-15T13:30:26",
       "games": []
     },
     {
-      "id": "d743ff784d",
-      "title": "游戏行业应该从 GTA 6 学到什么？｜年度回顾",
-      "summary": "文章复盘 GTA 6 成为史上最大娱乐产品发售的事件，讨论其对发行档期、竞品避让与营销节奏的冲击。虽为 3A 话题，但对理解「大产品档期虹吸」和营销预算配置有参考意义。",
-      "url": "https://www.gamesindustry.biz/what-lessons-should-the-games-industry-take-from-gta-6-year-in-review",
+      "id": "a92ecb006f",
+      "title": "Power Rangers: Battle for the Grid 与 ChronoBlade 开发商 nWay 宣布关闭",
+      "summary": "成立 15 年的 nWay 宣布关闭。属于公司动态类行业新闻。",
+      "url": "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure",
       "source": "GamesIndustry.biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-14T15:27:00",
+      "published_at": "2026-12-15T10:52:20",
       "games": [
         {
-          "name": "GTA 6",
-          "desc": "开放世界动作冒险游戏，成为年度最大规模娱乐产品发布，并凭借强势营销与品牌影响力重塑发行档期。"
+          "name": "Power Rangers: Battle for the Grid",
+          "desc": "Power Rangers 题材格斗游戏，曾登陆多个主机平台。"
         },
         {
-          "name": "Grand Theft Auto",
-          "desc": "初代《侠盗猎车手》是奠定系列核心玩法的早期开放世界动作游戏，被文中用于说明长期迭代的价值。"
+          "name": "ChronoBlade",
+          "desc": "nWay 的原创 IP 动作游戏，也是该工作室最早的作品之一。"
+        },
+        {
+          "name": "Power Rangers: Legacy Wars",
+          "desc": "Power Rangers 题材移动端对战游戏，运营九年并获得近 1.2 亿次下载。"
+        },
+        {
+          "name": "Wreck League",
+          "desc": "nWay 转向 Web3/NFT 后开发的区块链游戏。"
+        },
+        {
+          "name": "Street Fighter",
+          "desc": "Capcom 经典格斗游戏，曾与 Power Rangers 联动进入 Morphin Grid。"
         }
       ]
     },
     {
-      "id": "d5a4e6d949",
-      "title": "MaliyoCON 2 的 4 个要点：直言的投资人、AI 的角色、单爆款争论再起与不要放弃",
-      "summary": "非洲首个手游会议 MaliyoCON 2 在拉各斯闭幕，涵盖投资人态度、AI 应用、单爆款依赖和创业坚持等议题。可作为新兴市场开发者生态与资本偏好的观察窗口。",
-      "url": "https://www.pocketgamer.biz/4-takeaways-from-maliyocon-2/",
-      "source": "Pocket Gamer Biz",
+      "id": "d4352ea772",
+      "title": "打造 Clash of Clans 的人接下来做了什么",
+      "summary": "前 Supercell 核心成员组建的 Bit Odd 工作室公布新作 Field Day。属于新团队与新游动态。",
+      "url": "https://mobilegamer.biz/what-the-minds-behind-clash-of-clans-did-next/",
+      "source": "Mobile Gamer Biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-14T15:44:00",
-      "games": []
-    },
-    {
-      "id": "3098bec81f",
-      "title": "Cygames 因服务器安全事故将五款游戏迁移至 AWS",
-      "summary": "在第三方服务商 NHN Techorus 发生两次安全泄露后，Cygames 计划将 Umamusume: Pretty Derby、Granblue Fantasy 等五款在日本运营的手游迁至 AWS。可为长线运营产品的服务器架构与第三方风险管理提供借鉴。",
-      "url": "https://www.pocketgamer.biz/cygames-to-migrate-five-games-to-aws-after-server-security-breaches/",
-      "source": "Pocket Gamer Biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-14T14:41:00",
+      "published_at": "2026-12-15T10:18:59",
       "games": [
         {
-          "name": "Umamusume: Pretty Derby",
-          "desc": "赛马娘题材的日本养成/竞技手游，因服务器安全事故进入紧急维护并迁移至 AWS。"
+          "name": "Clash of Clans",
+          "desc": "Supercell 的基地建造与部落对战策略手游。"
         },
         {
-          "name": "Granblue Fantasy",
-          "desc": "Cygames 的日式奇幻 RPG 手游，计划于 12 月 21 日恢复服务。"
+          "name": "Clash Royale",
+          "desc": "Supercell 的实时卡牌对战手游。"
         },
         {
-          "name": "Princess Connect! Re:Dive",
-          "desc": "日式动画风格 RPG 手游，为受服务器安全事故影响的五款游戏之一。"
+          "name": "Field Day",
+          "desc": "Bit Odd 开发的移动端休闲化撤离射击游戏，主打大怪物与现代场景。"
         },
         {
-          "name": "Rage of Bahamut",
-          "desc": "Cygames 的奇幻卡牌 RPG 手游，受服务器安全事故影响。"
+          "name": "Speed Freaks",
+          "desc": "赛车题材游戏，团队中有成员曾参与。"
         },
         {
-          "name": "THE IDOLM@STER Cinderella Girls: Starlight Stage",
-          "desc": "偶像养成音乐手游，受服务器安全事故影响。"
+          "name": "Alien vs. Predator",
+          "desc": "异形大战铁血战士题材动作游戏，团队中有成员曾参与。"
+        },
+        {
+          "name": "Returnal",
+          "desc": "科幻 Roguelike 射击游戏，团队中有成员曾参与。"
+        },
+        {
+          "name": "Supernauts",
+          "desc": "移动端沙盒建造/冒险游戏，团队中有成员曾参与。"
         }
       ]
     },
     {
-      "id": "3f7e5e0cdf",
-      "title": "Kakao Games 以 7400 万美元收购 Me2on 39.56% 股份",
-      "summary": "Kakao Games 以约 980 亿韩元取得休闲游戏开发商 Me2on 39.56% 股份，成为第一大股东，目标是丰富收入结构并拓展海外市场。可作为韩国厂商布局全球休闲赛道的资本动作观察。",
-      "url": "https://www.pocketgamer.biz/kakao-games-acquires-3956-stake-in-me2on-for-68m/",
+      "id": "acae939738",
+      "title": "“它给了我错误数据，我还据此做了决策”：Istikan Studio 的 Danar Kayfi 如何把枯燥工作交给 AI，以及 AI 在哪里失灵",
+      "summary": "七人团队 Istikan 用 AI 代替 195 次开局测试等重复工作，并分享了 AI 输出错误的教训。对中小团队的 AI 工作流有实操参考价值。",
+      "url": "https://www.pocketgamer.biz/istikan-studio-danar-kayfi-ai-boring-work-pgc-jordan/",
       "source": "Pocket Gamer Biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-14T12:31:00",
+      "published_at": "2026-12-15T15:42:00",
+      "games": [
+        {
+          "name": "General Idler",
+          "desc": "Istikan Studio 的策略游戏，玩家从 195 个国家中选择一个建军并征服世界，AI 被用于自动测试和平衡。"
+        },
+        {
+          "name": "Istikan Chai",
+          "desc": "Istikan Studio 的茶馆模拟经营游戏，也是其代表作品。"
+        }
+      ]
+    },
+    {
+      "id": "af24dd3d03",
+      "title": "Coda 与 Roblox 合作，在东南亚扩大本地化 Robux 购买渠道",
+      "summary": "Roblox 通过 Codashop 在东南亚八国开放电子钱包、运营商计费等本地支付方式购买 Robux。属于新兴市场支付与变现基础设施动态。",
+      "url": "https://www.pocketgamer.biz/coda-partners-with-roblox-to-expand-localised-robux-purchases-across-southeast-asia/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T14:00:00",
       "games": []
     }
   ]
