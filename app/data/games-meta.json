@@ -20013,5 +20013,18 @@
     ],
     "store_url": "https://store.steampowered.com/app/2225070",
     "store": "steam"
+  },
+  "Haste": {
+    "name": "Haste Go Brrr",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/37/98/94379817-5410-9f68-b2a7-7ae10c03500b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Players must leap across train cars, vehicles, and containers, utilizing equipped skills to reach the final destination. The game emphasizes speed and agility, turning each level into a thrilling experience as players strive to overcome challenges.\nAs players progress, they can earn rewards to unlock new characters or upgrade existing skills. The game encourages replayability, allowing players to improve their performance and enjoy the gameplay repeatedly. With its engaging mechanics and fast-paced action, Haste Go Brr promises hours of entertainment for action game enthusiasts.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/05/f6/2305f677-50a4-d352-1abe-4faea5635fe0/ClusterTruckClone_2688x1242_2026-06-12-15-38-12_1.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/01/aa/7a/01aa7aa6-755b-dec5-4fd5-3092b61c107a/ClusterTruckClone_2688x1242_2026-06-12-15-41-28_1.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/ef/fb/c1effbe9-0f5e-b930-bbb3-18082c8d22fe/ClusterTruckClone_2688x1242_2026-06-12-15-32-08_1.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/06/5c/6c065c0b-c0d9-b875-910f-dcf0bb9a63ec/ClusterTruckClone_2688x1242_2026-06-12-15-40-25_1.jpeg/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/haste-go-brrr/id6799818802?uo=4",
+    "store": "appstore"
   }
 }
