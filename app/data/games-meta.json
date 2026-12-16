@@ -20039,5 +20039,101 @@
     ],
     "store_url": "https://apps.apple.com/us/app/zen-match-relaxing-puzzle/id1560124228?uo=4",
     "store": "appstore"
+  },
+  "It Takes Another Two": {
+    "name": "It Takes Another Two",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4377440/0cb3a8003d45231764f47e95fdc1450f4ca304f6/header.jpg?t=1797342860",
+    "description": "The adventure continues with It Takes Another Two! This time, Cody and his daughter Rose embark on a heartfelt journey through the thrilling world beyond their doorstep where unexpected challenges await around every corner.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4377440/7e102f152f4b15d33c816810c319c219f197ad71/ss_7e102f152f4b15d33c816810c319c219f197ad71.600x338.jpg?t=1797342860",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4377440/b3499f96feaea24fbf4022fae99c55bbba268e47/ss_b3499f96feaea24fbf4022fae99c55bbba268e47.600x338.jpg?t=1797342860",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4377440/a5e2168fd2fa6041d2167518e39858658a86325e/ss_a5e2168fd2fa6041d2167518e39858658a86325e.600x338.jpg?t=1797342860",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4377440/0e10f2e645f0f9b46a498a5d9585e0bad3ee7e8f/ss_0e10f2e645f0f9b46a498a5d9585e0bad3ee7e8f.600x338.jpg?t=1797342860"
+    ],
+    "store_url": "https://store.steampowered.com/app/4377440",
+    "store": "steam"
+  },
+  "Armored Core Prisoner's Vigil": {
+    "name": "ARMORED CORE PRISONER'S VIGIL",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4413800/e35fa9639eae51b5a1ca87bf7773ff3dd07ab4d1/header.jpg?t=1797363121",
+    "description": "ARMORED CORE PRISONER'S VIGIL is the largest entry in the ARMORED CORE franchise. Players assemble and customize their own unique mech from a vast selection of parts and pilot it through high-intensity missions.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4413800/735f8a89698d5b2c7b55ac22892388c2a77263c6/ss_735f8a89698d5b2c7b55ac22892388c2a77263c6.600x338.jpg?t=1797363121",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4413800/1a739a4f40cc4a1959108943cde5e43bd67f73c9/ss_1a739a4f40cc4a1959108943cde5e43bd67f73c9.600x338.jpg?t=1797363121",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4413800/f3de8f7df8b6f39567f286dc8bc8657ce6023c77/ss_f3de8f7df8b6f39567f286dc8bc8657ce6023c77.600x338.jpg?t=1797363121",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4413800/c87110eb4dc94916affee9518e5c7dde170eeffb/ss_c87110eb4dc94916affee9518e5c7dde170eeffb.600x338.jpg?t=1797363121"
+    ],
+    "store_url": "https://store.steampowered.com/app/4413800",
+    "store": "steam"
+  },
+  "Judas": {
+    "name": "Judas",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388860/93e7815cd551e5e796310ae2a8c6efd980b463dc/header.jpg?t=1796959613",
+    "description": "A disintegrating starship. A desperate escape plan. You are the brilliant and troubled Judas. Your only hope for survival is to make or break alliances with your former enemies. Will you work together to fix what you broke – or will you leave it to burn?",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388860/86009074c3e73d5ab69be2013c84103747ca145e/ss_86009074c3e73d5ab69be2013c84103747ca145e.600x338.jpg?t=1796959613",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388860/e9927eea07ac57dc512aa87a5cc525864d77d1d9/ss_e9927eea07ac57dc512aa87a5cc525864d77d1d9.600x338.jpg?t=1796959613",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388860/4ee0fb0453908893c1f21ef7b9a80b3d3b634e83/ss_4ee0fb0453908893c1f21ef7b9a80b3d3b634e83.600x338.jpg?t=1796959613",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388860/06e010bd2c1b98807247e2f73ea782024494a842/ss_06e010bd2c1b98807247e2f73ea782024494a842.600x338.jpg?t=1796959613"
+    ],
+    "store_url": "https://store.steampowered.com/app/388860",
+    "store": "steam"
+  },
+  "Ovates of the Wheel": {
+    "name": "Ovates of the Wheel",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027260/14ac17f62799e5c54df0931b131152a1e02071ed/header.jpg?t=1796952411",
+    "description": "Harness the magic of the four seasons in this low-poly 3D action-adventure game from the creators of Sea of Stars and The Messenger. Explore an immersive handcrafted world where dungeons, secrets and strange encounters abound as you hunt the forces threatening to corrupt the fabric of reality.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027260/14b48110091284b35ffacc9daec68ebb8e1d20ab/ss_14b48110091284b35ffacc9daec68ebb8e1d20ab.600x338.jpg?t=1796952411",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027260/e2ea8958b254f8083a58318866b6f8d3564b40aa/ss_e2ea8958b254f8083a58318866b6f8d3564b40aa.600x338.jpg?t=1796952411",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027260/26ead7006b7ad306917bcc3af07a85b8fcbd52c2/ss_26ead7006b7ad306917bcc3af07a85b8fcbd52c2.600x338.jpg?t=1796952411",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5027260/4601e3bb663c8edd37ed7a574b4d91e10454593e/ss_4601e3bb663c8edd37ed7a574b4d91e10454593e.600x338.jpg?t=1796952411"
+    ],
+    "store_url": "https://store.steampowered.com/app/5027260",
+    "store": "steam"
+  },
+  "The Lord of the Rings: Legolas": null,
+  "Injustice 3": null,
+  "The Simpsons Hit & Run": null,
+  "BioShock: Memento Mori": null,
+  "God of War Laufey": null,
+  "QuizDuel": {
+    "name": "QuizDuel! Trivia & Quiz game",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/b4/4b/f4b44b00-1f2c-7e99-591e-195590ae10e0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "QuizDuel takes your trivia knowledge to the next level! Challenge your brain and test your reflexes as you play games against friends and players from around the world! Come and join 100+ million players in QuizDuel!\n\nBoost your trivia skills in our new Solo Mode! Progress through Solo Quests to beat the Boss and be your best!\n\nLove playing games with other players? Challenge random players in the arena or challenge your friends in a classic game! Take part in quiz matches that jump start your smarts as you race to beat other players to the correct answers.\n\nHundreds of thousands of trivia questions across 20+ categories, means your brain will get a serious workout in the most addictive quiz & trivia game out there!\n\nSOLO MODE - beat the boss and build your skills!\n-test your skills in fun categories\n-progress through chapters\n-practice your skills and reach new heights\nBeat The Boss and earn rewards!\n\nARENA - the ultimate challenge! \n-play exciting categories that change daily\n-battle and compete with up to four other arena players at a time \n-the faster you guess correctly, the more you’ll score and the higher you’ll climb on the leaderboard\nClimb to the top of the leaderboards to win big!\n\nEVENTS - fun special trivia!\nEven more fun with weekly and monthly special quizzes curated around the hottest topics and occasions. \n\nCLASSIC - challenge friends and family!\nPlay one-on-one against friends or random opponents classic-game style!\n\nSPECIAL QUIZZES\nCurated weekly and monthly special quizzes\n\nCUSTOMIZE\nBuild your own custom avatar to show off your style\nEarn collectible badges to earn and show-off on your profile \n\nEasy to play, with a huge variety of trivia and quizzes to enjoy. QuizDuel is the perfect brain training game! Get quizzing!\n\nJoin the big QuizDuel family and follow us on social media for special events and content:\n\nFacebook: https://www.facebook.com/QuizDuelGame/\nTwitter: @QuizDuel\n\n----------------------\n \nNEW Quizduel!  has been lovingly created by MAG Interactive, where we take fun seriously!\n \nJoin a global audience of more than 200 million players and check out some of our other chart-topping hit games like Wordzee, Word Domination, or Ruzzle!\n \nLearn more about MAG Interactive at our homepage: www.maginteractive.com .\n \nGood Times! \n\n----------------------\n\nVIP SUBSCRIPTION\n\nCan’t get enough of QuizDuel?\n\nThen give yourself the VIP-treatment!\n\n• Become a VIP-member and keep up to 100 classic games going at once\n• Keep ads at bay to help you stay focused - VIPs are spared ads in classic games\n• And all eyes on the prize - 3 free rounds of Arena are waiting for you daily\n\nTry out the VIP subscription today with our FREE 3-day trial!\n\nAfter the trial ends, the subscription will auto renew at $5.99 (or equivalent local price) a month. Payment will be charged to iTunes Account at confirmation of purchase. \n\nSubscription automatically renews unless auto-renew is turned off at least 24-hours before the end of the current period. Account will be charged for renewal within 24-hours prior to the end of the current period, and identify the cost of the renewal. Subscriptions may be managed by the user and auto-renewal may be turned off by going to the user’s Account Settings after purchase. Any unused portion of a free trial period, if offered, will be forfeited when the user purchases a subscription to that publication, where applicable.\nIf you don’t choose to purchase a subscription, you can simply continue playing NEW QuizDuel for free.\n\nFor more information, please see our Terms of Service and Privacy Policy: https://www.maginteractive.com/mag-policy-and-service/",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/56/72/e8/5672e8bb-7c79-05c1-6c6c-5d8f1b473332/5f8f0ba2-4a33-491b-b0b5-90b57e4ae17b_QD_ASO_EN_5.5_Simple_01.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/a5/89/8d/a5898da6-d212-fe88-658c-122768b3e035/178c5480-490e-4aca-ac1e-a1eed9880615_QD_ASO_EN_5.5_Simple_02.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/3e/05/2f/3e052f11-fb06-56a9-8c5d-d869a18cae27/f766e974-952c-4a86-82ab-c0620737cd69_QD_ASO_EN_5.5_Simple_03.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/d7/2a/02/d72a02fd-2d41-5bd7-e534-8eb7904c728c/04d8812a-e465-41e9-a2a7-9043c61a0278_QD_ASO_EN_5.5_Simple_04.jpg/392x696bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/quizduel-trivia-quiz-game/id1484354626?uo=4",
+    "store": "appstore"
+  },
+  "Crozzle": {
+    "name": "Crozzle - Crossword Puzzles",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/73/db/cb73dbf7-39ff-8083-8977-47449364904b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Upgrade your daily brain training, crossword style! Play the word puzzle game that bumps the classic daily crossword puzzle up to a new level of word fun with strategy, competition and tons of surprises. Play is the new way to crossword!\nFeel smarter after every play as you solve clever clues and rack up points word by word. And don’t forget to relax between daily brain workouts!\n\nCrozzle is the daily crossword puzzle you know and love, only better. Crossword + game = way more fun! We’ve gamified the classic daily crossword puzzle, so going that extra mile making words in your daily brain workout is a game, not a chore.\n\nEach game is a puzzle you solve against an opponent! Take turns adding all the letters you can until the puzzle is solved. Crossword skills are a must, but you’ll also need strategy to win. Brain boosting fun right?! Here’s how the game works:\n\nHow to Play\n• Play a 1-on-1 crossword match versus an opponent\n• Add as many of your letters as you can to the puzzle, then it’s your opponent’s turn\n• Earn points for correctly placed letters\n• Earn more points for completed words\n• Earn even more points for placing letters on bonus squares!\n• Once all the words in a puzzle are solved, the player with the most points wins!\n\nPretty simple eh? Here’s some fun, brain busting twists!\n\nFun Features\n• Fun picture clues + clever brain-training word clues\n• Multiply points by placing letters in words on bonus squares\n• Swap out letters you don’t want to play for new ones! (costs gems)\n• Gain advantage with boosters like wild tile, double bonus, more letters (cost gems)\n• Unlock hidden clues for words in fun daily Events!\n\nStrategy sets Crozzle apart from other crosswords. The more words you play, the better your word puzzle skills and the better you’ll get at outscoring opponents.\n\nThe fun doesn’t stop there. You don’t have to leave the game to relax and give your brain a break between daily crossword workouts!\n\nOpen the Crozzle Map to visit dreamy destinations! Whether it’s beautiful city parks, cafes and museums, tropical island getaways or fun mountain adventures, the Crozzle Map has you covered.\n\nThere’s a million reasons for crossword lovers to play this unique new word puzzle game. If you’re a wiz with words, curious about crosswords and love brain training word games, here’s some more reasons to play!\n\nWhy You’ll Love Crozzle\n• Thousands of quick, solvable puzzles\n• Play words at your own pace, no timer!\n• Challenge hard opponents\n• Earn coins and gems with wins and frequent play\n• Get game-boosting goodies in the shop\n• Climb event leaderboards\n\nBrain train with the best and scratch your daily crossword itch with the smartest word puzzle game around. Stay sharp the fun way with Crozzle.\n\nNext level crossword fun!",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/5a/65/035a6549-ae9d-8e50-947e-23e780bb8a7f/434fa343-11a2-4cae-815a-151823df99af_CZ_US_ASO_Screenshots_5-5_Clean_01.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/62/0f/0e620f7b-c8bb-6918-53ba-117e0cb172cc/29f58f9d-981f-4351-a062-30d177a2b0f8_CZ_US_ASO_Screenshots_5-5_Clean_01-1.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/28/8d/4e288d75-2ac0-de20-702a-3fd9d9b3c274/50a6280c-6101-4a28-ad2c-fc6fa9f46f5b_CZ_US_ASO_Screenshots_5-5_Clean_03.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/b3/9b/5db39be2-41e0-5758-d173-7a1926ceb7a6/93f921be-76b9-43c9-aa43-d2dfc14f9966_CZ_US_ASO_Screenshots_5-5_Clean_04.jpg/392x696bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/crozzle-crossword-puzzles/id6474729809?uo=4",
+    "store": "appstore"
+  },
+  "Warline: Sniper Squad": {
+    "name": "Warline: Sniper Squad",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/2d/cb/7b2dcb14-b5a8-d373-c768-968a95da2b14/AppIcon-Global-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "description": "Take the Shot, Win the War.\n\nFight on the front line as an elite sniper while commanding the battle on a larger scale. Experience a seamless blend of intense tactical shooting and real-time strategy.\n\nOne Shot to Turn the Tide\n• High-Stakes Sniping: Eliminate key targets to break through enemy defenses. One perfect shot can shift the momentum of an entire battle.\n• Heavy Ordnance: Master more than just sniper rifles. Command machine guns, rocket launchers, and even tanks to blast your way to victory.\n• Immersive Gunplay: Fluid controls and visceral slow-mo kill cams. Feel the recoil and impact of every trigger pull.\n\nTake Back the City\n• Urban Combat: Take on intense shooter missions. Clear out hostiles block by block and reclaim occupied districts.\n• Secure Your Base: Restore captured facilities to establish your foothold, turning tactical victories into the foundation of a military empire.\n• Rise to Command: What starts as a solo infiltration turns into a massive strike. That first shot is only the beginning of your rise to ultimate command.\n\nAssemble Your Elite Force\n• Draft Your Roster: Build a squad of specialized operatives. From seasoned combat vets to covert agents, put together a team that fits your playstyle.\n• Combined Arms: Deploy fighter jets, main battle tanks, and drones to gain the upper hand across the battlefield.\n• Forge an Elite Army: Train your soldiers, upgrade your officers, and unleash devastating tactical synergies on anyone standing in your way. \n\nCommand the Global Front\n• Fortify Your Stronghold: Expand your base, research cutting-edge tech, and prepare your forces for all-out global conflict.\n• Forge Powerful Alliances: Team up with players across the globe. Coordinate massive strikes, share resources, and crush any force that opposes you.\n• Tactical Supremacy: Push the frontlines, outsmart your rivals, and carve your name into history as a true legend.\n\nOfficial Website: https://warline.powerfantasygames.com/\nFree to download and play, with optional in-game purchases, including random items.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/d6/17/47d617a4-da5d-1c29-cc5c-b84216c874f5/_U82f1_U6587.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/fa/a6/f0faa65c-85b6-d699-50f9-5005e788d5a9/2.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/02/d0/5b02d060-0f08-4a48-69c4-6780d643430f/3.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/1e/b1/781eb1b0-9256-5368-75e2-89955592588e/4.jpg/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/warline-sniper-squad/id6742809194?uo=4",
+    "store": "appstore"
   }
 }
