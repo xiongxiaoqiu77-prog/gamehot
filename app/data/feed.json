@@ -1,374 +1,430 @@
 {
-  "updated": "2026-12-17",
-  "generated_at": "2026-12-17T07:00:14.914256",
+  "updated": "2026-12-18",
+  "generated_at": "2026-12-18T07:00:10.040676",
   "articles": [
     {
-      "id": "a6d5fa8e4b",
-      "title": "AI 助解谜游戏专家 MAG 获得更多\"射门机会\"",
-      "summary": "解谜品类公司 MAG 的 CEO Daniel Hasselberg 表示，过去公司一年做五六个概念就算快，如今仅第四季度就有六款新游戏进入测试。文章展示了 AI 如何压缩原型与测试成本、提高同品类新概念并行验证的节奏，对三消/解谜团队的立项与测试方法有直接借鉴意义。",
-      "url": "https://mobilegamer.biz/ai-is-helping-puzzle-specialist-mag-take-more-shots-on-goal/",
+      "id": "811e59faca",
+      "title": "英国备案文件披露：Dream Games 24 亿美元股权出售中的 VC 收益",
+      "summary": "备案文件显示 Makers Fund 与 Index Ventures 分别在 Royal Match 开发商 Dream Games 的 24 亿美元股权交易中获得约 8.39 亿与 7.48 亿美元，尚有约 6600 万美元待支付。对理解头部三消公司的估值水平、股东退出结构与资本回报周期很有参考价值。",
+      "url": "https://mobilegamer.biz/uk-filings-reveal-vc-payday-from-2-4bn-dream-games-stake-sale/",
       "source": "Mobile Gamer Biz",
       "category": "行业资讯",
-      "score": 8,
-      "published_at": "2026-12-16T12:28:20",
+      "score": 7,
+      "published_at": "2026-12-17T15:03:49",
       "games": [
         {
-          "name": "QuizDuel",
-          "desc": "MAG 旗下问答对战类移动游戏，创下营收纪录。"
-        },
-        {
-          "name": "Crozzle",
-          "desc": "MAG 旗下文字拼词类移动游戏，扩展本地化后恢复增长。"
+          "name": "Royal Match",
+          "desc": "Dream Games 旗下游戏，文中用于指代其开发商 Dream Games。"
         }
       ]
     },
     {
-      "id": "089e1d36c5",
-      "title": "2026 年 Loot Box 监管现状：从单纯披露走向严格限制｜年度回顾",
-      "summary": "年度综述盘点了全球各国对随机付费开箱的监管演进：美国、欧盟等成熟市场监管显著收紧，巴西、马来西亚等新兴市场也在快速跟进。对依赖随机奖励付费点的休闲手游而言，是评估概率披露、区域合规与变现结构调整的重要参考。",
-      "url": "https://www.gamesindustry.biz/loot-box-state-of-play-2026-from-mere-disclosures-to-far-stricter-restrictions-year-in-review",
-      "source": "GamesIndustry.biz",
+      "id": "c5e1eba9fe",
+      "title": "从 18 亿美元退出到第二款爆款：Spyke Games CEO Rina Onur Şirinoğlu 谈重新创业",
+      "summary": "Peak Games（Toy Blast、Toon Blast 母公司）联合创始人 Rina Onur Şirinoğlu 讲述 Spyke Games 在尚无产品时即募得 5500 万美元，以及行业从“追人才”转向“吸引人才”的范式变化。对休闲手游赛道的人才组织、融资叙事与二次创业路径有借鉴意义。",
+      "url": "https://www.pocketgamer.biz/spyke-games-rina-onur-sirinoglu-peak-exit-second-hit/",
+      "source": "Pocket Gamer Biz",
       "category": "行业资讯",
       "score": 7,
-      "published_at": "2026-12-16T10:57:50",
-      "games": [
-        {
-          "name": "FIFA",
-          "desc": "足球游戏系列，其付费战利品箱在奥地利最高法院案中被裁定不属非法赌博。"
-        }
-      ]
+      "published_at": "2026-12-17T15:50:00",
+      "games": []
     },
     {
-      "id": "86355a7bc0",
-      "title": "数据摘要：GTA VI 对比手游、11 月热门游戏、Vita Mahjong 登顶广告榜、土耳其融资数据等",
-      "summary": "数据速览汇总了 GTA VI 与手游赛道的时间/注意力对比、11 月全球热门游戏榜、Vita Mahjong 在广告投放榜登顶、Wuthering Waves 里程碑、美国 App Store 支出结构中游戏占比以及 Sensor Tower 收入增长榜等。适合快速掌握当期休闲与消除品类的买量与收入侧信号。",
-      "url": "https://mobilegamer.biz/data-digest-gta-vi-vs-mobile-novembers-top-games-vita-mahjong-tops-ad-charts-turkiye-funding-stats-more/",
-      "source": "Mobile Gamer Biz",
+      "id": "fafefcc807",
+      "title": "2026 年手游发行数量远高于以往，但收入却在下降",
+      "summary": "Sensor Tower 数据显示 2026 年手游新品数量快速攀升，而整体收入并未同步增长，供给过剩与单产品产出效率下降并存。对评估休闲赛道立项竞争强度、买量成本与新品成功率有直接参考价值。",
+      "url": "https://gameworldobserver.com/2026/12/17/in-2026-mobile-games-are-being-released-much-more-frequently-than-before-but-they-are-earning-less-according-to-analytics",
+      "source": "Game World Observer",
       "category": "行业资讯",
       "score": 7,
-      "published_at": "2026-12-16T10:18:31",
+      "published_at": "2026-12-17T13:29:05",
       "games": [
         {
-          "name": "GTA VI",
-          "desc": "Rockstar 开放世界动作冒险游戏，文中称其发售周末未明显挤压移动游戏时长。"
-        },
-        {
-          "name": "Roblox",
-          "desc": "用户生成内容游戏平台，11 月收入榜第一。"
+          "name": "Honor of Kings",
+          "desc": "2026 年 IAP 收入最高的手游，收入 19.2 亿美元。"
         },
         {
           "name": "Gossip Harbor",
-          "desc": "移动游戏，11 月收入榜第二，凭密集 live ops 逼近榜首。"
+          "desc": "2026 年 IAP 收入第二的手游，收入 15.5 亿美元。"
         },
         {
-          "name": "Monopoly Go",
-          "desc": "Scopely 大富翁主题移动游戏，11 月收入榜第三，并与 KPop Demon Hunters、Avengers: Doomsday 联动。"
-        },
-        {
-          "name": "Free Fire",
-          "desc": "大逃杀射击移动游戏，11 月下载榜第一，受益于电竞主题活动与 Ben 10 联动。"
-        },
-        {
-          "name": "Block Blast",
-          "desc": "方块益智移动游戏，11 月下载榜第二。"
-        },
-        {
-          "name": "Bus Fever Party",
-          "desc": "移动游戏，11 月下载榜前五。"
-        },
-        {
-          "name": "Meowdoku",
-          "desc": "移动益智游戏，11 月下载榜第八。"
-        },
-        {
-          "name": "Vita Mahjong",
-          "desc": "麻将主题移动游戏，11 月 iOS 与 Android 广告创意数量遥遥领先。"
-        },
-        {
-          "name": "Amaze Go",
-          "desc": "Oakever 旗下移动游戏，11 月 Android 广告创意数量第二。"
-        },
-        {
-          "name": "Warline: Sniper Squad",
-          "desc": "狙击题材移动射击游戏，11 月 Android 广告创意和 App Store 下载量显著上升。"
-        },
-        {
-          "name": "Wuthering Waves",
-          "desc": "Kuro Games 开放世界 RPG，全球下载量突破 1.2 亿。"
+          "name": "Whiteout Survival",
+          "desc": "2026 年 IAP 收入第三的手游，收入 15.2 亿美元。"
         }
       ]
     },
     {
-      "id": "feda24679f",
-      "title": "Mobile Mavens 眼中的 2026 年游戏行业最大趋势（上）",
-      "summary": "多位行业领袖回顾 2026 年影响行业走向的趋势，涵盖 AI 应用扩张、研发方式变化与持续的经营压力。可作为手游团队判断明年方向的市场参考。",
-      "url": "https://www.pocketgamer.biz/mobile-mavens-biggest-games-industry-trends-of-2026-part-1/",
+      "id": "fbb4999964",
+      "title": "2026 年游戏行业 11 大事件｜年度回顾",
+      "summary": "GamesIndustry.biz 回顾 2026 年行业大事件：头部公司持续裁员收缩，同时独立发行商与 Godot 开源引擎崛起。对判断 2027 年行业结构变化与团队成本环境有一定参考价值。",
+      "url": "https://www.gamesindustry.biz/the-11-biggest-games-industry-stories-of-2026-year-in-review",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-17T11:54:00",
+      "games": [
+        {
+          "name": "Arc Raiders",
+          "desc": "Embark Studios 的游戏，因 AI 生成对话后改用真人配音而成为 AI 话题中心。"
+        },
+        {
+          "name": "EA Sports FC",
+          "desc": "EA 足球系列，文中提到评论员同意用 AI 复刻其声音。"
+        },
+        {
+          "name": "Big Walk",
+          "desc": "因极少量代码以生成式 AI 为起点而引发争议的游戏。"
+        },
+        {
+          "name": "Sunrise Village",
+          "desc": "InnoGames 手游，文中称其已用 AI 生成全部内容。"
+        },
+        {
+          "name": "Grand Theft Auto 6",
+          "desc": "Rockstar 大作，文中称生成式 AI 未参与开发。"
+        },
+        {
+          "name": "Stellar Blade",
+          "desc": "Shift Up 游戏，其负责人称 AI 有助于小国与中国美国竞争。"
+        }
+      ]
+    },
+    {
+      "id": "dc1f59b70e",
+      "title": "Mobile Mavens 眼中 2026 年最大的行业趋势｜下篇",
+      "summary": "Pocket Gamer.biz 邀请多位行业专家复盘 2026 年手游行业的关键趋势。属于从业者观点合集，可用于把握买量、变现与产品策略的年度风向，但非具体机制拆解。",
+      "url": "https://www.pocketgamer.biz/mobile-mavens-biggest-games-industry-trends-of-2026-part-2/",
       "source": "Pocket Gamer Biz",
       "category": "行业资讯",
       "score": 6,
-      "published_at": "2026-12-16T13:48:00",
+      "published_at": "2026-12-17T15:48:00",
       "games": []
     },
     {
-      "id": "ebc42c84d6",
-      "title": "AppLovin 拟以 15 亿美元收购广告技术公司 Criteo",
-      "summary": "AppLovin 计划以 15 亿美元收购同为广告技术公司的 Criteo，重点扩张欧洲消费类广告业务。对依赖 AppLovin 进行 UA 与变现的休闲手游团队来说，这是买量生态与竞价格局变化的信号。",
-      "url": "https://mobilegamer.biz/applovin-set-to-acquire-fellow-adtech-firm-criteo-in-1-5bn-deal/",
-      "source": "Mobile Gamer Biz",
+      "id": "3d3a67ea05",
+      "title": "AppLovin 出价 15 亿美元收购 Criteo",
+      "summary": "AppLovin 提出以每股 27.50 美元、约 15 亿美元收购效果广告平台 Criteo，后者服务约 1.7 万名效果广告主。对研究手游买量技术栈整合与广告变现供给侧格局变化有参考价值。",
+      "url": "https://www.pocketgamer.biz/applovin-makes-15bn-offer-to-acquire-criteo/",
+      "source": "Pocket Gamer Biz",
       "category": "行业资讯",
       "score": 6,
-      "published_at": "2026-12-16T13:34:41",
+      "published_at": "2026-12-17T10:32:00",
       "games": []
     },
     {
-      "id": "dd095558b3",
-      "title": "欧盟国家援助规则首次涵盖游戏，成员国可无需委员会审批即可资助工作室",
-      "summary": "欧盟委员会通过新国家援助规则，首次明确将游戏纳入范畴，成员国可先资助游戏开发，再向委员会报备。这对在欧洲布局工作室、各地团队或拟寻求政府资助的开发和发行团队具有直接影响。",
-      "url": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
-      "source": "GamesIndustry.biz",
+      "id": "199d0455ce",
+      "title": "Clash Royale 奖励举报 AI 机器人作弊者的玩家",
+      "summary": "Supercell 在 Clash Royale 上线“Snitch to Get Rich”活动，玩家可通过专页提交疑似机器人账号的证据并获得奖励。是一次把反作弊治理做成玩家参与激励的活动运营案例，对 LiveOps 的社区治理与举报机制设计有借鉴。",
+      "url": "https://www.pocketgamer.biz/clash-royale-is-rewarding-players-for-reporting-ai-bot-cheaters/",
+      "source": "Pocket Gamer Biz",
       "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-16T20:48:20",
-      "games": []
+      "score": 6,
+      "published_at": "2026-12-17T10:25:00",
+      "games": [
+        {
+          "name": "Clash Royale",
+          "desc": "Supercell 的竞技卡牌手游，推出奖励玩家举报 AI 机器人作弊者的活动。"
+        }
+      ]
     },
     {
-      "id": "f211aabea3",
-      "title": "报道：The Game Awards 被指索要费用才保留泄露的 Star Wars 重制版预告片",
-      "summary": "Star Wars: Knights of the Old Republic 原计划在 The Game Awards 首次公开，但泄露后预告片几乎被移出节目，发行方不得不争取将其保留。本文披露了 TGA 与发行方之间的播出安排细节，对关注大型颁奖礼宣发资源配置的从业者有参考意义。",
-      "url": "https://www.gamedeveloper.com/pc/report-after-leak-a-star-wars-remake-trailer-nearly-got-bumped-from-the-game-awards",
+      "id": "b1586a61d9",
+      "title": "GameMaker 重组并裁员，称是商业模式调整的必要步骤",
+      "summary": "GameMaker 宣布重组并裁减未披露数量的员工，作为其商业模式调整的“必要步骤”。这是引擎工具公司的经营动态，对休闲游戏团队的工具选型与成本判断有间接参考，但文章未涉及玩法、变现或 LiveOps。",
+      "url": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
       "source": "Game Developer",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-16T19:01:00",
+      "published_at": "2026-12-17T17:31:00",
       "games": [
         {
-          "name": "Star Wars: Knights of the Old Republic Remake",
-          "desc": "《星球大战：旧共和国武士》重制版，由 Saber Interactive 开发的星战角色扮演游戏重制作品，原计划在 TGA 首次公开。"
+          "name": "Chicory",
+          "desc": "手绘风格的冒险游戏，玩家用画笔为世界恢复色彩。"
         },
         {
-          "name": "Ace Attorney（未公布新作）",
-          "desc": "卡普空的《逆转裁判》系列未公布新作，被临时安排为 TGA 压轴揭晓。"
+          "name": "Tales of Mistria",
+          "desc": "温馨的农场生活模拟RPG，融合种田、社交与探索。"
         },
         {
-          "name": "Rayman",
-          "desc": "育碧的经典平台动作游戏系列，文中相关阅读提到新作植入了反 AI 信息。"
+          "name": "Katana Zero",
+          "desc": "快节奏横版动作游戏，以时间操控和一击必杀为特色。"
         },
         {
-          "name": "Brazen Blaze",
-          "desc": "MyDearest 的 VR 多人动作游戏，文中仅在作者简介中作为其参与制作的作品被提及。"
+          "name": "Deltarune",
+          "desc": "像素风角色扮演游戏，是《Undertale》的精神续作。"
         }
       ]
     },
     {
-      "id": "2d3b13ccf3",
-      "title": "Epic Games 首席创意官称 Grand Theft Auto 6 的功能并未“超出 AI 能力范围”",
-      "summary": "Epic Games 首席创意官 Daniel Vogel 表示 GTA 6 中的各项功能都不在 AI 能力范围之外。这是关于 AI 与大作制作关系的行业观点，可帮助从业者理解头部厂商对 AI 生产工具的态度。",
-      "url": "https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai",
+      "id": "9caf1664f1",
+      "title": "GTA 6 上线时从 Minecraft 流失的玩家最多",
+      "summary": "Ampere Analysis 研究显示，GTA 6 在 11 月上线时，从 Minecraft 转入的玩家数量最多。该数据反映头部产品间的用户迁移，对休闲游戏用户竞争有宏观参考。",
+      "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
       "source": "GamesIndustry.biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-16T19:28:00",
+      "published_at": "2026-12-17T17:51:10",
+      "games": [
+        {
+          "name": "Grand Theft Auto VI (GTA 6)",
+          "desc": "开放世界犯罪动作游戏，玩家可在虚构城市中自由探索并推进剧情。"
+        },
+        {
+          "name": "Fortnite",
+          "desc": "融合建造与竞技的多人射击游戏，以吃鸡和大逃杀模式闻名。"
+        },
+        {
+          "name": "Minecraft",
+          "desc": "沙盒生存与建造游戏，玩家可在方块世界中自由创造和探索。"
+        },
+        {
+          "name": "EA Sports FC 26",
+          "desc": "足球模拟游戏，提供真实球队、球员和竞技对战体验。"
+        },
+        {
+          "name": "Battlefield 6",
+          "desc": "第一人称射击游戏，强调大规模战场和载具协同作战。"
+        },
+        {
+          "name": "GTA 5",
+          "desc": "开放世界犯罪动作游戏，以多主角叙事和自由都市玩法著称。"
+        },
+        {
+          "name": "Rocket League",
+          "desc": "车辆足球竞技游戏，玩家驾驶赛车进行团队对抗。"
+        },
+        {
+          "name": "Roblox",
+          "desc": "用户生成内容平台，提供大量由社区创作的多人游戏体验。"
+        },
+        {
+          "name": "Call of Duty",
+          "desc": "军事题材第一人称射击游戏，以多人对战和战役模式闻名。"
+        },
+        {
+          "name": "EA Sports FC 27",
+          "desc": "足球模拟游戏，延续真实授权球队与球员的竞技体验。"
+        }
+      ]
+    },
+    {
+      "id": "c6b7b78492",
+      "title": "GTA 6 发售仅12天即登顶 Newzoo 11月主机收入与MAU榜",
+      "summary": "Newzoo 数据显示 GTA 6 上市12天便拿下11月主机收入与月活双榜第一，反映头部主机产品的爆发力。对关注用户规模与变现效率的从业者有一定市场参考价值，但属主机赛道。",
+      "url": "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-17T15:02:00",
       "games": [
         {
           "name": "Grand Theft Auto 6",
-          "desc": "开放世界动作冒险游戏，Epic Games 首席创意官称其功能并未超出 AI 能力范围。"
-        }
-      ]
-    },
-    {
-      "id": "06172bdebd",
-      "title": "如果要在 2027 年从游戏行业去掉一样东西，会是什么？| 年度回顾",
-      "summary": "GamesIndustry.biz 年末专题邀请从业者反思 2027 年应摒弃的行业现象。内容偏行业观点和年度回顾，对休闲游戏具体设计、运营与变现的直接参考有限。",
-      "url": "https://www.gamesindustry.biz/what-would-you-get-rid-of-in-2027-to-make-the-games-industry-a-better-place-year-in-review",
-      "source": "GamesIndustry.biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-16T12:58:40",
-      "games": [
-        {
-          "name": "Wardogs",
-          "desc": "文章将其列为年度值得关注的成功游戏之一，但未展开说明其游戏类型或特点。"
+          "desc": "开放世界动作冒险游戏，文章称其发售仅12天便登顶Newzoo 11月主机收入与MAU榜。"
         },
         {
-          "name": "Meccha Chameleon",
-          "desc": "文章将其列为年度值得关注的成功游戏之一，但未展开说明其游戏类型或特点。"
-        }
-      ]
-    },
-    {
-      "id": "cf6b47806f",
-      "title": "Splitgate 开发商 1047 Games 获原投资方注资，避免关停",
-      "summary": "1047 Games 披露公司在获得 Splitgate 原投资方的新一轮资金后避免了倒闭，并坦承多年间犯下不少错误。属于公司层面的融资动态，对中小团队融资环境与经营风险有参考价值。",
-      "url": "https://www.gamesindustry.biz/splitgate-developer-1047-games-avoids-closure-after-securing-funding-from-original-investors",
-      "source": "GamesIndustry.biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-16T11:30:40",
-      "games": [
-        {
-          "name": "Splitgate",
-          "desc": "以传送门机制为核心特色的科幻多人射击游戏。"
+          "name": "Fortnite",
+          "desc": "大逃杀与创意玩法结合的多人在线游戏，凭One Piece联动和迷你赛季登顶PC MAU与收入榜。"
         },
         {
-          "name": "Splitgate: Arena Reloaded",
-          "desc": "Splitgate系列的多人竞技射击游戏版本。"
+          "name": "The Legend of Zelda: Ocarina of Time",
+          "desc": "《塞尔达传说》系列经典动作冒险游戏，其重制版在11月主机收入榜排名第4。"
         },
         {
-          "name": "Empulse",
-          "desc": "1047 Games推出的多人游戏，曾进入抢先体验，后停止活跃开发并计划转为免费。"
-        }
-      ]
-    },
-    {
-      "id": "c0b6548946",
-      "title": "nWay 运营 15 年后关停，Power Rangers 系列游戏下线",
-      "summary": "开发商 nWay 宣布停止运营，Power Rangers: Legacy Wars 与 Battle for the Grid 将于年底关闭线上服务。反映老牌 IP 手游长线运营的退场案例。",
-      "url": "https://www.pocketgamer.biz/nway-to-close-after-15-years-as-power-rangers-games-shut-down/",
-      "source": "Pocket Gamer Biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-16T13:38:00",
-      "games": [
-        {
-          "name": "Power Rangers: Legacy Wars",
-          "desc": "移动端动作格斗游戏，运营九年并累计近1.2亿下载。"
+          "name": "Bodycam",
+          "desc": "采用随身摄像头视角的写实多人射击游戏，更新后PC收入排名上升35位。"
         },
         {
-          "name": "Battle for the Grid",
-          "desc": "Power Rangers IP 的跨平台格斗游戏，nWay 将其带到各主要主机平台。"
+          "name": "Euro Truck Simulator 2",
+          "desc": "欧洲卡车模拟驾驶游戏，冰岛DLC发售后PC收入排名上升92位。"
         },
         {
-          "name": "Chronoblade",
-          "desc": "nWay 开发的原创游戏，也是其首款作品。"
+          "name": "Disney Dreamlight Valley",
+          "desc": "迪士尼角色生活模拟与冒险游戏，凭借Keepsake Sea DLC和折扣进入主机与PC收入榜。"
         },
         {
-          "name": "Wreck League",
-          "desc": "nWay 开发的原创游戏项目。"
+          "name": "World of Warcraft",
+          "desc": "大型多人在线角色扮演游戏，文章提到其新玩法推动11月PC收入排名第2。"
         },
         {
-          "name": "Street Fighter",
-          "desc": "Capcom 格斗游戏系列，其角色曾与 Power Rangers 联动进入 Morphin Grid。"
-        }
-      ]
-    },
-    {
-      "id": "01d4bf96a8",
-      "title": "Gamefam 报告：Roblox 品牌联动中 64% 来自回头客品牌",
-      "summary": "Gamefam 年度报告显示 2026 年 Roblox 上发生 300 多场品牌联动，近 200 个品牌参与，其中 64% 为复投品牌。对关注 UGC 平台营销与联动变现的团队有数据参考。",
-      "url": "https://www.pocketgamer.biz/gamefam-report-64-of-roblox-brand-activations-came-from-returning-brands/",
-      "source": "Pocket Gamer Biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-16T13:27:00",
-      "games": []
-    },
-    {
-      "id": "add51391e4",
-      "title": "GameDiscoverCo：The Witcher 4、Star Wars: KOTOR 等既有品牌在 TGA 影响最大",
-      "summary": "GameDiscoverCo 数据显示，本届 The Game Awards 的最大流量红利被 The Witcher 4 摘得，获奖/曝光阵容整体由既有 IP 的续作、资料片和 DLC 主导。可用于判断 TGA 这类大节点对新品买量与品牌曝光的实际拉动结构。",
-      "url": "https://www.gamesindustry.biz/gamediscoverco-witcher-4-star-wars-kotor-and-other-existing-brands-experienced-most-impact-from-the-game-awards",
-      "source": "GamesIndustry.biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-16T14:40:10",
-      "games": [
-        {
-          "name": "The Witcher 4",
-          "desc": "《巫师》系列开放世界角色扮演新作，TGA 故事预告带来 145 万 Steam 愿望单增长。"
+          "name": "EA Sports FC 27",
+          "desc": "足球模拟体育游戏，进入11月主机和PC收入榜前列。"
         },
         {
-          "name": "BioShock",
-          "desc": "《生化奇兵》重制作品，TGA 后 Steam 愿望单增加 815,873。"
+          "name": "Call of Duty HQ",
+          "desc": "《使命召唤》系列的统一游戏入口，涵盖多款COD作品并进入主机与PC收入榜。"
         },
         {
-          "name": "Star Wars: Knights of the Old Republic",
-          "desc": "《星球大战：旧共和国武士》重制作品，TGA 后 Steam 愿望单增加 680,668。"
+          "name": "NBA 2K27",
+          "desc": "篮球模拟体育游戏，进入11月主机收入榜第6。"
         },
         {
-          "name": "It Takes Another Two",
-          "desc": "TGA 公布的续作，Steam 愿望单表现受到关注。"
+          "name": "EA Sports Madden NFL 27",
+          "desc": "美式橄榄球模拟体育游戏，进入11月主机收入榜第8。"
         },
         {
-          "name": "Armored Core Prisoner's Vigil",
-          "desc": "《装甲核心》系列新作，TGA 公布后 Steam 关注度显著。"
+          "name": "Roblox",
+          "desc": "用户生成内容与多人在线创作平台，进入11月主机收入榜第9。"
         },
         {
-          "name": "Besiege Together",
-          "desc": "《Besiege》系列续作，TGA 公布后 Steam 关注度显著。"
+          "name": "Minecraft",
+          "desc": "沙盒建造与生存游戏，进入11月主机和PC收入榜。"
         },
         {
-          "name": "Judas",
-          "desc": "TGA 相关公布后 Steam 愿望单增加 254,000 的游戏。"
+          "name": "Grand Theft Auto 5",
+          "desc": "开放世界动作冒险游戏，仍在11月主机收入榜排名第11。"
         },
         {
-          "name": "Ovates of the Wheel",
-          "desc": "TGA 相关公布后 Steam 愿望单增加 223,000 的游戏。"
+          "name": "Marvel Rivals",
+          "desc": "漫威题材英雄团队射击游戏，进入主机和PC收入榜。"
         },
         {
-          "name": "The Lord of the Rings: Legolas",
-          "desc": "Crystal Dynamics 公布的《指环王》题材新作，TGA 预告获 546 万 YouTube 观看。"
+          "name": "Phantom Blade Zero",
+          "desc": "黑暗武侠风格动作角色扮演游戏，进入11月主机收入榜第13。"
         },
         {
-          "name": "Injustice 3",
-          "desc": "《不义联盟》系列格斗游戏新作，TGA 预告获 359 万 YouTube 观看。"
+          "name": "007 First Light",
+          "desc": "詹姆斯·邦德题材间谍动作冒险游戏，进入11月主机收入榜第14。"
         },
         {
-          "name": "The Simpsons Hit & Run",
-          "desc": "《辛普森一家》题材重制作品，TGA 预告获 320 万 YouTube 观看。"
-        },
-        {
-          "name": "BioShock: Memento Mori",
-          "desc": "《生化奇兵》系列相关新作，TGA 预告获 245 万 YouTube 观看。"
-        },
-        {
-          "name": "God of War Laufey",
-          "desc": "《战神》系列 PS5 独占新作，进入 GameDiscoverCo 前 20。"
-        },
-        {
-          "name": "The Duskbloods",
-          "desc": "Nintendo Switch 2 独占新作，进入 GameDiscoverCo 前 20。"
-        },
-        {
-          "name": "Grand Theft Auto 6",
-          "desc": "Rockstar 开放世界动作冒险游戏，TGA 2026 九项提名中赢得八项，包括年度游戏。"
-        }
-      ]
-    },
-    {
-      "id": "a65d90da2a",
-      "title": "Savvy Entertainment 成为 EA、Scopely、Niantic 等公司的新母公司",
-      "summary": "新实体 Savvy Entertainment 统一控股 EA、Scopely、Niantic 等资产，EA CEO Andrew Wilson 出任该实体负责人并继续掌控 EA。可关注同一资本体系下 Scopely 与 Niantic 的手游/地理定位产品如何协同。",
-      "url": "https://mobilegamer.biz/savvy-entertainment-is-the-new-parent-company-of-ea-scopely-niantic-and-more/",
-      "source": "Mobile Gamer Biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-16T15:00:31",
-      "games": [
-        {
-          "name": "EA FC",
-          "desc": "EA 旗下足球模拟游戏，现归入 Savvy Entertainment 资产组合。"
-        },
-        {
-          "name": "Madden",
-          "desc": "EA 旗下美式橄榄球模拟游戏，现归入 Savvy Entertainment 资产组合。"
-        },
-        {
-          "name": "The Sims",
-          "desc": "EA 旗下生活模拟游戏系列，现归入 Savvy Entertainment 资产组合。"
+          "name": "EA Sports College Football 27",
+          "desc": "大学美式橄榄球模拟体育游戏，进入11月主机收入榜第15。"
         },
         {
           "name": "Apex Legends",
-          "desc": "EA 旗下英雄战术竞技射击游戏，现归入 Savvy Entertainment 资产组合。"
+          "desc": "英雄战术竞技大逃杀射击游戏，进入主机和PC收入榜。"
         },
         {
-          "name": "Pokémon Go",
-          "desc": "Niantic 的 AR 移动游戏，现归入 Savvy Entertainment 资产组合。"
+          "name": "Nintendo Switch Sports Resort",
+          "desc": "任天堂运动休闲合集游戏，进入11月主机收入榜第17。"
         },
         {
-          "name": "Monopoly Go",
-          "desc": "Scopely 旗下大富翁主题移动游戏，现归入 Savvy Entertainment 资产组合。"
+          "name": "Cyberpunk 2077",
+          "desc": "开放世界科幻动作角色扮演游戏，进入主机和PC收入榜。"
+        },
+        {
+          "name": "Red Dead Redemption 2",
+          "desc": "开放世界西部题材动作冒险游戏，进入11月主机收入榜第19。"
+        },
+        {
+          "name": "Marvel's Wolverine",
+          "desc": "漫威金刚狼题材动作冒险游戏，进入11月主机收入榜第20。"
+        },
+        {
+          "name": "League of Legends",
+          "desc": "团队竞技MOBA游戏，进入11月PC收入榜第4。"
+        },
+        {
+          "name": "The Sims 4",
+          "desc": "生活模拟游戏，进入11月PC收入榜第5。"
+        },
+        {
+          "name": "Valorant",
+          "desc": "战术英雄射击游戏，进入11月PC收入榜第7。"
+        },
+        {
+          "name": "Counter-Strike 2",
+          "desc": "战术第一人称射击游戏，进入11月PC收入榜第10。"
+        },
+        {
+          "name": "Moon Sweepers",
+          "desc": "文章仅列出的PC收入榜第12名游戏，具体类型与玩法未在文中说明。"
+        },
+        {
+          "name": "Football Manager 27",
+          "desc": "足球经理模拟经营游戏，进入11月PC收入榜第13。"
         }
       ]
+    },
+    {
+      "id": "c316eb6221",
+      "title": "GTA 6 与 Ocarina of Time 推动美国 11 月游戏支出增长 31% 至 71.4 亿美元",
+      "summary": "GTA 6 与《塞尔达传说：时之笛》重制版推动美国 11 月游戏消费创下 71.4 亿美元的新纪录，同比增长 31%。可作为大盘景气度与用户钱包份额的宏观参考，但对休闲品类细分数据未做展开。",
+      "url": "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-17T14:00:00",
+      "games": [
+        {
+          "name": "Grand Theft Auto 6 (GTA 6)",
+          "desc": "Rockstar 的开放世界大作，成为美国史上最大游戏首发并在 PS5 与 Xbox Series 畅销。"
+        },
+        {
+          "name": "The Legend of Zelda: Ocarina of Time (2026 remake)",
+          "desc": "塞尔达传说重制版，11 月 5 日发售后成为 Switch 2 畅销游戏。"
+        },
+        {
+          "name": "Call of Duty: Modern Warfare 4",
+          "desc": "使命召唤系列射击游戏，位列 Circana 11 月销量第三。"
+        },
+        {
+          "name": "NBA 2K27",
+          "desc": "篮球体育游戏，位列 Circana 11 月销量第四。"
+        },
+        {
+          "name": "Madden NFL",
+          "desc": "美式橄榄球游戏，位列 Circana 11 月销量第五。"
+        },
+        {
+          "name": "EA Sports FC 27",
+          "desc": "足球游戏，位列 Circana 11 月销量第六。"
+        },
+        {
+          "name": "Donkey Kong Bananza",
+          "desc": "Switch 2 游戏，11 月销量第七并被 Ocarina of Time 重制版超越。"
+        },
+        {
+          "name": "Nintendo Switch Sports Resort",
+          "desc": "任天堂体育合集游戏，位列 Circana 11 月销量第八。"
+        },
+        {
+          "name": "Grand Theft Auto 5",
+          "desc": "GTA 系列前作，仍位列 Circana 11 月销量第九。"
+        },
+        {
+          "name": "Star Wars: Galactic Racer",
+          "desc": "星战题材游戏，位列 Circana 11 月销量第十。"
+        }
+      ]
+    },
+    {
+      "id": "0269662353",
+      "title": "Roblox 与 VideoAmp 合作衡量视频广告触达效果",
+      "summary": "Roblox 接入 VideoAmp，在家庭层面测量视频广告的触达、频次及相对线性电视的增量触达。对关注广告变现与媒介归因的从业者有参考，但与消除类玩法设计无关。",
+      "url": "https://www.pocketgamer.biz/roblox-partners-with-videoamp-to-measure-reach-of-video-ads/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-17T14:00:00",
+      "games": [
+        {
+          "name": "Rivals",
+          "desc": "相关链接提及的 Roblox 相关游戏，将进入 Esports Nations Cup。"
+        },
+        {
+          "name": "League of Legends",
+          "desc": "Riot Games 的 MOBA，相关链接称其将登陆 Roblox。"
+        },
+        {
+          "name": "Teamfight Tactics",
+          "desc": "Riot Games 的自走棋，相关链接称其将登陆 Roblox。"
+        },
+        {
+          "name": "FIFA Super Soccer",
+          "desc": "Roblox 上的足球游戏，相关链接提及加拿大国家队合作。"
+        }
+      ]
+    },
+    {
+      "id": "1cdf7efb0c",
+      "title": "欧盟放宽游戏工作室获得国家援助的门槛",
+      "summary": "欧盟委员会通过新的国家援助规则，欧盟成员国从 2027 年 1 月起可支持游戏的预制作、制作与发行而无需先获布鲁塞尔批准。对欧洲工作室的资金结构与立项成本有影响，可作为区域政策环境跟踪。",
+      "url": "https://www.pocketgamer.biz/eu-opens-door-to-faster-state-aid-for-game-studios/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-17T10:40:00",
+      "games": []
     }
   ]
 }
