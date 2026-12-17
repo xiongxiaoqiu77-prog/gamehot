@@ -20164,5 +20164,57 @@
     "store_url": "https://store.steampowered.com/app/2715540",
     "store": "steam"
   },
-  "Ace Attorney（未公布新作）": null
+  "Ace Attorney（未公布新作）": null,
+  "Stay: Your Forever Pet": {
+    "name": "Stay: Your Forever Pet!",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4385270/43e913e6c7f48860aba1e813a64cdca403892638/header.jpg?t=1792780671",
+    "description": "A cozy pet sim where you raise Ember, your magical fox-like companion. Bring her home, care for her, and venture into the Shimmershift together -- deepening your bond one adventure at a time.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4385270/6e7166ecaecef279dc0fe18014317b6c1995642e/ss_6e7166ecaecef279dc0fe18014317b6c1995642e.600x338.jpg?t=1792780671",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4385270/c08da8f88cffd6166dc6d2820b3061968830d17e/ss_c08da8f88cffd6166dc6d2820b3061968830d17e.600x338.jpg?t=1792780671",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4385270/3f0d3942f7055f07511410f4932145015e2a66ed/ss_3f0d3942f7055f07511410f4932145015e2a66ed.600x338.jpg?t=1792780671",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4385270/d44af2f10a3c073787307b821b4edeefd0b7d562/ss_d44af2f10a3c073787307b821b4edeefd0b7d562.600x338.jpg?t=1792780671"
+    ],
+    "store_url": "https://store.steampowered.com/app/4385270",
+    "store": "steam"
+  },
+  "Stay: Ember's Desktop Adventures": {
+    "name": "Ember",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple111/v4/0e/39/6b/0e396b2d-426b-759c-7074-5b35590ef81f/mzl.worrbikw.png/512x512bb.jpg",
+    "description": "About Ember\n“Back in the earliest days, there was no sun and the world was dark. The heavens opened up and stars fell like beacons into the pitch black world, and they were known as “Embers”. Powerful and wise druids of a primordial race, “the Lightbringers,\" roamed the orb searching for this luminous matter. They performed a ritual of awakening to call the “Embers” out of their deep sleep. Suddenly the world became bright, and the veil of darkness was lifted. The Embers were the embodiment of magical flame, light, and life, but as word spread about the sheer power of the Embers, they came to be hunted and captured…and so the War for Ember began…” \nFrom the tome “Restoration of the Lightbringer” \n\n\nGameplay overview\n\nA passion project 10 years in the making, Ember is a homage to classic role-playing games. Ember features a deep branching story, endless exploration across dynamic and living environments, a robust skill tree, and an intricate crafting system. In Ember, players are resurrected as a “Lightbringer” and summoned to protect the dying Embers as the world is on the brink of collapse. Beginning in the Deep Barrows, players traverse vast environments divided between aboveground and underground realms – ranging from lush forests to dry deserts and dark abysses – to reach the City of Light. The story unfolds through encounters with strangers, and players are forced to decide their destiny by making pivotal decisions. \n\n\n\nKey features\n\n\tClassic-style, role-playing game with 30+ hours of epic adventure \n\tEpic storytelling filled with fascinating characters, lore, adventure, and humor \n\tOver 70 quests with diverse gameplay enabling players to choose their path \n\tEngaging party-based real-time combat system with tactical pause \n\tOver 65 combat skills for the player to use in customized battle party strategy \n\tEncounter hundreds of NPCs with their own tales to tell \n\tIn-depth crafting system, from baking bread to forging magic weapons \n\tMore than 20 handcrafted environments and shadowy dungeons \n\tMeet different companions with their own backstory quests \n\tExperience dynamic weather and time of day system",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple19/v4/47/c8/65/47c865f7-6f84-2733-0c5a-7838a0dc8eac/mzl.pusyrhux.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple62/v4/87/18/fd/8718fd14-1047-9ab8-4da0-6ef4efc64385/mzl.cfgbfyda.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple22/v4/c1/e9/a5/c1e9a50a-add2-a14c-8e63-95102bc14c78/mzl.ilvoptvr.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple22/v4/6b/bb/9b/6bbb9b33-d325-51f6-c920-af9c0a0301c6/mzl.gomojndd.png/406x228bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/ember/id906826053?uo=4",
+    "store": "appstore"
+  },
+  "DayDreamer": {
+    "name": "Daydreamer: Awakened Edition",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394390/header.jpg?t=1789760550",
+    "description": "Daydreamer: Awakened Edition is a boss-focused side-scrolling action shooter in the spirit of classic arcade games. Run, gun, warp, manipulate time, summon strange helper pets, and battle through 14 grotesque bosses in the official ATLUS-published revision.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394390/ss_4c6ae702ef0098cffee6d5bfb3f27e47ea7d3a3a.600x338.jpg?t=1789760550",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394390/ss_755f361a98c7893f914c03151bccbc4c9c0b036e.600x338.jpg?t=1789760550",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394390/ss_fe8194964d20bb052cd7593e93f4c3fb0fcd8e44.600x338.jpg?t=1789760550",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394390/ss_0f513aa4c6f3500d7a3c5de54199b1ce3a4d4318.600x338.jpg?t=1789760550"
+    ],
+    "store_url": "https://store.steampowered.com/app/394390",
+    "store": "steam"
+  },
+  "Words": {
+    "name": "Words With Friends Word Game",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/8f/30/5c8f300e-bef4-3b0d-b7a5-eac4d513e12d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Words With Friends is the world's leading multiplayer word game that helps friends, families, and word lovers connect and compete by building high-scoring words on a crossword-style board.\nONE OF THE WORLD'S MOST POPULAR MOBILE WORD GAMES is better and smarter than ever before! Expand your vocabulary, train your brain, and show off your spelling skills as you search for the highest-scoring word. \nWhether you love crossword puzzles, anagrams, or relaxing word games - this is the word game for you. \nFormerly known as Words With Friends 2, now simply Words With Friends. May the Best Friend Win.™\nKey capabilities:\nForm intersecting words on the board to outscore opponents\nBuild cognitive skills: word recognition, word formation, and linguistic strategy\nPlay daily word puzzle games with friends or solo\nChallenge themed opponents, or go head-to-head in turn-based multiplayer\nUnscramble letters, solve anagrams, and sharpen your spelling in Word Wheel\nShort rounds perfect for commutes, breaks, or unwinding at home\nCREATE A GAME ► Challenge friends and family or use Smart Match to find your perfect opponent. Fill in the crossword-style puzzle - we'll match you with the right word rival every time.\nCOMPLETE DAILY GOALS AND GET REWARDED ► Earn keys and unlock exclusive collectibles in Rewards Pass! With a new seasonal theme every 6 weeks, there’s always something new to collect! Climb the rewards track and earn the season badge!\nBOOST YOUR WORD GAME IN SOLO CHALLENGE ► Take on themed AI opponents in escalating crossword-style brain teasers and beat their word score across 5 rounds - the perfect solo word guessing challenge.\nROLL THE DICE IN DICE CHALLENGE ► Mix luck with strategy in this fast-paced 1v1 mode! Roll and re-roll letter dice to build high-scoring words across 5 rounds on your own unique board.\nSWITCH IT UP WITH WORD WHEEL ► Unscramble anagrams and challenge yourself in this easy-to-play, limited-time word connect mini-game. No pressure, no timers - a calming word puzzle for every skill level.\nPLAY YOUR WAY, ANYTIME ► Challenge your partner, family or a matched opponent - whether beside you or across the world. With asynchronous turn-based play, you never need to be online at the same time. Win streaks, club leaderboards, or a solo puzzle before bed.\nWho is this for?\nBrain training: adults and seniors to expand vocabulary and keep their mind sharp\nCompetitive players: skill-based matchmaking, ranked play, and weekly leaderboards\nWord puzzle lovers: crossword puzzles, word scramble, anagrams, and word games for adults\nCasual & relaxing play: commutes, coffee breaks, or cozy solo evenings\nSocial players: family-safe multiplayer for friends, family, or a partner\nNEW: Words With Friends just got bigger! 25,000 new words, revamped definitions, and more ways to play. Built on official tournament standards - ready for any word you play.\nWords With Friends: Challenge friends, train your brain, and play your way on the world's most popular social word game. Anytime, anywhere, with friends or solo. May the Best Friend Win.™\nADDITIONAL DISCLOSURES\nWORDS WITH FRIENDS is FREE to download and includes optional in-game purchases (including paid random items). Information about drop rates for paid random items can be found in-game. To manage or disable in-game purchases, go to Settings on your device. Contains items available for purchase or unlocked through gameplay.\nYou must be at least 13 years of age, or such higher age as required\nin your country, to play or download WORDS WITH FRIENDS\nRequires an Internet connection (network fees may apply)\nUse of this application is governed by our Terms of Service, found at https://www.take2games.com/legal. For questions about the game, please review our game support page https://zyngasupport.helpshift.com/hc/en/63-words-with-friends-2 \nFor information about how Zynga uses personal data, please read our privacy policy at www.take2games.com/privacy\nZynga Inc. 1200 Park Place San Mateo, California 94403",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/f4/dc/94f4dc92-53e1-6888-903d-13ae396cf907/1f609a75-d4ca-452d-bac8-9f666443a0f5_WWF_23Q3-iOSGP-SS-MulticolorVibrant-EN-B1-1242x2208.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/18/29/ea18296d-8147-6abe-b70b-679d89da98fb/39eaf640-5f7d-4200-9e71-84717620c85f_WWF_23Q3-iOSGP-SS-MulticolorVibrant-EN-B2-1242x2208.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/1f/e5/df1fe501-eae3-f8cf-a8f4-78244933071f/e7445935-7d66-4249-a180-7ee2c20bbe91_WWF_23Q3-iOSGP-SS-MulticolorVibrant-EN-B3-1242x2208.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/fc/eb/3afceb16-8154-c936-76b1-b2a42f03eff7/cfda207f-e169-4eaa-b1b6-3d7f08a451f1_WWF_23Q3-iOSGP-SS-MulticolorVibrant-EN-B4-1242x2208.png/392x696bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/words-with-friends-word-game/id1196764367?uo=4",
+    "store": "appstore"
+  }
 }
