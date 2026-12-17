@@ -20254,5 +20254,31 @@
     ],
     "store_url": "https://apps.apple.com/us/app/command-conquer-rivals-pvp/id1261165213?uo=4",
     "store": "appstore"
+  },
+  "Euro Truck Simulator 2": {
+    "name": "Euro Truck Simulator 2",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1797325380",
+    "description": "Travel across Europe as king of the road, a trucker who delivers important cargo across impressive distances! With dozens of cities to explore, your endurance, skill and speed will all be pushed to their limits.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/e040f74641ac21f15e3ec7c2415fc8b4de0b6bf9/ss_e040f74641ac21f15e3ec7c2415fc8b4de0b6bf9.600x338.jpg?t=1797325380",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/edbff61a062a49d1d97269e53b8afbffde05bb24/ss_edbff61a062a49d1d97269e53b8afbffde05bb24.600x338.jpg?t=1797325380",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/c610d985eb21cc22c26507b53cd843cfa0b3a00d/ss_c610d985eb21cc22c26507b53cd843cfa0b3a00d.600x338.jpg?t=1797325380",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/a944c7f801629bfa0cfb91fa7b23b4ff95e11753/ss_a944c7f801629bfa0cfb91fa7b23b4ff95e11753.600x338.jpg?t=1797325380"
+    ],
+    "store_url": "https://store.steampowered.com/app/227300",
+    "store": "steam"
+  },
+  "Moon Sweepers": {
+    "name": "Moon Sweepers!",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/77/18/ed77183e-dedc-31e4-6416-0c8a6c3fec69/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "An entire Moon to clean. One toothbrush to start. Team up with up to 16 players, collect and sell lunar dust, upgrade your tools, and unlock cleaning vehicles. Turn a ridiculous job into a thriving operation, if your friends actually help.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/19/f8/e919f831-3567-73ef-284a-e85ce86b7818/2622_1206_4.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/01/43/e2014353-f04b-8a42-4ea8-4aa8566f5201/2622_1206_2.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/eb/a7/aaeba79b-9631-3b40-d470-a3af06967a9f/2622_1206_3.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/16/b1/9516b1bd-e930-5eb0-4f41-11ab9ce6fcca/2622_1206_0.jpg/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/moon-sweepers/id6839571330?uo=4",
+    "store": "appstore"
   }
 }
