@@ -20280,5 +20280,44 @@
     ],
     "store_url": "https://apps.apple.com/us/app/moon-sweepers/id6839571330?uo=4",
     "store": "appstore"
+  },
+  "Chicory": {
+    "name": "Chicory Cafe",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/90/9e/5a909ec3-4472-1198-f246-d20cc78a4864/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "description": "Use the Chicory Cafe app to find your nearest location, view our menu, and place an order. Save time by ordering ahead. Earn loyalty points and track your rewards status from within the app.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/4a/ec/844aec98-fef9-4ce5-eddc-483c0ea33b0b/17704185053211-screenshot.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/2e/a2/0e2ea28e-7aa8-aead-a8b6-5fe443e1d23b/17704185054122-screenshot.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/95/c4/5c95c44d-52a2-4d1d-1484-fb5bdcd1941f/17704185054923-screenshot.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/13/06/c01306ff-646a-6a51-11bc-51f753100892/17704185055645-screenshot.jpeg/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/chicory-cafe/id6752029133?uo=4",
+    "store": "appstore"
+  },
+  "Tales of Mistria": null,
+  "Katana Zero": {
+    "name": "Katana ZERO",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/460950/header.jpg?t=1761066027",
+    "description": "Katana ZERO is a stylish neo-noir, action-platformer featuring breakneck action and instant-death combat. Slash, dash, and manipulate time to unravel your past in a beautifully brutal acrobatic display.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/460950/ss_c269a57182b021d2aac2bb8d42421d0ef301360d.600x338.jpg?t=1761066027",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/460950/ss_d4f8ef350ac44c096f8137208c381cac31e68242.600x338.jpg?t=1761066027",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/460950/ss_fce2aae6d24fbca70a8196e04f66c51d49a353b0.600x338.jpg?t=1761066027",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/460950/ss_9c5b43f5a2ab00b35857b8ccb0c4a24a9755091f.600x338.jpg?t=1761066027"
+    ],
+    "store_url": "https://store.steampowered.com/app/460950",
+    "store": "steam"
+  },
+  "Deltarune": {
+    "name": "Deltarune Queen Stickers",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/ba/98/d8/ba98d845-bd75-5652-9ada-efc9b865323a/iMessage_App_Icon-0-0-1x_U007emarketing-0-0-0-0-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-181-0-0.png/512x512bb.jpg",
+    "description": "This Sticker Pack provides you with a lot of reaction images of Serial Number Q5U4EX7YY2E9N (also know as Queen) from Toby Fox's Deltarune.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/71/0f/37/710f3782-8f93-d538-28a3-d48a0037a48d/2de5df26-b26e-44bf-ae63-dc125458b4a4_ScreenshotiOSOld1.jpeg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/c2/0c/a7/c20ca79d-2495-318a-f258-de1b8082f3e7/f49a46b6-577b-4e05-89b0-523a16c6ae2f_ScreenshotiOSOld2.jpeg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/7d/88/14/7d88148a-7067-3c67-0f16-cf71905fa129/5e623b24-a198-45db-b868-62ac915c616f_Screenshot3_Banana.jpeg/392x696bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/deltarune-queen-stickers/id1628870937?uo=4",
+    "store": "appstore"
   }
 }
