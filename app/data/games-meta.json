@@ -20704,5 +20704,98 @@
     "store_url": "https://store.steampowered.com/app/1817070",
     "store": "steam"
   },
-  "If Found…": null
+  "If Found…": null,
+  "Cook King": null,
+  "Drifters": {
+    "name": "DRIFTERS City Bike",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/71/99/e671996a-1bdb-7993-0ab3-6d109a20d9fd/AppIcon-DRIFTERS-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+    "description": "Drifters City Bike Share is redefining how you experience St. Augustine. By connecting you to key destinations and supporting local businesses, our bike share program transforms every ride into an opportunity to explore, connect, and make a positive impact on our community. Together, we’re creating a greener, more vibrant future for St. Augustine.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/dd/05/11dd054b-f139-cc46-ea4b-22298487fc98/IMG_2276.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/3c/19/403c1967-39b1-a2e5-bc3d-90f67a191efb/IMG_2274.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/09/d9/b909d9f1-89a6-cd30-f3b8-64a917ba6d04/IMG_2275.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/drifters-city-bike/id6755121198?uo=4",
+    "store": "appstore"
+  },
+  "Nemesis": {
+    "name": "NEMESIS: Online FPS",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/03/2b/4a032bca-c96d-088a-593a-ee337ac52621/AppIcon-Pioneer-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "description": "NEMESIS: Online FPS is a high-speed FPS where movement is your greatest weapon. Wallrun, vault, and chain parkour to outmaneuver opponents in competitive 1v1 to 5v5 PvP duels. \n\nIn NEMESIS, how you move is as important as how you shoot. Wallrun past an enemy’s sightline, slide into a new angle, and keep moving to make yourself a harder target. Every fight tests your aim, reflexes, and ability to turn the environment into an advantage.\n\nCombine weapons and abilities to find your own approach to combat. Between matches, complete missions, unlock new options, and personalize your loadout with cosmetics.\n\nKEY FEATURES\n• Movement-driven Combat: Use wallrunning and sliding to evade fire, open new routes, and attack from unexpected angles.\n• Competitive 1v1 to 5v5 Duels: Test your individual skill in head-to-head fights or coordinate with a team.\n• Flexible Combat Loadouts: Combine weapons and abilities to shape how you approach each fight.\n• Progression Through Play: Complete missions to unlock weapons and abilities and expand your options.\n• Cosmetic Customization: Give your loadout its own identity with a wide range of cosmetic options.\n• First and Third Person Play: Choose the perspective that suits the way you like to compete.\n\nBuilt around competition and skill expression, NEMESIS gives you room to improve your movement, develop your playstyle, and pull off plays that feel distinctly your own. The faster you move, the less you get hit, and the more you win.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/c8/df/cac8dfa3-b921-dada-b497-ed22a1e64758/04-Rooftops.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/75/45/e7754505-9fe2-ac4a-a72f-2c75c0bb238a/03-Cargo.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/90/81/cb908116-66ab-a841-f4fb-ae528645ef06/01-Astral.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/cd/de/e4cdde5c-3859-f0d0-ba86-89138e80541a/02-Floating-Islands.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/nemesis-online-fps/id6835643821?uo=4",
+    "store": "appstore"
+  },
+  "Starforged": {
+    "name": "Starforged Legacy",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3353390/d72ed2683bebc2fb24398d68d0aba740bb4bd407/header.jpg?t=1797531028",
+    "description": "Build your starship and become a fleet-destroying war machine in this sci-fi survivors-like. Discover powerful weapon and augment combinations, battle through enemy swarms, and choose your route through a changing galaxy to destroy the enemy flagship!",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3353390/02ed2284c182313ae5c2e9211fa0e15bd560e7a2/ss_02ed2284c182313ae5c2e9211fa0e15bd560e7a2.600x338.jpg?t=1797531028",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3353390/f74cfcd983fa677be7e16d0676c7c11f4390cf7b/ss_f74cfcd983fa677be7e16d0676c7c11f4390cf7b.600x338.jpg?t=1797531028",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3353390/eedc2512c322660ebc440b70b86b7454fe84b0ef/ss_eedc2512c322660ebc440b70b86b7454fe84b0ef.600x338.jpg?t=1797531028",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3353390/c672111699c0ca54f4383db9391fc280ff195d81/ss_c672111699c0ca54f4383db9391fc280ff195d81.600x338.jpg?t=1797531028"
+    ],
+    "store_url": "https://store.steampowered.com/app/3353390",
+    "store": "steam"
+  },
+  "Swarm Rush": {
+    "name": "Swarm Rush: Fortress Defense",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/2d/48/3d2d482e-2338-a5fa-c404-0dfa862bb0c4/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "description": "Hold the line. Defend your fortress.\n\nSwarm Rush: Fortress Defense is a sci-fi tower defense game about building a defense that works together. Mix weapons, choose powerful upgrades and hold back waves of alien attackers.\n\nYour guns fire automatically. You make the calls: focus dangerous targets, shape your firepower and time your support when the swarm closes in.\n\nBUILD YOUR OWN LOADOUT\nStart with Cannons and earn new weapons through a hands-on introduction. Then configure your gun positions across two rows. Stack a favorite weapon or combine different types to balance damage, range and crowd control. Unlock an arsenal ranging from Cannons and Tesla weapons to Gravity weapons, Railguns, Prism Lasers and Plasma weapons.\n\nTURN UPGRADES INTO COMBINATIONS\nSlow a rush with Frost. Strike packed enemies with Tesla lightning. Use Cannon upgrades to mark targets, then hit them with Missiles to trigger an explosive Thermal Bloom. Choose battle research, develop your weapons and unlock evolutions that change how they fight. Upgrades apply to every equipped gun of the same type, so your formation shapes the value of each choice.\n\nCOMMAND THE CRITICAL MOMENT\nTap an enemy or an area to focus fire. Time Boost and your chosen support ability to answer a dangerous push. Adapt to fast swarms, armored attackers and bosses with vulnerable moments. Your guns handle the shooting; your decisions shape the defense.\n\nMAKE LASTING PROGRESS\nBring earned resources back to the Workshop for permanent improvements. Unlock weapons, develop support units and equip modules to refine your build. Battle research starts fresh on your next attempt, while permanent upgrades and unlocks stay with you.\n\nPUSH DEEPER INTO THE FRONTIER\nFight through 60 campaign levels across four regions, then take on 12 advanced challenges. Return for Veteran encounters, test your builds in Boss Trials and tackle optional Operations and Contracts. Explore weapon behavior in the Field Guide, or pause and resume a saved battle when you need a break.\n\nPrepare your fortress. Find your combinations. Hold the frontier.\n\nWebsite: https://www.impossibleapps.com/swarm-rush\nSupport: https://www.impossibleapps.com/support\nPrivacy Policy: https://www.impossibleapps.com/privacy-policy\nTerms of Service: https://www.impossibleapps.com/terms-of-service\nAccount deletion: https://www.impossibleapps.com/account-deletion",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/34/49/94344966-9628-fdb5-c02e-b600b8f7d81f/01-hold-the-line-en-US.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/47/3e/a4473eaa-9160-b257-fd0b-b9a7fefe5451/02-your-firepower-en-US.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/18/29/781829ec-5806-908f-139b-22adef0e7d5a/03-chain-reactions-en-US.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/93/1b/71931b50-9834-f54f-cc9a-537ce6340a51/04-bosses-en-US.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/swarm-rush-fortress-defense/id6824609768?uo=4",
+    "store": "appstore"
+  },
+  "Magic Sort!": {
+    "name": "Magic Sort!",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/90/1d/a6901d04-e436-5202-a1f5-d48e134f2070/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Discover Magic Sort! Mix colors in a world where every splash of water is a step into mystery. This isn’t just a game; it’s a journey through puzzles that sparkle with charm, inviting you to sort, match, and puzzle your way through.\n\nQuick Play Guide\n\n- Start Simple: Tap a bottle to pick it up, and another to pour the water. Organize the water so each bottle has only one color.\n- Think Ahead: Pour water only if it matches the top color of the destination bottle and there’s room. Plan to avoid dead ends and strategically sort the colors.\n- Embrace Complexity: With each level, sorting and matching require more thought. Every move is crucial.\n- Utilize Magic Tools: Stuck? Use 'Undo' to reverse moves, or 'Shuffle' to rearrange the bottles anew, making sorting a breeze.\n\nCool Features\n\n- Spellbinding Levels: Each stage brings a fresh challenge of color sorting and magical fun.\n- Wizard’s Gear: Magic tools make your quest of water sorting smoother and way more fun.\n- Vivid Splashes: A riot of colors makes every move a delight, turning sorting into a visual feast.\n- Unique Twists: Classic puzzles get a magical makeover for extra thrill, blending color, water, and puzzle elements seamlessly.\n- Boosts & Surprises: Stir up boosts in the cauldron to power through puzzles, adding a layer of strategy to your color sorting.\n- Mystical Ingredients: Gather ingredients to brew stronger magic, enhancing your water sort adventures.\n\nWhy Play Magic Sort?\n\n- Sharpen Your Brain: Each puzzle is a fun test of wits, blending elements of color, water, and sorting into each challenge.\n- Chill Vibes: Dive into a soothing, colorful escape, where water and color sorting provide a tranquil experience.\n- Magic at Every Turn: New potions and surprises make every level an adventure in water, color, and puzzle-solving.\n\nGet Ready to Cast Some Color! \n\nDownload Magic Sort now and start your magical, colorful journey. The world of mystical puzzles, where water, sorting, and color converge, awaits!",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/af/c7/8cafc7f9-20d1-1ab3-fef2-bf5afd329a8f/MS_Store_1242x2208_StoreUI01_sort__U00281_U0029.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/af/28/3aaf28b0-6400-4583-96a4-ebc91d584a30/MS_Store_1242x2208_StoreUI02_challenge.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/c7/a6/66c7a6f8-6942-a865-1fce-75ad21dd89ee/MS_Store_1242x2208_StoreUI03_win.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/f2/3e/34f23e04-6f9f-1883-16ca-e4898cf19dba/MS_Store_1242x2208_StoreUI04_earn.png/392x696bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/magic-sort/id6499209744?uo=4",
+    "store": "appstore"
+  },
+  "Hexa Away": {
+    "name": "Hexa Away",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/45/f0/6a45f0ed-7862-25a4-1254-80ae257924b4/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "description": "Hexa Away is an addictive puzzle game!\nIt's also a brain-training game.\n\nMove the Hexa pieces by tapping them and get them out. However, in addition to just moving them, \nyou'll need to manipulate gimmicks and use your brain to skillfully move the Hexa pieces on larger stages.\n\nPlease experience this fun puzzle game for yourself.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/7c/77/627c77bd-9da7-ba4a-646d-9f3f6831d02d/6.5_02.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/43/6b/9e436bc3-96c1-6ebd-6f58-54cd39b7cf04/6.5_03.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/f6/b0/65f6b009-ebb8-23f5-f5bb-5831d3363a42/6.5_04.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/a8/2a/b0a82aac-1def-6a8e-c857-4f62210ba36e/6.5_01.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/hexa-away/id6504324020?uo=4",
+    "store": "appstore"
+  },
+  "Hexa Sort": {
+    "name": "Hexa Sort",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/42/04/23420489-0f04-27e0-54d5-9547703ec148/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Hexa Sort offers a delightful mix of stacking and sorting puzzle challenges, strategic matching, and satisfying tile merging experience. Challenge your mind with stimulating brain teaser games that involve clever puzzle solving and logical maneuvers, making it an ideal choice for those seeking a mental workout. \n \nHexa Sort introduces a unique twist to the classic sorting puzzle concept, inviting players to explore the art of shuffling, connecting, matching and organizing hexagon tile stacks. With the goal of achieving color matches, players can dive into the excitement of challenging puzzles and enjoy the calming effects of tile stacking brainteasers for adults. Each level presents challenges to meet collection goals, providing a perfect balance of excitement and stress relief for those who prefer relaxing casual games. \n \nThe game's aesthetics boast a visually pleasing palette with gradients, creating a serene and zen environment for players to enjoy. Dive into the world of color puzzle games, color sorting, block stacking and free therapy through the game's minimalistic design. The inclusion of 3D graphics adds an extra layer of immersion, allowing players to view the puzzle board from various angles while engaging in the satisfying processes of stacking, matching and merging tiles. \n \nHexa Sort is more than just a game; it's a captivating and relaxing free puzzle game experience, full of brain teasers, tile puzzles and colorful challenges  that demand creative thinking. As players progress through levels, they'll find the gameplay to be both addicting and calming, striking the perfect balance between challenge and relaxation. Put your puzzle solving skills to the test with tasks involving sorting, stacking, and merging hexagon tiles. \n \nUnlock new levels to keep your brain sharp, reveling in the therapeutic experience of captivating color matching puzzle games. The game caters to enthusiasts of color fill 3D and challenges based on hexagon tile structures. Invite friends to join the excitement, compete for high scores, and share the joy of engaging in fun puzzle games. Hexa Sort challenges players to become a masterful color matcher, skillfully pairing and organizing tiles. \n \nFEATURES: \n- Easy-to-play & relaxing gameplay \n- Tons of challenging color match puzzles and brain teasers for adults and children \n- Smooth 3D gameplay graphics \n- Vibrant colors & gradients \n- Power-ups & boosters to help solve puzzles \n- Satisfying ASMR gameplay sound effects \n \nEmbark on a captivating journey of color matching, tile sorting, block stacking and tile merging with Hexa Sort. Whether you're a fan of block games, crave stress relief, or enjoy colorful brain teasers, this game promises a harmonious fusion of entertainment and mental stimulation. Sort, match, stack and merge your way to victory in this exciting and challenging puzzle adventure! \n \nVisit https://lionstudios.cc/contact-us/ if have any feedback, need help on beating a level or have any awesome ideas you would like to see in the game! \n \nFrom the Studio that brought you Wordle!, Match 3D, Happy Glass, Cake Sort Puzzle 3D and many, many more! \n \nFollow us to get news and updates on our other Award Winning titles; \nhttps://lionstudios.cc/ \nFacebook.com/LionStudios.cc \nInstagram.com/LionStudioscc \nTwitter.com/LionStudiosCC \nYoutube.com/c/LionStudiosCC",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/bc/b5/46bcb541-200c-7f4c-a410-7c43fa1c3399/005_HXS_New_Layouts_Screenshots_EN_1290x2796_1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/e4/4b/71e44b44-2f0b-efdb-41ec-d76211d0005f/005_HXS_New_Layouts_Screenshots_EN_1290x2796_2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/0e/c3/570ec3c1-b31b-d411-8abb-8a27a2acd4c1/005_HXS_New_Layouts_Screenshots_EN_1290x2796_3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/a9/4b/76a94b3c-5cda-82d1-6f42-44987700d88a/SC-1.jpg/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/hexa-sort/id6463127238?uo=4",
+    "store": "appstore"
+  },
+  "Critterz": null,
+  "Bite Size Town": null
 }
