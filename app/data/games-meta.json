@@ -20797,5 +20797,18 @@
     "store": "appstore"
   },
   "Critterz": null,
-  "Bite Size Town": null
+  "Bite Size Town": null,
+  "Nine to Five": {
+    "name": "Hours Tracker : Nine To Five",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/e6/23/58e62331-4673-ff4b-d188-6a902ed6f9cf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "description": "Welcome to Hours Tracker: Nine to Five, the clean and reliable way to track your work, calculate pay, and stay organized with zero hassle.\n\nBuilt for freelancers, contractors, shift workers, and anyone who wants clarity in their work life, Hours Tracker: Nine to Five makes logging hours effortless and accurate. Each job carries its own pay rate so past records stay true, pay is calculated instantly, and exports are just one tap away. Say goodbye to cluttered spreadsheets and confusing apps. Say hello to calm, dependable tracking that respects your time.\n\nWhy you’ll love Hours Tracker: Nine to Five\n\nOne-Tap Logging – Start and stop timers in seconds, or quickly add logs by hand.\n\nAccurate Pay Calculation – Hourly rates, breaks, and deductions are built in so totals are always correct.\n\t\nSmart History – All your logs are saved into a clean timeline you can scroll, filter, and compare anytime.\n\nJob-Based Organization – Keep each job separate with its own rate, notes, and records, past logs never change when pay goes up.\n\nEffortless Exports – Send timesheets or summaries instantly via PDF, CSV, or share directly from your device.\n\nDesigned for Focus – A calm, minimal layout makes it easy to track work without distractions.\n\nHow Hours Tracker: Nine to Five works\n\t1.\tCreate a job with its pay details.\n\t2.\tTap Start Timer or add a manual log.\n\t3.\tWatch your hours and pay build up automatically.\n\t4.\tEdit, review, or add notes anytime.\n\t5.\tExport and share your records in one tap.\n\nWhether you’re freelancing, juggling multiple clients, managing shifts, or just want a clear picture of your work life, Hours Tracker: Nine to Five helps you stay on top with confidence.\n\nStop guessing, start tracking. Work smarter and live clearer with Hours Tracker: Nine to Five.\n\nTerms of Use – https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/96/ba/4396bab4-7894-f879-e4d0-9fb09bc7af1b/1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/bc/c7/7dbcc775-f597-858e-e38f-1761a09449b3/2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/6f/14/a26f1473-5802-c8ee-6378-31a4d903a0f3/3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/58/3a/74583a00-cbe1-dbfe-ec3a-06a0657edd9f/4.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/hours-tracker-nine-to-five/id6751204385?uo=4",
+    "store": "appstore"
+  }
 }
