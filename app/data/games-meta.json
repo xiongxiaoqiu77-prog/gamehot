@@ -20810,5 +20810,18 @@
     ],
     "store_url": "https://apps.apple.com/us/app/hours-tracker-nine-to-five/id6751204385?uo=4",
     "store": "appstore"
+  },
+  "Creature Kitchen": {
+    "name": "Creature Kitchen",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/6017a90ffb283f5ce167026d307420dc09b363ea/header.jpg?t=1796794406",
+    "description": "A creepy-cozy cooking simulator where you befriend local wildlife and feed them their favorite snacks! With a strange house to search and forest to explore, the witching hour has only begun.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/239ccaf955fa9ba9e9ecb34dfe8d1a9168e5f5e7/ss_239ccaf955fa9ba9e9ecb34dfe8d1a9168e5f5e7.600x338.jpg?t=1796794406",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/701002f3dce1c0eb4f4f9561172579f7ae6792ea/ss_701002f3dce1c0eb4f4f9561172579f7ae6792ea.600x338.jpg?t=1796794406",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/192fee8f8bc74e00971fb2d148810a65783c6d23/ss_192fee8f8bc74e00971fb2d148810a65783c6d23.600x338.jpg?t=1796794406",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/5a62a198dcd9d65edd149d2bffe899856f0ea506/ss_5a62a198dcd9d65edd149d2bffe899856f0ea506.600x338.jpg?t=1796794406"
+    ],
+    "store_url": "https://store.steampowered.com/app/3097300",
+    "store": "steam"
   }
 }
