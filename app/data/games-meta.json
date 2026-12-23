@@ -20852,5 +20852,57 @@
     "store_url": "https://apps.apple.com/us/app/football-manager-27-mobile/id6446123740?uo=4",
     "store": "appstore"
   },
-  "merge sensation": null
+  "merge sensation": null,
+  "Cult of the Lamb": {
+    "name": "Cult of the Lamb",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/9f/f5/089ff54b-1ba0-c7a4-2405-1ea2cfd9bf95/Cotl-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+    "description": "This version of the game does not support cross-save platforms outside of the Apple Arcade ecosystem.\n\nReturn the lost souls of Woolhaven to their spiritual home and learn the long-forgotten history of lambkind. Rebuild the fallen town to its former glory and reclaim the mountain to restore Yngya’s depleted power, but beware; there is always a price to be paid.\n\nSURVIVE THE WINTER\nEndure harsh blizzards and freezing temperatures that threaten your Cult’s survival. Build new structures to keep your Cult warm and protect your Followers from frostbite and famine.\n\nEXPLORE THE MOUNTAIN\nVenture into a new realm battered by bitter storms, crawling with creatures corrupted with the Rot lurking beneath the snow. Battle through two vast new dungeons, where the echoes of the past refuse to rest. Every soul redeemed on the mountain defiles it further, threatening all of The Lands of the Old Faith. Can you undo the sins of the past?\n\nTAKE UP RANCHING\nUnlock ranching and breed rare animals that provide wool, warmth and when desperate, precious meat. Tame, ride and let your Followers care for these majestic creatures.\n\nCult of the Lamb casts players in the role of a possessed lamb saved from annihilation by an ominous stranger, and must repay their debt by building a loyal following in his name. Start your own cult in a land of false prophets, venturing out into diverse and mysterious regions to build a loyal community of woodland Followers and spread your Word to become the one true cult.\n\nBUILD YOUR FLOCK\nCollect and use resources to build new structures, perform dark rituals to appease the gods, and give sermons to reinforce the faith of your flock.\n\nDESTROY THE NON-BELIEVERS\nExplore a sprawling, randomly generated world, fight off hordes of enemies and defeat rival cult leaders in order to absorb their power and assert your cult's dominance.\n\nSPREAD YOUR WORD\nTrain your flock and embark on a quest to explore and discover the secrets of four mysterious regions. Cleanse the non-believers, spread enlightenment and perform mystical rituals on the journey to become the mighty lamb god.\n\nRELICS OF THE OLD FAITH\nRelics of the Old Faith adds a new post-game storyline and deeper combat! Including relics to collect, challenge runs, permadeath mode, photo mode and more!\n\nSINS OF THE FLESH\nFollowers can now generate a deliciously evil new resource, Sin, via rituals or building structures. Spend it on upgrading the Temple, removing the cooldown on purgatory, re-indoctrinating Followers and building shiny new structures!\n\nUNHOLY ALLIANCE\nSummoned by blood, and born in corruption. The Goat is a wicked new ally that can join the holy Lamb in LOCAL CO-OP! Experience the entire Cult of the Lamb campaign, with one player inhabiting the role of the Lamb and the other taking on the mantle of the Goat!\n\nAPPLE ARCADE EXCLUSIVE CONTENT\nBy playing the game on Apple Arcade, you have access to exclusive cosmetic items! These include:\n\n5 New Follower Forms: Orangutan, Salmon, Robin, Beaver, and Lobster\n5 New Base Decorations: Mysterious Fruit Statue, Lovely Arrangement, Whittled Lamp Post, Manicured Hedge, and Overgrown Well\n1 New Player Fleece: Fleece of the Verdant\n2 New Follower Outfits: Garden Dress and Outdoor Jacket",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/59/fa/fe/59fafed7-954c-cfe2-a46a-ae25473f5849/screen1.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/dc/ec/d1dcecd2-ac0d-d652-a969-028a4b159c7b/screen2.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/9d/1e/169d1ec3-46a0-dfbc-39ea-4dc9f21e2784/screen3.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/29/52/11/295211f5-c92f-44f4-3809-0770170c2a7a/combat_1.jpg/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/cult-of-the-lamb/id1639580858?uo=4",
+    "store": "appstore"
+  },
+  "Inscryption": {
+    "name": "Inscryption",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg?t=1777572925",
+    "description": "Inscryption is an inky black card-based odyssey that blends the deckbuilding roguelike, escape-room style puzzles, and psychological horror into a blood-laced smoothie. Darker still are the secrets inscrybed upon the cards...",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/ss_0191a69b0e94a9a7784f5b81e27f06379910645a.600x338.jpg?t=1777572925",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/ss_3b714682e9e0a214df1630a234e9f6764528eece.600x338.jpg?t=1777572925",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/ss_7bfe728822807d232398df1cb1a5d64addd3d8fb.600x338.jpg?t=1777572925",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/ss_79a146c36a3f0b728a8e0085327cec8c7fba82d6.600x338.jpg?t=1777572925"
+    ],
+    "store_url": "https://store.steampowered.com/app/1092790",
+    "store": "steam"
+  },
+  "Mycopunk": {
+    "name": "Mycopunk",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247750/67b1dc819a93d4e855b213b518f25a9700f46434/header.jpg?t=1793358365",
+    "description": "Cut through fungal aliens in this hyper-customizable, mission based looter shooter. Hundreds of hand-crafted upgrades, 4-player co-op, and a little roach man. What’s not to love?",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247750/96b7543e6d29105f92c5395000db2691910519fe/ss_96b7543e6d29105f92c5395000db2691910519fe.600x338.jpg?t=1793358365",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247750/964f7099f78eea50fd4906bec2ec64820da01e86/ss_964f7099f78eea50fd4906bec2ec64820da01e86.600x338.jpg?t=1793358365",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247750/257dd18ac9f390ea45298cba4cdb697076a55274/ss_257dd18ac9f390ea45298cba4cdb697076a55274.600x338.jpg?t=1793358365",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3247750/a648a7063c37abac83ca1fa9eb7bf538631976c8/ss_a648a7063c37abac83ca1fa9eb7bf538631976c8.600x338.jpg?t=1793358365"
+    ],
+    "store_url": "https://store.steampowered.com/app/3247750",
+    "store": "steam"
+  },
+  "Enter the Gungeon": {
+    "name": "Enter the Gungeon",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/6a/45/cd6a4577-0654-e50b-7cf3-a0e7f8049e37/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Enter the Gungeon is a bullet hell dungeon crawler following a band of misfits seeking to shoot, loot, dodge roll and table-flip their way to personal absolution by reaching the legendary Gungeon’s ultimate treasure: the gun that can kill the past. Select a hero [or team up in co-op] and battle your way to the bottom of the Gungeon by surviving a challenging and evolving series of floors filled with the dangerously adorable Gundead and fearsome Gungeon bosses armed to the teeth. Gather precious loot, discover hidden secrets, and chat with opportunistic merchants and shopkeepers to purchase powerful items to gain an edge.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/13/d9/0a13d996-7c42-3830-8843-fbc371f56894/ETG_Screen_1.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/f6/e0/eff6e048-6a6b-b404-7d13-99fb2f908d51/ETG_Screen_2.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/26/89/b226890b-2382-b94b-ba33-c5692e478b90/ETG_Screen_3.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/3f/7b/2b3f7ba7-b1fb-5388-a1e1-88d41dc27ee1/ETG_Screen_4.jpg/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/enter-the-gungeon/id1100429641?uo=4",
+    "store": "appstore"
+  }
 }
