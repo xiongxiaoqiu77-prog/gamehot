@@ -20904,5 +20904,19 @@
     ],
     "store_url": "https://apps.apple.com/us/app/enter-the-gungeon/id1100429641?uo=4",
     "store": "appstore"
-  }
+  },
+  "Menu Match 3D": {
+    "name": "Menu Match 3D",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/fd/b3/7cfdb331-842a-14fb-7e48-ed716b328837/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Welcome to Menu Match 3D, a relaxing 3D cooking match puzzle game where every match helps you prepare delicious dishes for your customers.\n\nFind and match vegetables, meats, spices, and other ingredients to complete different recipes and fulfill customer orders. Keep your plate organized, clear ingredients from the table, and complete each level as you take on new cooking challenges.\n\nProgress through the game to earn in-game rewards and discover more content. Unlock new recipes, ingredients, levels, and kitchen upgrades as you continue your restaurant journey.\n\nGame Features\n\n- Relaxing 3D matching gameplay that is simple to pick up and satisfying to play\n- Cooking challenges based on different recipes and customer orders\n- Plenty to unlock, including new ingredients, recipes, levels, and kitchen upgrades\n- Useful boosters to help you through tricky levels\n\nHow to Play\n\n- Check the recipe and match the ingredients needed for each order\n- Use your 5 plate slots wisely and avoid running out of space\n- Match and clear all ingredients to finish the level\n\nMatch, cook, and serve your way through Menu Match 3D. Complete tasty recipes, grow your kitchen, and enjoy a relaxing 3D matching experience.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/6e/6a/cd6e6a15-8524-b806-3ea6-e6df64075406/1206-2622-_U9996_U56fe.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/06/8e/22068e18-472a-3504-229a-97c20371de77/1206-2622-1.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/b4/45/f4b44578-ea8f-40a1-5a57-0bf5be81f0fa/1206-2622-2.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/79/c8/7779c8b3-5f39-a980-ff89-54bd8455d864/1206-2622-3.jpg/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/menu-match-3d/id6824368449?uo=4",
+    "store": "appstore"
+  },
+  "Sort Perfect": null
 }
