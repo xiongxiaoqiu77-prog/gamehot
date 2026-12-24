@@ -1,370 +1,367 @@
 {
-  "updated": "2026-12-24",
-  "generated_at": "2026-12-24T07:00:14.654883",
+  "updated": "2026-12-25",
+  "generated_at": "2026-12-25T07:00:10.491033",
   "articles": [
     {
-      "id": "fc4c6fcd5a",
-      "title": "2026年全球收入最高的手游盘点",
-      "summary": "文章基于AppMagic数据，梳理2026年1月1日至12月22日App Store与Google Play的净收入排名，分析头部产品的营收表现和年度热点事件。对从业者判断头部休闲与消除品类的竞争格局、评估市场机会有参考价值。",
-      "url": "https://www.pocketgamer.biz/the-top-grossing-mobile-games-of-2026/",
-      "source": "Pocket Gamer Biz",
+      "id": "78f20d1fa0",
+      "title": "三七互娱勇闯3D消除赛道，新游 Menu Match 3D 以“餐厅题材+订单制”寻求突破",
+      "summary": "文章介绍三七互娱推出 3D 消除新游 Menu Match 3D，采用餐厅题材与订单制玩法，尝试突破头部厂商垄断。对关注消除品类创新、题材差异化与厂商布局的从业者有参考价值。",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TemVBMkp4VVJrYUZmOGhOWWhCTW85LXhqU2x1cDNVM3d4Z1ZPbXBqT2RkX2hBZTJKX1VpNGlBWkVqelk4N1FFRXRxY20?oc=5",
+      "source": "Google News",
       "category": "行业资讯",
       "score": 7,
-      "published_at": "2026-12-23T17:00:00",
+      "published_at": "2026-12-24T10:38:10",
       "games": [
         {
-          "name": "Honor of Kings",
-          "desc": "腾讯旗下多人在线战术竞技（MOBA）手游，2026年全球手游收入榜首。"
-        },
-        {
-          "name": "Last War: Survival",
-          "desc": "First Fun（Funfly）的生存题材策略手游，2025年全球手游收入第一。"
-        },
-        {
-          "name": "Monopoly Go",
-          "desc": "Scopely的大富翁IP休闲社交手游，2026年收入第三但同比下滑。"
-        },
-        {
-          "name": "Roblox",
-          "desc": "用户生成内容（UGC）平台型游戏，2026年手游收入第二。"
-        },
-        {
-          "name": "Royal Match",
-          "desc": "Dream Games的三消益智手游，2026年手游收入第四。"
-        },
-        {
-          "name": "merge sensation",
-          "desc": "Microfun的合成类休闲手游，2026年手游收入第五。"
+          "name": "Menu Match 3D",
+          "desc": "三七互娱推出的3D消除游戏，主打餐厅题材与订单制玩法。"
         }
       ]
     },
     {
-      "id": "0be21489bb",
-      "title": "FunPlus 的 Bob Slinn 谈 UA 成本挑战，以及为何工作室在 2027 年需审慎使用 AI",
-      "summary": "FunPlus 高管分享在买量成本上涨、竞争加剧的移动游戏市场中，公司如何配置 4X 策略品类、原创 IP 与 PC/主机多端布局，并强调对 AI 要审慎且务实地使用。对关注买量经济效益和 AI 落地节奏的手游从业者有参考价值，但文章聚焦 4X 品类，未涉及消除类设计。",
-      "url": "https://www.pocketgamer.biz/funplus-on-rising-ua-costs-ai-and-an-increasingly-competitive-mobile-games-market-in-2027/",
+      "id": "d1c1b4eca7",
+      "title": "GDC Side Quest：Wordle 与 Connections 教会纽约时报怎么做 Crossplay",
+      "summary": "回顾纽约时报从 Wordle、Connections 到 Crossplay 的益智游戏产品线，分享其在玩法设计与跨品类拓展上的经验。对做益智、消除类休闲游戏的产品和关卡设计者有一定参考价值。",
+      "url": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
+      "source": "Game Developer",
+      "category": "深度拆解",
+      "score": 6,
+      "published_at": "2026-12-24T15:34:00",
+      "games": [
+        {
+          "name": "Wordle",
+          "desc": "纽约时报收购的每日单词猜谜游戏，以有限次数猜中目标单词为核心玩法。"
+        },
+        {
+          "name": "Connections",
+          "desc": "纽约时报的词语归类解谜游戏，玩家需找出词语之间的分组关联。"
+        },
+        {
+          "name": "Crossplay",
+          "desc": "纽约时报游戏部门推出的首款独立移动端益智游戏，文章围绕其制作经验展开。"
+        }
+      ]
+    },
+    {
+      "id": "e0e2f7c150",
+      "title": "2026 年下载量最高的手游",
+      "summary": "基于 AppMagic 数据（统计区间为 2026 年 1 月 1 日至 12 月 23 日）盘点全球下载榜及榜单背后的关键故事。可用于快速把握休闲消除类头部产品与新兴黑马的分布情况。",
+      "url": "https://www.pocketgamer.biz/the-most-downloaded-mobile-games-of-2026/",
       "source": "Pocket Gamer Biz",
       "category": "行业资讯",
       "score": 6,
-      "published_at": "2026-12-23T15:55:00",
+      "published_at": "2026-12-24T13:00:00",
       "games": [
-        {
-          "name": "Colony Flow",
-          "desc": "被FunPlus列为通过既有品类迭代而突围的新游之一。"
-        },
-        {
-          "name": "Top Lords",
-          "desc": "被FunPlus列为通过既有品类迭代而突围的新游之一。"
-        }
-      ]
-    },
-    {
-      "id": "dbbbc04822",
-      "title": "GamesIndustry 年度数据概览：2026 年游戏行业全景",
-      "summary": "GamesIndustry 编辑部发布 2026 年度行业数据信息图的要点摘录，涵盖全年市场规模与关键指标。该文可作为手游从业者校准年度大盘认知的参考基准，但没有细分品类拆解。",
-      "url": "https://gameworldobserver.com/2026/12/23/the-gaming-industry-in-2026-by-the-numbers-an-overview-by-gamesindustry",
-      "source": "Game World Observer",
-      "category": "行业资讯",
-      "score": 6,
-      "published_at": "2026-12-23T14:24:39",
-      "games": [
-        {
-          "name": "GTA VI",
-          "desc": "2026年美国及英国收入/销量领先的付费游戏，并在全球PC与主机销量榜居首。"
-        },
-        {
-          "name": "NBA 2K27",
-          "desc": "进入2026年美国主要平台付费游戏收入前五的体育游戏。"
-        },
-        {
-          "name": "Resident Evil Requiem",
-          "desc": "进入美国付费游戏收入前五，并在全球PC与主机收入榜排名前列。"
-        },
-        {
-          "name": "The Legend of Zelda: Ocarina of Time",
-          "desc": "其重制版进入2026年美国主要平台付费游戏收入前五。"
-        },
-        {
-          "name": "Call of Duty: Modern Warfare 4",
-          "desc": "进入2026年美国主要平台付费游戏收入前五。"
-        },
-        {
-          "name": "Tomodachi Life: Living the Dream",
-          "desc": "日本零售市场2026年销量冠军，截至12月6日售出167万份。"
-        },
-        {
-          "name": "EA Sports FC 26",
-          "desc": "进入全球PC与主机销量及收入榜前五的足球游戏。"
-        },
-        {
-          "name": "Forza Horizon 6",
-          "desc": "进入全球PC与主机销量及收入榜前五，并在Steam 2026新作中收入居首。"
-        },
-        {
-          "name": "Meccha Chameleon",
-          "desc": "进入全球PC与主机销量榜前五，并在Steam 2026新作中销量居首。"
-        },
-        {
-          "name": "EA Sports FC 27",
-          "desc": "进入全球PC与主机收入榜前五的足球游戏。"
-        },
-        {
-          "name": "Creature Kitchen",
-          "desc": "在Steam 2026年新作中用户评分居首。"
-        },
-        {
-          "name": "Fable",
-          "desc": "在即将推出的游戏中获得最多愿望单。"
-        },
-        {
-          "name": "Steal a Brainrot",
-          "desc": "Roblox平台上最受欢迎的游戏，访问量达227.6亿次。"
-        },
-        {
-          "name": "Honor of Kings",
-          "desc": "2026年移动游戏收入榜第一，收入19.2亿美元。"
-        },
-        {
-          "name": "Gossip Harbor",
-          "desc": "2026年移动游戏收入榜第二，收入15.5亿美元。"
-        },
-        {
-          "name": "Whiteout Survival",
-          "desc": "2026年移动游戏收入榜第三，收入15.2亿美元。"
-        },
         {
           "name": "Free Fire",
-          "desc": "2026年移动游戏下载榜第一，下载量3.52亿次。"
+          "desc": "Garena 的射击游戏，2026 年下载量约 2.829 亿，位居手游下载榜首。"
         },
         {
-          "name": "Roblox",
-          "desc": "2026年移动游戏下载榜第二，下载量3亿次。"
+          "name": "Free Fire Max",
+          "desc": "Free Fire 的高配版本，其下载量被并入 Free Fire 统计。"
         },
         {
           "name": "Block Blast",
-          "desc": "2026年移动游戏下载榜第三，下载量2.88亿次。"
-        }
-      ]
-    },
-    {
-      "id": "054d472518",
-      "title": "Dardo Studios 收购游戏美术社区 Polycount",
-      "summary": "Dardo Studios 收购游戏美术社区 Polycount，并将其迁移至基于 Discourse 的新平台，交易金额未披露。属于游戏行业社区动态，对休闲游戏直接设计分析价值有限。",
-      "url": "https://www.pocketgamer.biz/dardo-studios-acquires-game-art-community-polycount/",
-      "source": "Pocket Gamer Biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-23T11:10:00",
-      "games": [
-        {
-          "name": "League of Legends",
-          "desc": "一款多人在线战术竞技（MOBA）游戏，以团队对抗和英雄选择为核心。"
+          "desc": "Hungry Studio 的方块益智游戏，2026 年下载量约 2.376 亿，排名第二。"
         },
         {
-          "name": "Overwatch",
-          "desc": "一款团队英雄射击游戏，强调角色技能配合与目标争夺。"
+          "name": "Roblox",
+          "desc": "集游戏与 UGC 创作于一体的平台，2026 年下载量约 2.374 亿，排名第三。"
         },
         {
-          "name": "Valorant",
-          "desc": "一款战术英雄射击游戏，结合精准枪战与角色技能。"
+          "name": "Subway Surfers",
+          "desc": "Sybo Games 的跑酷游戏，2026 年下载量约 1.529 亿，排名第四。"
+        },
+        {
+          "name": "Ludo King",
+          "desc": "Gametion 的飞行棋类休闲游戏，2026 年下载量约 1.343 亿，排名第五。"
+        },
+        {
+          "name": "Magic Sort",
+          "desc": "Grand Games 的解谜游戏，位列 2026 年下载榜第 20 名，约 8910 万次下载。"
+        },
+        {
+          "name": "Royal Kingdom",
+          "desc": "Dream Games 的休闲游戏，位列下载榜第 29 名，约 7930 万次下载。"
+        },
+        {
+          "name": "Royal Match",
+          "desc": "Dream Games 的旗舰三消休闲游戏，位列下载榜第 82 名，约 5340 万次下载。"
+        },
+        {
+          "name": "Traffic Rider",
+          "desc": "Skgames 的摩托车驾驶游戏，位列下载榜第 37 名，约 6960 万次下载。"
+        },
+        {
+          "name": "Extreme Car Driving Simulator",
+          "desc": "Axes In Motion 的汽车驾驶模拟游戏，位列下载榜第 39 名，约 6870 万次下载。"
+        },
+        {
+          "name": "Hunter Assassin",
+          "desc": "Ruby Games 的休闲动作游戏，位列下载榜第 59 名，约 6090 万次下载。"
+        },
+        {
+          "name": "Block Out",
+          "desc": "Grand Games 的方块解谜游戏，位列下载榜第 64 名，约 6010 万次下载。"
+        },
+        {
+          "name": "Racing in Car 2",
+          "desc": "Ckgames 的赛车游戏，位列下载榜第 90 名，约 4920 万次下载。"
         },
         {
           "name": "Fortnite",
-          "desc": "一款大逃杀射击游戏，以建造、编辑和快节奏生存竞技为特色。"
+          "desc": "Epic 的大逃杀与 UGC 平台，2026 年重返 Google Play 和 App Store。"
         }
       ]
     },
     {
-      "id": "a0eb82bd29",
-      "title": "Google DeepMind 的 Rob Davis 将出席 PGC London",
-      "summary": "Google DeepMind Inception 团队的资深设计师 Rob Davis 将在 1 月 18-19 日的 Pocket Gamer Connects London 上演讲，主题涉及前沿 AI 带来的新体验。从业者可关注 AI 在游戏体验创新上的动向。",
-      "url": "https://www.pocketgamer.biz/google-deepmind-ai-research-lab/",
+      "id": "f0482ce611",
+      "title": "Moon Active 携 Sort Perfect 进军分类解谜（sort puzzle）赛道",
+      "summary": "Coin Master 开发商推出分类解谜新游 Sort Perfect，并持续向合并、消除、休闲等多品类扩张。有助于观察头部休闲厂商的品类扩张与新赛道（sort puzzle）的竞争格局。",
+      "url": "https://www.pocketgamer.biz/moon-active-enters-sort-puzzle-genre-with-sort-perfect/",
       "source": "Pocket Gamer Biz",
       "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-23T15:53:00",
-      "games": []
-    },
-    {
-      "id": "3e79ae164c",
-      "title": "PGC London 2027：移动之外的机会",
-      "summary": "介绍英国大型 B2B 游戏展会 PG Connects London 2027 的议程规模：两天、两个场地、290 位讲者、近 70 小时内容。这属于面向商务拓展和行业社交的会展预览资讯。",
-      "url": "https://www.pocketgamer.biz/pgc-london-2027-opportunities-beyond-mobile/",
-      "source": "Pocket Gamer Biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-23T13:00:00",
-      "games": []
-    },
-    {
-      "id": "1c6d6eadf7",
-      "title": "《The Angry Birds Movie 3》本周上映",
-      "summary": "Rovio 的《Angry Birds》系列第三部电影在时隔七年后重返银幕，由 Paramount 在多个市场上映。这体现了经典移动游戏 IP 向影视领域延伸的泛娱乐运营动作。",
-      "url": "https://www.pocketgamer.biz/the-angry-birds-movie-3-lands-in-cinemas-this-week/",
-      "source": "Pocket Gamer Biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-23T12:34:00",
+      "score": 6,
+      "published_at": "2026-12-24T10:30:00",
       "games": [
         {
-          "name": "Angry Birds",
-          "desc": "Rovio 的移动端弹射益智游戏，玩家用弹弓发射小鸟击倒绿猪。"
+          "name": "Sort Perfect",
+          "desc": "Moon Active 新推出的分类解谜手游，玩家需把物品按类别分组并清理场景。"
         },
         {
-          "name": "Angry Birds 2",
-          "desc": "《Angry Birds》移动端续作，延续弹射玩法并加入多阶段关卡与角色技能。"
+          "name": "Coin Master",
+          "desc": "Moon Active 的旗舰金币掠夺类休闲游戏。"
+        },
+        {
+          "name": "Coin Master - Board Adventure",
+          "desc": "Coin Master 系列的棋盘冒险衍生游戏。"
+        },
+        {
+          "name": "Dream Bay - Merge Resort",
+          "desc": "Moon Active 的合并度假村题材游戏。"
+        },
+        {
+          "name": "Reality Bay: Merge & Discover",
+          "desc": "Moon Active 的合并与探索题材游戏。"
+        },
+        {
+          "name": "Jelly Busters",
+          "desc": "Moon Active 产品组合中的一款休闲游戏，文章仅列名。"
+        },
+        {
+          "name": "Family Bay: Merge & Farm",
+          "desc": "Moon Active 的合并与农场题材游戏。"
+        },
+        {
+          "name": "Hole Stars",
+          "desc": "Moon Active 产品组合中的一款休闲游戏，文章仅列名。"
         }
       ]
     },
     {
-      "id": "fb8f1871e8",
-      "title": "PGC London 2027：AI Gamechangers 峰会议题",
-      "summary": "介绍 PG Connects London 2027 中 AI Gamechangers 峰会的研讨会安排。这属于展会资讯，可帮助从业者了解 AI 议题的行业关注度。",
-      "url": "https://www.pocketgamer.biz/pgc-london-2027-the-ai-gamechangers-summit-seminars/",
+      "id": "1efc38c7f3",
+      "title": "Block Blast Lite 在 Google Play 首发后登陆 iOS",
+      "summary": "Hungry Studio 将轻量版 Block Blast Lite 上线 App Store，此前该版本在 Google Play 已获 1750 万次下载。对研究低端机机型覆盖、安装包精简与产品版本分层策略有参考价值。",
+      "url": "https://www.pocketgamer.biz/block-blast-lite-arrives-on-ios-after-google-play-debut/",
       "source": "Pocket Gamer Biz",
       "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-23T12:00:00",
-      "games": []
-    },
-    {
-      "id": "4c078bffa0",
-      "title": "Devolver Digital 与 Entity 合作，将游戏带入网页浏览器",
-      "summary": "Devolver Digital 与 Entity 达成合作，将其 PC 和主机作品移植到网页平台，玩家无需下载或串流即可通过浏览器游玩。这反映了“免安装即点即玩”的分发趋势，对休闲游戏的获客渠道有一定借鉴意义。",
-      "url": "https://www.pocketgamer.biz/devolver-digital-partners-with-entity-to-bring-games-to-web-browsers/",
-      "source": "Pocket Gamer Biz",
-      "category": "行业资讯",
-      "score": 5,
-      "published_at": "2026-12-23T11:14:00",
+      "score": 6,
+      "published_at": "2026-12-24T10:28:00",
       "games": [
         {
-          "name": "Cult of the Lamb",
-          "desc": "融合 roguelite 动作战斗与教派经营模拟的游戏。"
+          "name": "Block Blast Lite",
+          "desc": "Block Blast 的官方轻量版方块益智游戏，面向存储和硬件有限的手机，Android 可离线游玩。"
         },
         {
-          "name": "BALL x PIT",
-          "desc": "融合打砖块、生存与基地建设的 roguelite 游戏。"
-        },
-        {
-          "name": "Inscryption",
-          "desc": "融合卡牌构筑、地牢探索与心理恐怖元素的 meta 叙事游戏。"
-        },
-        {
-          "name": "Mycopunk",
-          "desc": "支持合作游玩的科幻射击 roguelite，围绕清理真菌污染展开。"
-        },
-        {
-          "name": "Enter the Gungeon",
-          "desc": "弹幕地狱风格的 roguelike 地牢射击游戏。"
+          "name": "Block Blast",
+          "desc": "Hungry Studio 的方块益智游戏，Block Blast Lite 是其轻量版本。"
         }
       ]
     },
     {
-      "id": "58513c8612",
-      "title": "Roblox CEO David Baszucki 回应 FTC 诉讼",
-      "summary": "FTC 起诉 Roblox 及其 CEO 涉嫌误导家长、夸大平台的儿童安全性，Baszucki 则呼吁建立行业统一的儿童安全标准。对关注未成年人保护和平台合规的手游从业者有参考意义。",
-      "url": "https://www.pocketgamer.biz/roblox-ceo-david-baszucki-hits-back-at-ftc-lawsuit/",
+      "id": "e74315ec0c",
+      "title": "公司聚焦：Photon",
+      "summary": "介绍 Exit Games 旗下 Photon 的多人游戏引擎与后端服务业务，属于公司档案式报道。对需要联网功能的休闲游戏团队了解第三方联机方案有一定参考，但不涉及三消玩法、数值或变现拆解。",
+      "url": "https://www.pocketgamer.biz/company-spotlight-photon-engine/",
       "source": "Pocket Gamer Biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-23T12:28:00",
+      "published_at": "2026-12-24T09:00:00",
       "games": [
         {
-          "name": "Roblox",
-          "desc": "用户生成内容（UGC）平台型游戏，因儿童安全与FTC诉讼成为文章讨论焦点。"
+          "name": "Stumble Guys",
+          "desc": "Scopely 发行的多人闯关派对游戏，使用 Photon 多人在线技术。"
+        },
+        {
+          "name": "R.E.P.O.",
+          "desc": "semiwork 的合作恐怖/物理撤离游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "PEAK",
+          "desc": "Aggro Crab 与 Landfall 的合作攀爬冒险游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "Content Warning",
+          "desc": "Landfall 的合作恐怖拍摄游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "Golf Clash",
+          "desc": "Playdemic/Electronic Arts 的实时多人高尔夫对战游戏，使用 Photon 技术。"
+        },
+        {
+          "name": "Super Bear Adventure",
+          "desc": "Earthkwak 的 3D 平台冒险游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "Gorilla Tag",
+          "desc": "Another Axiom 的 VR 多人社交攀爬游戏，使用 Photon 技术。"
+        },
+        {
+          "name": "Phasmophobia",
+          "desc": "Kinetic Games 的合作恐怖调查游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "VRChat",
+          "desc": "VRChat Inc. 的社交 VR 平台/游戏，使用 Photon 技术。"
+        },
+        {
+          "name": "No Rest for the Wicked",
+          "desc": "Moon Studios 的动作角色扮演游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "Windblown",
+          "desc": "Motion Twin 的快节奏 Roguelike 动作游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "Songs of Silence",
+          "desc": "Chimera Entertainment 的奇幻策略游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "33 Immortals",
+          "desc": "Thunder Lotus 的 33 人合作 Roguelike 动作游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "Breachers",
+          "desc": "Triangle Factory 的 VR 战术射击游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "Among Us VR",
+          "desc": "Schell Games、Innersloth、Robot Teddy 的 VR 社交推理游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "Bandit Trap",
+          "desc": "Picomy 的多人游戏，使用 Photon 技术。"
+        },
+        {
+          "name": "4 Penny Coffins",
+          "desc": "Other Ocean 的多人游戏，使用 Photon 技术。"
         }
       ]
     },
     {
-      "id": "7886910960",
-      "title": "Tencent 将关停 League of Legends Esports Manager",
-      "summary": "Tencent 宣布 League of Legends Esports Manager 将于 2027 年 1 月 26 日在中国停服，称因游戏开发和运营策略调整。该作 2022 年 7 月上线且未在海外正式发行，可作为手游长线运营与产品退市案例参考。",
-      "url": "https://www.pocketgamer.biz/tencent-to-shut-down-league-of-legends-esports-manager/",
-      "source": "Pocket Gamer Biz",
+      "id": "d627eb3236",
+      "title": "Naughty Dog 的拥有者与 Naughty Cat 和解——双方曾因商标发生纠纷",
+      "summary": "Sony 旗下 Naughty Dog 与香港公司 Naughty Cat 的商标纠纷接近解决，双方达成妥协。属于游戏公司法律与品牌动态，对休闲游戏设计没有直接分析价值。",
+      "url": "https://gameworldobserver.com/2026/12/24/the-owners-of-naughty-dog-made-peace-with-naughty-cat-they-were-disputing-over-a-trademark",
+      "source": "Game World Observer",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-23T14:15:00",
+      "published_at": "2026-12-24T13:48:27",
       "games": [
         {
-          "name": "League of Legends Esports Manager",
-          "desc": "一款以《英雄联盟》职业战队经营为主题的移动端模拟管理游戏，玩家可签约选手并组建阵容，主要面向中国LPL市场。"
+          "name": "Uncharted 4: A Thief's End",
+          "desc": "由 Naughty Dog 开发的第三人称动作冒险游戏，以寻宝探险和电影化叙事著称。"
         },
         {
-          "name": "League of Legends",
-          "desc": "Riot Games开发的MOBA游戏，文中作为Esports Manager的原作及补偿礼包适用游戏被提及。"
+          "name": "The Last of Us",
+          "desc": "Naughty Dog 开发的末日生存题材动作冒险游戏，以剧情叙事和情感刻画闻名。"
         },
         {
-          "name": "Wild Rift",
-          "desc": "《英雄联盟》的移动端版本，文中作为补偿礼包适用游戏之一被提及。"
+          "name": "Bubble Bravo",
+          "desc": "Naughty Cat 旗下的休闲博彩类手游，目前据报已从美国区 App Store 和 Google Play 下架。"
         },
         {
-          "name": "Valorant",
-          "desc": "Riot Games开发的战术射击游戏，文中作为补偿礼包适用游戏之一被提及。"
+          "name": "Cash Trip",
+          "desc": "Naughty Cat 旗下的博彩类手游，据报已从美国区应用商店消失。"
         },
         {
-          "name": "Valorant Mobile",
-          "desc": "《Valorant》的移动端版本，文中作为补偿礼包适用游戏之一被提及。"
-        },
-        {
-          "name": "Golden Spatula",
-          "desc": "《云顶之弈》的中国移动端版本，是一款自走棋游戏，腾讯计划未来三年向其投入1.5亿美元。"
-        },
-        {
-          "name": "Teamfight Tactics",
-          "desc": "Riot Games开发的自走棋游戏，文中说明Golden Spatula是其中国移动版。"
-        },
-        {
-          "name": "Football Manager",
-          "desc": "足球俱乐部经营模拟游戏，文中用来类比Esports Manager的玩法。"
-        },
-        {
-          "name": "Arena of Valor",
-          "desc": "移动端MOBA游戏，在文章底部相关推荐标题中被提及。"
+          "name": "Bingo Realms",
+          "desc": "Naughty Cat 旗下的宾果类博彩手游，据报同样已从美国区应用商店下架。"
         }
       ]
     },
     {
-      "id": "8b45310cc9",
-      "title": "游戏订阅平台是否欠开发者更多？｜观点",
-      "summary": "文章讨论了 Game Pass、PSN、Apple Arcade、EA Play 等订阅服务是否对开发者、玩家和平台实现真正多赢，以及该模式是否可持续。文章提到 Xbox 涨价后调整订阅价格的案例，对关注手游订阅与平台分成政策的从业者有一定参考价值，但文章没有涉及消除类玩法或变现细节。",
-      "url": "https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion",
+      "id": "ce8a29bc5b",
+      "title": "John and Brenda Romero 谈游戏行业危机｜2026 年度精选",
+      "summary": "GamesIndustry.biz 年度专访精选，Romero 夫妇讨论当前游戏行业面临的危机与挑战。内容属于宏观行业观点，对三消/休闲手游的直接设计运营参考有限。",
+      "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
       "source": "GamesIndustry.biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-23T09:00:00",
+      "published_at": "2026-12-24T13:17:00",
       "games": []
     },
     {
-      "id": "11149a150b",
-      "title": "Mobile Mavens 眼中的 2026 亮点与低谷｜第二部分",
-      "summary": "Pocket Gamer 的年度圆桌系列，邀请业内专家分享 2026 年的高光与失误，涵盖里程碑、市场扩张与艰难的业务决策。该文可作为了解手游行业年度趋势与共性问题的参考，但文章是观点汇总，缺少可复用的方法论细节。",
-      "url": "https://www.pocketgamer.biz/the-mobile-mavens-highlights-and-lowlights-of-2026-part-2/",
+      "id": "d36a7a2695",
+      "title": "Gangstar Mirage City 将于 2027 年 2 月停服",
+      "summary": "Level Infinite 与 Gameloft 宣布该作上线不到一年即于 2027 年 2 月 22 日停服，涉及东南亚、南亚、中东欧、MENA 和拉美等市场。可作为海外手游生命周期与区域发行风险的行业案例。",
+      "url": "https://www.pocketgamer.biz/gangstar-mirage-city-to-shut-down-in-february-2027/",
       "source": "Pocket Gamer Biz",
       "category": "行业资讯",
       "score": 5,
-      "published_at": "2026-12-23T15:54:00",
+      "published_at": "2026-12-24T10:20:00",
       "games": [
         {
-          "name": "Toon Blast",
-          "desc": "Zynga核心组合中的长期运营游戏，持续通过创新内容和功能保持新鲜感。"
+          "name": "Gangstar Mirage City",
+          "desc": "Gameloft 与 Level Infinite 推出的移动端开放世界犯罪游戏，面向 GTA 粉丝群体，将于 2027 年 2 月停服。"
         },
         {
-          "name": "Empires & Puzzles",
-          "desc": "Zynga核心组合中的长期运营游戏，持续通过创新内容和功能保持新鲜感。"
-        },
-        {
-          "name": "Words With Friends",
-          "desc": "Zynga核心组合中的长期运营游戏，持续通过创新内容和功能保持新鲜感。"
-        },
-        {
-          "name": "Zynga Poker",
-          "desc": "Zynga核心组合中的长期运营游戏，持续通过创新内容和功能保持新鲜感。"
-        },
-        {
-          "name": "Aniimo",
-          "desc": "Pawprint Studio开发、FunPlus发行的新游，用于拓展品类和平台组合。"
+          "name": "GTA 6",
+          "desc": "Rockstar 的开放世界犯罪题材大作，文中作为移动端开放世界犯罪游戏市场受关注的背景被提及。"
         }
       ]
+    },
+    {
+      "id": "5ccf27f635",
+      "title": "Roblox 同意向德州支付 7500 万美元和解儿童安全诉讼",
+      "summary": "Roblox 就平台儿童安全诉讼与德州达成和解，将分五年支付 7500 万美元。对涉及未成年人用户的休闲/社交游戏平台，具有合规与安全治理方面的警示意义。",
+      "url": "https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-24T10:15:00",
+      "games": []
+    },
+    {
+      "id": "5bf286574f",
+      "title": "2026 中东非（MENA）关键趋势：沙特控股时代、与发行商的争论、Roblox 与 AI 的角色",
+      "summary": "梳理 2026 年中东非市场在资本收购、发行模式、UGC 平台与 AI 应用上的变化。对关注新兴市场买量与发行的从业者是背景性资讯。",
+      "url": "https://www.pocketgamer.biz/key-mena-trends-2026-saudi-ownership-era-the-publisher-debate-roblox-and-the-role-of-ai/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-24T11:00:00",
+      "games": [
+        {
+          "name": "Roblox",
+          "desc": "用户生成内容平台，文章称其希望把 MENA 的 3.8 亿玩家转化为创作者。"
+        },
+        {
+          "name": "Lagos Life",
+          "desc": "尼日利亚的浏览器游戏，首个版本借助 AI 一夜建成后访问量超过 8000 万。"
+        }
+      ]
+    },
+    {
+      "id": "a10df1a251",
+      "title": "Mobile Mavens 对 2027 年游戏行业的预测｜上篇",
+      "summary": "多位行业专家对 2027 年机会与挑战的判断，涵盖趋势与挑战。属观点型年度预测，可作宏观参考，缺少具体玩法或变现拆解。",
+      "url": "https://www.pocketgamer.biz/the-mobile-mavens-games-industry-predictions-for-2027-part-1/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-24T10:45:00",
+      "games": []
     }
   ]
 }
