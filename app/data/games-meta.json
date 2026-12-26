@@ -21221,5 +21221,18 @@
     ],
     "store_url": "https://store.steampowered.com/app/1258090",
     "store": "steam"
+  },
+  "Thick As Thieves": {
+    "name": "Thick as Thieves",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/5c/42/285c42c0-7551-14da-c942-2fc5df6b1934/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+    "description": "Thick as Thieves is the membership app for The Thief Fine Wine & Beer in Walla Walla, Washington.\n\nEARN BRIX. Every bottle you buy in the shop earns Brix, our house points. Climb from Bourgogne to Village to Premier Cru to Grand Cru, and carry a member card on your phone that shows your standing at a glance.\n\nCATCH THE DROPS. When a wine you love lands back in the shop, or a scarce allocation opens up, you hear about it first. Claim what you want in the app and pick it up at the counter.\n\nSEE WHAT'S POURING. The machine and the by-the-glass list, live in your pocket. Know what's open, what it costs by the ounce, and what's actually in the glass before you order.\n\nBROWSE THE CELLAR. The whole shop lives in your pocket: nearly four thousand bottles, searchable by producer, region, or grape, with your member pricing shown where it applies.\n\nYOUR WINES. Your purchase history, kept like a cellar book. Remember what you drank, find it again, buy it again.\n\nThick as Thieves is for customers 21 and over. Nothing is sold inside the app; wine goes home from the shop, the old fashioned way.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/95/ba/1595ba57-edcc-94c8-7904-ba054c3e9666/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-05_at_14.50.35.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/b7/48/91b74880-d9c0-cf66-586c-f45817eaee5c/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-05_at_14.49.39.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/a2/95/c9a295bd-a919-3249-5531-455502c48dc8/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-05_at_14.49.00.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/c8/c9/c2c8c9e1-fd60-e798-c8ed-5591958f6d3a/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2026-08-05_at_14.49.23.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/thick-as-thieves/id6791378325?uo=4",
+    "store": "appstore"
   }
 }
