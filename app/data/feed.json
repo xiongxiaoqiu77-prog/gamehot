@@ -1,17 +1,207 @@
 {
-  "updated": "2026-12-28",
-  "generated_at": "2026-12-28T07:00:05.987608",
+  "updated": "2026-12-29",
+  "generated_at": "2026-12-29T07:00:08.606825",
   "articles": [
     {
-      "id": "9355f3b9bc",
-      "title": "银发玩家崛起｜2026年度精选",
-      "summary": "GamesIndustry.biz 在年末精选回顾中汇集多位业内高知名度人士的观点，聚焦中老年玩家（grey gamers）群体规模扩大对游戏类型偏好、美术与难度设计、以及买量与付费策略的影响。对三消/消除类从业者而言，这一群体正是核心用户基本盘，可用于校准用户画像、关卡难度曲线与老年友好型 UI/无障碍设计方向。",
-      "url": "https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026",
-      "source": "GamesIndustry.biz",
+      "id": "96cd0e1c20",
+      "title": "2027年游戏行业12大预测（外加12个大胆赌注）",
+      "summary": "Deconstructor of Fun 对2027年游戏行业提出12项预测和12个大胆判断，涵盖GTA 6、种子轮融资终结以及解谜游戏登顶移动端等趋势。对关注休闲手游与市场走向的从业者有参考价值。",
+      "url": "https://www.deconstructoroffun.com/blog/12-gaming-predictions-for-2027",
+      "source": "Deconstructor of Fun",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-28T08:40:09",
+      "games": [
+        {
+          "name": "GTA 6",
+          "desc": "Rockstar 的开放世界犯罪游戏，主机版已于2026年底推出，PC版和GTA Online仍待上线。"
+        },
+        {
+          "name": "GTA Online",
+          "desc": "GTA系列的在线多人模式，文中称其仍将到来并与其他游戏争夺玩家时间。"
+        }
+      ]
+    },
+    {
+      "id": "7397ade876",
+      "title": "Aaron Astle 的2026年十大新闻：Pokémon 30周年、Monopoly Go 的80亿美元与 Love and Deepspace 争议",
+      "summary": "PocketGamer.biz 编辑回顾2026年关键行业事件，涵盖 Pokémon 30周年、Monopoly Go 达到80亿美元里程碑及 Love and Deepspace 争议。对了解手游市场大事件和头部休闲游戏商业化有价值。",
+      "url": "https://www.pocketgamer.biz/aaron-astles-top-stories-of-2026-pokmons-30th-anniversary-monopoly-gos-8bn-and-the-love-and-deepspace-controversy/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-28T11:00:00",
+      "games": [
+        {
+          "name": "Monopoly Go",
+          "desc": "大富翁主题手机游戏，标题称其达到80亿美元里程碑。"
+        },
+        {
+          "name": "Pokémon Champions",
+          "desc": "宝可梦对战中心游戏，文中称其已发布并吸引作者投入50多小时。"
+        },
+        {
+          "name": "Pokopia",
+          "desc": "Switch 2 上的宝可梦温馨衍生游戏。"
+        },
+        {
+          "name": "Pokémon Masters",
+          "desc": "宝可梦训练家对战手机游戏，文中提到复古Red登场。"
+        },
+        {
+          "name": "Pokémon Sleep",
+          "desc": "宝可梦睡眠主题手机游戏，文中提到梦幻Mew登场。"
+        },
+        {
+          "name": "Pokémon Café ReMix",
+          "desc": "宝可梦咖啡店主题手机游戏，文中提到所有初始宝可梦登场。"
+        },
+        {
+          "name": "Pokémon Go",
+          "desc": "地理位置手机游戏，文中提到30周年特色宝可梦及其10周年。"
+        },
+        {
+          "name": "Love and Deepspace",
+          "desc": "Infold Games 的恋爱手游，Valko争议后支出下降68%并创纪录低点。"
+        },
+        {
+          "name": "Winds and Waves",
+          "desc": "宝可梦新作，文中提到已公布其地区、初始宝可梦和水面画面。"
+        }
+      ]
+    },
+    {
+      "id": "81a57277c5",
+      "title": "Mobile Mavens 2027年游戏行业预测 | 下篇",
+      "summary": "Mobile Mavens 系列展望2027年，讨论新工具降低开发门槛、游戏数量增加导致获客与注意力竞争加剧等趋势。对休闲手游从业者判断市场环境有参考。",
+      "url": "https://www.pocketgamer.biz/the-mobile-mavens-games-industry-predictions-for-2027-part-2/",
+      "source": "Pocket Gamer Biz",
       "category": "行业资讯",
       "score": 6,
-      "published_at": "2026-12-27T16:12:00",
+      "published_at": "2026-12-28T10:00:00",
       "games": []
+    },
+    {
+      "id": "25c21f7c06",
+      "title": "Fuse Games 负责人 Matt Webster 谈 Star Wars: Galactic Racer 的分布式开发制作 | 2026 年度精选",
+      "summary": "GamesIndustry.biz 与 Fuse Games 负责人 Matt Webster 的深度对谈，讲述 Star Wars: Galactic Racer 如何通过分布式开发模式完成制作。内容偏主机/PC 项目管理和团队协作，对休闲手游的关卡与变现设计参考有限，但可了解跨地域协作的制作经验。",
+      "url": "https://www.gamesindustry.biz/fuse-games-head-matt-webster-on-how-star-wars-galactic-racer-was-made-using-distributed-development-best-of-2026",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-28T11:01:00",
+      "games": []
+    },
+    {
+      "id": "ef2fe938a3",
+      "title": "《Resident Evil Requiem》与《Returnal》演员 Jane Perry 将在 PGC London 演讲",
+      "summary": "配音演员 Jane Perry 将于 1 月 18-19 日在 Pocket Gamer Connects London 发表演讲，她曾凭《Returnal》主角 Selene 获得 2022 年 BAFTA 最佳主演奖。属于手游行业会议的一般性资讯，对休闲游戏从业者的直接参考价值有限。",
+      "url": "https://www.pocketgamer.biz/jane-perry-to-speak-at-pgc-london/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-28T12:00:00",
+      "games": [
+        {
+          "name": "Resident Evil Requiem",
+          "desc": "生存恐怖游戏，Jane Perry在文中饰演Alyssa Ashcroft，该作获金摇杆年度终极游戏。"
+        },
+        {
+          "name": "Returnal",
+          "desc": "Housemarque开发的科幻射击游戏，Jane Perry饰演主角Selene并获BAFTA最佳主演。"
+        },
+        {
+          "name": "Hitman",
+          "desc": "潜行动作游戏，Jane Perry为角色Diana Burnwood配音。"
+        },
+        {
+          "name": "Cyberpunk 2077",
+          "desc": "开放世界科幻RPG，Jane Perry为角色Rogue配音。"
+        },
+        {
+          "name": "Baldur's Gate 3",
+          "desc": "奇幻角色扮演游戏，Jane Perry为角色Mystra配音。"
+        },
+        {
+          "name": "LEGO Batman",
+          "desc": "乐高蝙蝠侠主题游戏，文中提及演员Shai Matheson。"
+        }
+      ]
+    },
+    {
+      "id": "c333ccd6a2",
+      "title": "传 Valve 已加快 Steam 开发者资质审核",
+      "summary": "据报道 Valve 正迁移开发者至新的验证系统，Steam 身份核验可缩短至五分钟，而非数周甚至数月。属于平台政策类行业资讯，对 Steam 发行流程有参考价值，但与休闲手游核心议题距离较远。",
+      "url": "https://gameworldobserver.com/2026/12/28/rumor-has-it-that-valve-has-expedited-developer-verification-on-steam",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-28T11:50:28",
+      "games": []
+    },
+    {
+      "id": "f8ec753b5c",
+      "title": "年度游戏：Retrocade",
+      "summary": "Mobile Gamer Biz 年度游戏系列介绍 Chris Scullion 最常玩的移动游戏 Retrocade，由 Resolution Games 与 Apple Arcade 推出。内容偏体验分享，对设计分析价值有限。",
+      "url": "https://mobilegamer.biz/games-of-the-year-retrocade/",
+      "source": "Mobile Gamer Biz",
+      "category": "泛游戏",
+      "score": 5,
+      "published_at": "2026-12-28T15:12:15",
+      "games": [
+        {
+          "name": "Retrocade",
+          "desc": "Apple Arcade 上的复古街机合集，收录15款经典街机并注重细节还原。"
+        },
+        {
+          "name": "Track & Field",
+          "desc": "经典街机体育游戏，文中称其在手机触屏上快速点击比按键更易操作。"
+        },
+        {
+          "name": "Asteroids",
+          "desc": "经典街机射击游戏，被收录在 Retrocade 中。"
+        },
+        {
+          "name": "Breakout",
+          "desc": "经典打砖块街机游戏，被收录在 Retrocade 中。"
+        },
+        {
+          "name": "Pac-Man",
+          "desc": "经典吃豆人街机游戏，被收录在 Retrocade 中。"
+        },
+        {
+          "name": "Space Invaders",
+          "desc": "经典太空侵略者街机射击游戏，被收录在 Retrocade 中。"
+        },
+        {
+          "name": "Qix",
+          "desc": "较少出现在复古合集里的经典街机游戏，被收录在 Retrocade 中。"
+        },
+        {
+          "name": "Tempest",
+          "desc": "较少出现在复古合集里的经典街机游戏，被收录在 Retrocade 中。"
+        },
+        {
+          "name": "Bubble Bobble",
+          "desc": "常被视为可单独发售的经典街机平台游戏，被收录在 Retrocade 中。"
+        },
+        {
+          "name": "Puzzle Bobble",
+          "desc": "常被视为可单独发售的经典气泡射击益智街机游戏，被收录在 Retrocade 中。"
+        },
+        {
+          "name": "Haunted Castle",
+          "desc": "Konami 基于 Castlevania 的街机改编游戏，文中称其客观糟糕但仍被收录。"
+        },
+        {
+          "name": "Bubble Buster",
+          "desc": "未正式发行的 Puzzle Bobble 西化原型，去掉可爱画面并加入前卫电子配乐，作为首次公开的复古游戏收录。"
+        },
+        {
+          "name": "Castlevania",
+          "desc": "经典动作游戏系列，文中作为 Haunted Castle 的原作参照。"
+        }
+      ]
     }
   ]
 }
