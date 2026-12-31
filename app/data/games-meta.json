@@ -21598,5 +21598,99 @@
     ],
     "store_url": "https://apps.apple.com/us/app/badland-brawl/id1301961145?uo=4",
     "store": "appstore"
-  }
+  },
+  "Drop the Cat": {
+    "name": "Drop the Cat",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/9f/5e/869f5e5c-767e-d70e-fae5-13d257c296b2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Drop the Cat: A Fun Casual Puzzle Game Adventure\n\nWelcome to Drop the Cat!\nThis is the ultimate casual puzzle game that perfectly blends bright and colorful candy visuals, addictive block puzzle mechanics, and smart logic puzzle challenges. This easy puzzle game is designed to be both a relaxing, healing game and a stimulating brain game. If you love match puzzles and quick levels you can finish in a minute, this is the perfect choice.\n\nGame Overview\n\nIn this fun and colorful puzzle, slide the holes and drop the cats into the matching colors.\nSounds simple? Think again! As you progress, creative obstacles and tricky paths appear, and solving them requires clever logic and strategy.\n\nKey Features\n\nEasy-to-learn but deep puzzle mechanics\nCute cat visuals for a delightful casual game experience\nBite-sized levels that fit into any short break\nThrilling time limits for a true brain challenge\nFun match mechanics that grow harder over time\nGreat for fans of both easy puzzles and logic puzzles\n\nHow to Play\n\nEvery stage offers a new puzzle challenge.\nSlide the blocks and match the cats with their correct colors.\nUse logic to figure out the best path.\nIt feels like a mini brain game you can enjoy whenever you have a moment.\n\nGame Objectives\n\nFreely slide blocks\nMatch colors correctly\nAvoid traps and blockers\nSolve each logic puzzle strategically\nPlay at your own pace, after all, it's meant to be relaxing\n\nWhy Drop the Cat Stands Out\n\nThis isn't just another casual puzzle game, it's a complete brain game experience.\nWith each level, your thinking becomes sharper while the fun increases.\nThe combination of match, logic puzzle, and block puzzle makes it uniquely addictive.\n\nWhether you're a beginner or a seasoned puzzle player, you'll find both fun and challenge here.\n\nA Puzzle for Everyone\n\nAn ideal easy puzzle for all ages\nDesigned for both casual and strategic players\nPerfect for fans of block puzzles and relaxing game mechanics\nGreat for breaks, commutes, or simply relaxing at home\n\nDownload Now\n\nThousands of players are already enjoying Drop the Cat.\nA light and fun match game, a thoughtful logic puzzle, and a beautiful relaxing game,\nall rolled into one easy puzzle.\n\nDownload now and start your colorful, clever, and endlessly fun brain game journey today!\n\nMore Reasons to Love Drop the Cat\n\nTired of noisy, complicated games?\nDrop the Cat focuses on pure fun, logic, and satisfaction.\nWith intuitive controls, colorful design, and rewarding level progression, it's the perfect relaxing puzzle to spend time with.\n\nMany players say each stage feels like a mini brain game.\nAs puzzles grow more complex, the satisfying loop of think, plan, slide, and clear keeps you hooked.\n\nEvolving Difficulty, Never Boring\n\nThe game starts with simple, easy puzzle stages that teach you the basic rules.\nBut as you continue, new elements like locked blocks, ice, sand, hidden cats, and mischievous mice appear,\ntransforming each stage into a true logic puzzle that makes you stop and think ahead.\n\nWhether you play for 5 minutes or 50, every session is rich and engaging.\nAnd because it's a casual game, there's no rush.\nTake your time, relax, and solve each block puzzle at your own pace without stress or pressure.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/30/3e/9b303e61-3058-5af0-5a44-365e47f69f3d/solve.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/33/3c/f8333ccd-d976-4c55-8364-ee0182ee139c/1290_2796_5.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/65/44/3a654479-92df-2bad-9a45-6f555e6663f8/1290_2796_3.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/8d/10/d18d103b-4e47-84f3-5901-cd081e648a96/1290_2796_2.jpg/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/drop-the-cat/id6749132002?uo=4",
+    "store": "appstore"
+  },
+  "Ludus: Merge Arena": null,
+  "Dreadmoor": {
+    "name": "DREADMOOR",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3629430/742452531bb585b18a4114cd3b975dd5e925ccf7/header_alt_assets_0.jpg?t=1797526617",
+    "description": "DREADMOOR is a dark first-person fishing adventure game set in a submerged world, rotting from a past catastrophe. Fish in murky waters, upgrade your boat, craft survival gear, and fight monstrous creatures that lurk under the water and on the land.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3629430/fa3a77da0c7ef0fd4dafd47d12f65423cab34910/ss_fa3a77da0c7ef0fd4dafd47d12f65423cab34910.600x338.jpg?t=1797526617",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3629430/a6d485f3a692e2de9e55b082c8a514ca8ca6d0a0/ss_a6d485f3a692e2de9e55b082c8a514ca8ca6d0a0.600x338.jpg?t=1797526617",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3629430/5224c64d5435b0dc8a043b5694449cccc0eee7e8/ss_5224c64d5435b0dc8a043b5694449cccc0eee7e8.600x338.jpg?t=1797526617",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3629430/c532b1c93fd185129a43dbce9b01188f67b9f7a2/ss_c532b1c93fd185129a43dbce9b01188f67b9f7a2.600x338.jpg?t=1797526617"
+    ],
+    "store_url": "https://store.steampowered.com/app/3629430",
+    "store": "steam"
+  },
+  "REPLACED": {
+    "name": "The Farmer Was Replaced",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/ba/82/29ba8205-f4c1-ce35-819c-187b3917e3fd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Program a drone. Automate a farm. Watch your code do the work.\n\nIn The Farmer Was Replaced, you never touch a plant yourself. Write short programs in a simple, Python-like language, press execute, and your drone tills, plants, waters and harvests, with results that depend on your code.\n\nNo levels, just continuous progression: farm resources, buy unlocks, solve the next problem. Harvest hay, wood and carrots, merge pumpkins into a giant one, sort cacti, find the best sunflower, feed a dinosaur and hunt for treasure in a hedge maze. Become the most efficient farmer in the world.\n\nA CODE KEYBOARD MADE FOR TOUCH\nEvery symbol you need on one screen. Brackets and quotes come in pairs. Swipe on any key to move the cursor, hold Shift and swipe to select. Undo, redo, comment and paste have their own row. Choose QWERTY, QWERTZ or AZERTY, with key clicks or vibration. Prefer real keys? Connect a Bluetooth keyboard and mouse for more comfortable coding.\n\nLEARN TO CODE\nLoops, variables, functions, lists and more, introduced one at a time. The game gives you the tools, but solving the tasks is up to you, and that can be a real challenge. Already a programmer? Race through the basics, then run a fleet of drones.\n\nTHE MINER WAS REPLACED, INCLUDED\nTake your drone underground and unlock eight new resources, including coal, quartz, mushrooms and dynamite. Dig up ancient ruins without damaging them, sort mushrooms, grow rice on clay and play Minesweeper without blowing up your drone.\n\nTRY BEFORE YOU BUY\nTry the game for free. After the trial, you’ll need to unlock the full game with a one-time purchase to keep playing. No ads, no subscriptions.\n\nFEATURES\n• A real programming language\n• Custom code keyboard and support for Bluetooth keyboards and mice\n• Portrait or landscape on both iPhone and iPad\n• Megafarm: several drones in parallel\n• Simulation mode for fast, reproducible testing\n• Unlockable achievements\n• Hats. Your drone deserves them.\n• 14 languages",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/b6/4d/7bb64d5c-5b70-f12f-312c-35c44d1a0756/EN_iPhone_program.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/c8/e1/f3c8e1c9-f70d-1663-407d-6b89b6bdb267/EN_iPhone_trybeforeyoubuy.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/9a/03/b29a031b-1f63-7072-c0f5-b20bead375ff/EN_iPhone_coding.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/79/fc/9079fc90-c09e-94ee-8d2d-5f8fa2c30e64/EN_iPhone_technology.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/the-farmer-was-replaced/id6790322035?uo=4",
+    "store": "appstore"
+  },
+  "ILL": {
+    "name": "ILL LIT SPORTS",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/48/87/73488719-22c8-212a-ff7b-a8f8a3b5002d/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    "description": "Our mobile app aims to provide a platform for student athletes to showcase their talents, connect with college recruiters, and gain exposure to opportunities. By offering a comprehensive profile system, video highlights, performance metrics, and a network of college coaches, we will empower student athletes to stand out and increase their chances of securing scholarships or athletic opportunities. With a user-friendly interface and a targeted marketing strategy, we are confident in the app's potential for success. \n\nThe market for student athletes seeking athletic scholarships or opportunities is significant and highly competitive. Our target market consists of high school and college athletes looking to gain exposure and connect with college recruiters. We will also target college coaches and athletic departments to encourage their engagement with the platform. By providing a streamlined and efficient solution, we aim to capture a significant share of this market.\n\nWhile there are existing platforms and websites that showcase student athletes, our mobile app will provide a more user-friendly and interactive experience. Our focus on video highlights, performance metrics, and direct communication with coaches sets us apart. Additionally, partnerships with high schools, athletic associations, and sports media outlets will give us a competitive advantage in terms of content and user reach.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/55/5b/7f555bf3-0cc4-284d-98e3-bfedae5b2a9b/1.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/84/5b/4d845bc7-172f-5941-3a9d-ca1f08a448a3/2.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/03/dd/6203dd41-14b4-e0ac-a57a-51035f75a2be/6.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/72/47/59724786-f8a9-db2f-4ac1-ea136162359f/4.jpg/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/ill-lit-sports/id6743541927?uo=4",
+    "store": "appstore"
+  },
+  "Cronos: The New Dawn": {
+    "name": "Cronos: The New Dawn",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/7eb7c03df66e711a68b101bcd00104eea6af2ba1/header.jpg?t=1796315186",
+    "description": "A whole new breed of survival horror emerges with Cronos: The New Dawn. Survive the brutal wastelands of the future, fight nightmarish merging creatures and jump back in time to harvest souls as you seek to uncover the origins of the apocalypse that wiped out humanity.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/6b36b91797835c5dd2fc7906d278241a4252aef5/ss_6b36b91797835c5dd2fc7906d278241a4252aef5.600x338.jpg?t=1796315186",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/79a2c08c12866c5ec0330cbd3fad47d2cc0335a4/ss_79a2c08c12866c5ec0330cbd3fad47d2cc0335a4.600x338.jpg?t=1796315186",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/f24b81f9d05d16b97eee19fe36e12a17576508b8/ss_f24b81f9d05d16b97eee19fe36e12a17576508b8.600x338.jpg?t=1796315186",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/ab324cb34d97f9f10317c464248149fa4b92e9b4/ss_ab324cb34d97f9f10317c464248149fa4b92e9b4.600x338.jpg?t=1796315186"
+    ],
+    "store_url": "https://store.steampowered.com/app/2101960",
+    "store": "steam"
+  },
+  "Mafia: The Old Country": {
+    "name": "Mafia: The Old Country",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941540/d06980bb8f41737ca68da8eed40079347db09c84/header.jpg?t=1788898865",
+    "description": "Uncover the origins of organized crime in Mafia: The Old Country, a gritty mob story set in the brutal underworld of 1900s Sicily. Fight to survive as Enzo Favara and prove your worth to the Family in this immersive third-person action-adventure.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941540/abe3b20e3bdddb8dad947828efbf7f7110c3cae5/ss_abe3b20e3bdddb8dad947828efbf7f7110c3cae5.600x338.jpg?t=1788898865",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941540/a6ab7a19e69f59d741072c089ca7ad9f6bb60814/ss_a6ab7a19e69f59d741072c089ca7ad9f6bb60814.600x338.jpg?t=1788898865",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941540/ss_3bc232192813ab9250abafd627333f1d8bd53bb9.600x338.jpg?t=1788898865",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1941540/ss_8c5af3a1b47337fe9d2f4f48d21975964eb23ccb.600x338.jpg?t=1788898865"
+    ],
+    "store_url": "https://store.steampowered.com/app/1941540",
+    "store": "steam"
+  },
+  "The Talos Principle II": null,
+  "Little Nightmares": {
+    "name": "Little Nightmares",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/bd/d0/dcbdd0e4-7831-6c89-95aa-c3888b3c81a8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "description": "Escape your childhood fears.\n\nFirst available on PC and consoles, the horror adventure tale Little Nightmares is available on mobile!\n Immerse yourself in Little Nightmares, a dark whimsical tale that will confront you with your childhood fears!\nHelp Six escape The Maw – a vast, mysterious vessel inhabited by corrupted souls looking for their next meal.\nAs you progress on your journey, explore the most disturbing dollhouse offering a prison to escape from and a playground full of secrets to discover.\nReconnect with your inner child to unleash your imagination and find the way out!\nLittle Nightmares features a subtle mix of action and puzzle-platformer mechanics rooted in an eerie artistic direction and creepy sound design.\nSneak your way out of the Maw’s dreary maze and run from its corrupted inhabitants to escape your childhood fears. \n\nFEATURES\n\n- Tiptoe your way through a dark and thrilling adventure\n- Rediscover your childhood fears inside a haunting vessel and escape its eerie inhabitants\n- Climb, crawl and hide through nightmarish environments to solve tricky platform puzzles\n- Immerse yourself in the Maw through its creepy sound design\n\nCAREFULLY REDESIGNED FOR MOBILE\n\n- Revamped interface\n- Game Center achievements\n- Compatible with MFi controllers\n\nIf you run into a problem, please contact us at https://playdigious.helpshift.com/hc/en/12-playdigious/ with as much information as possible on the issue.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/8a/f5/b5/8af5b556-a302-71bc-8795-8701e51c1f8c/729c9413-28b5-4276-9a33-59a3b6532282_LN_Screen_i14_3_5.5.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/83/21/61/83216164-a9be-3243-8c97-8a41a68c7d80/bea99737-5d26-409c-a3cf-a5784982c565_LN_Screen_i14_2_5.5.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/9d/4e/84/9d4e842e-0bc9-1e0e-f309-5e50e0168489/5b160f50-ae94-469b-b905-29f6506a8def_LN_Screen_i14_10_5.5.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/6e/4a/fb/6e4afb8b-77d7-cdde-0421-2d519c79d594/70034da1-27dc-4483-be80-b6ee3394d81d_LN_Screen_i14_1_5.5.png/406x228bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/little-nightmares/id1620883955?uo=4",
+    "store": "appstore"
+  },
+  "Warhammer: Age of Sigmar": null
 }
