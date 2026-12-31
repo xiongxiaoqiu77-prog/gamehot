@@ -21692,5 +21692,297 @@
     "store_url": "https://apps.apple.com/us/app/little-nightmares/id1620883955?uo=4",
     "store": "appstore"
   },
-  "Warhammer: Age of Sigmar": null
+  "Warhammer: Age of Sigmar": null,
+  "LEGO Fortnite": {
+    "name": "Fortnite",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/b5/2f/1db52f02-53d4-722e-daa9-e5a80903f333/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "description": "Play and battle with friends in Fortnite. Be the last player standing in Battle Royale, Zero Build, and Blitz, carry your squad to victory in fast-paced Reload, build your own adventures in LEGO® Fortnite, or headline a concert in Fortnite Festival — it's all here.\n\nPlay thousands of free developer-made islands with your friends, including tycoons, deathruns, zombie survival, and more.\n\nDISCLAIMER:\nFortnite can be played on iPhone 11 and newer, iPhone XS and newer, iPhone 12 Mini and newer, iPhone SE 3 and newer, iPad Pro 10.5\" and newer, iPad Air 4th Gen and newer, iPad 10th Gen and newer, iPad Mini 6th Gen and newer.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/f9/cd/0cf9cdf1-1b8f-4757-d808-d810a112a19e/EN_FNBR_44-00_C8S1_Shot_1_iOS_AppStore_Screenshot_iPhone_2868x1320.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/6b/9c/b56b9c6b-a3ad-8187-739c-1eeef07786b2/EN_FNBR_44-00_C8S1_Shot_2_iOS_AppStore_Screenshot_iPhone_2868x1320.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/f3/35/7ff33546-00a5-d605-753f-c5a22e79dd7b/EN_FNBR_44-00_C8S1_Shot_3_iOS_AppStore_Screenshot_iPhone_2868x1320.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/ae/e0/7eaee057-1e70-b277-4087-f5a9000fa098/EN_FNBR_44-00_C8S1_Shot_4_iOS_AppStore_Screenshot_iPhone_2868x1320.jpg/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/fortnite/id6483539426?uo=4",
+    "store": "appstore"
+  },
+  "LEGO Party": null,
+  "LEGO Voyagers": null,
+  "WARDOGS": {
+    "name": "Wardogs Hub: Map & Mortar Calc",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/b0/94/d5b09458-feb8-13cb-4074-5488589fae27/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "description": "Wardogs Hub is the all-in-one companion for WARDOGS: an artillery and mortar calculator on the real maps, live server status, every weapon's stats, the meta tier list, community servers, the gold price and patch notes, in one free app. Built by the team behind wardogshub.gg.\n\nMORTAR & ARTILLERY CALCULATOR ON THE MAP\nTap where your gun is, tap the target, and get a firing solution in mils with range, bearing and height difference. Works for the L81 mortar and the SPH-2, with range rings so you know what you can reach. Manual mode gives you mils straight from a distance when you have no map handy.\n\nIS WARDOGS DOWN? LIVE SERVER STATUS\nSee at a glance whether players are reporting problems right now, how many reports came in over the last 24 hours, what people are hitting (login, server connection, matchmaking, crashes) and the Steam player count. Read what other players are saying, post what you see, and turn on outage alerts so you know before you queue.\n\nEVERY WEAPON, WITH STATS\nBrowse all the weapons by class: assault rifles, SMGs, shotguns, LMGs, marksman and sniper rifles, launchers and more. Prices, unlock levels, fire modes, rate of fire, muzzle velocity and range, each stamped with the patch it was checked on.\n\nTHE META: WEAPON TIER LIST\nOur S to D tier list ranks the weapons on time to kill (TTK) and value for money, with a short reason for every placement, so you know what is worth buying before you spend.\n\nCOMMUNITY SERVERS\nFind a server that suits you by region, language and type, see which ones welcome new players, and get an alert when a new server is listed.\n\nGOLD MARKET\nToday's gold bar price, the change since yesterday and over 7 days, a price chart going back a year, and the live cosmetic offers with what they cost in cash.\n\nNEWS & PATCH NOTES\nUpdates, hotfixes and announcements as they land, each labelled confirmed, reported or unconfirmed so you know how solid it is.\n\nALERTS YOU CHOOSE\nOutages, news and patch notes, new community servers or the daily gold price. Turn on only what you want.\n\nAlso in the app: the Wardogs Hub merch store and a feedback button that goes straight to us. Tell us what to add next.\n\nWardogs Hub is a fan-made app. It is not affiliated with or endorsed by BULKHEAD or Team17. WARDOGS and related names, images and trademarks belong to their respective owners.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/80/64/8e806437-554d-e1da-e98c-b32b91f2bb67/01-home.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/34/fe/2134fe80-90ea-a7f3-c161-945eb6cb0271/02-weapons.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/e3/74/f4e37431-7e3e-7179-0388-c560272d1241/03-weapon.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/85/84/0985842f-8a90-38df-0909-985d5575a365/04-artillery.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/wardogs-hub-map-mortar-calc/id6822101548?uo=4",
+    "store": "appstore"
+  },
+  "Dota 2": {
+    "name": "Armory for DOTA 2",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/ef/93/1f/ef931f9f-6821-e17b-e204-2630d4c5dec5/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    "description": "DOTA 2 Guide app is for you to check game data, watch gallery. You can use it anytime anywhere. \n\nFeatures: \n\n=All Heroes= \n- Stats \n- Abilities \n- Talents\n- Bio \n\n=All Items= \n- Stats \n- Prices \n- Lore \n\n\n\nSUPPORT: \n- Email to: lich0079@gmail.com \n\nLegal Disclaimer: THIS GUIDE IS NOT CREATED, SPONSORED OR ENDORSED BY VALVE CORP. This guide is not an official guide or connected to the game's developer or publisher. All in-game descriptions, characters, locations, imagery and videos of game content are copyright and or trademarked to their respective owners and usage for this game guide falls within fair use guidelines. This guide is intended purely for the love of the game and aid further skill development and exploration of the game.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/a1/92/d0/a192d01a-62eb-a2b7-d912-6c2d5e02271a/tns.gdesrkhq.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/20/f6/ff/20f6ffe3-349b-e0ec-60b4-f3db4fec00c9/tns.xdvjbzam.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/a8/87/da/a887da57-6b9d-364f-5159-5a6cb1970c59/tns.dqupyylo.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/99/ac/bc/99acbce2-5b3b-3c87-8cd4-3cebacda8c30/tns.rrhoesce.png/392x696bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/armory-for-dota-2/id623373024?uo=4",
+    "store": "appstore"
+  },
+  "EA SPORTS FC 27": null,
+  "Assassin’s Creed Black Flag Resynced": null,
+  "MECCHA CHAMELEON": {
+    "name": "MECCHA CHAMELEON",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/163e2a742e5fb8e1f5d1e3a890da98f04ab809d4/header.jpg?t=1789464996",
+    "description": "Paint yourself to blend in! &quot;Meccha Chameleon&quot; is a new-sensation hide-and-seek game where you paint your white body to mimic the stage. Spot, pose, and &quot;artistic skill&quot; are keys to survival. Deceive Seekers with techniques that put chameleons to shame! Supports public matches and streaming.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/6c0a47cc2fba1b160901d1553637a764198bdc98/ss_6c0a47cc2fba1b160901d1553637a764198bdc98.600x338.jpg?t=1789464996",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/0383a711ed93bf8edd848df4b63b331fc44f3ad5/ss_0383a711ed93bf8edd848df4b63b331fc44f3ad5.600x338.jpg?t=1789464996",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/51b0a906d1767b1b5abde623350dec64c6877c93/ss_51b0a906d1767b1b5abde623350dec64c6877c93.600x338.jpg?t=1789464996",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/0a8a562016b13a349349e685f7a4d5a6cbccef3e/ss_0a8a562016b13a349349e685f7a4d5a6cbccef3e.600x338.jpg?t=1789464996"
+    ],
+    "store_url": "https://store.steampowered.com/app/4704690",
+    "store": "steam"
+  },
+  "AION 2": {
+    "name": "Companion for AION 2",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/d6/37/8ad637af-bc20-823d-9db8-afff69e523b8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "description": "Companion for AION 2 is an all-in-one companion app featuring an AI assistant, interactive maps, character inspection, gear optimization, a build planner, class guides, boss timers and progression tracking.\n\nWhether you are looking for an AION 2 interactive map, character armory, build calculator, equipment database or personalized gameplay advice, Companion for AION 2 brings these tools together in one mobile application.\n\nREAL CHARACTER INSPECTION\n\nSearch for AION 2 characters by name, region and server. Explore their combat power, equipment, statistics, skills and Daevanion progression. Link your own character, import equipment into the Build Planner, compare players and track your progression over time.\n\nAI ASSISTANT\n\nGet personalized advice about AION 2 classes, builds, equipment, combat, farming, leveling, PvE and PvP. The AI assistant searches the web for up-to-date information and can adapt its recommendations to your real character.\n\nDiscover what equipment to upgrade, how to improve your build and how to optimize your progression. Try 5 AI questions for free.\n\nBUILD PLANNER\n\nCreate and optimize PvE, PvP and leveling builds for all 8 AION 2 classes. Explore recommended builds, select equipment, skills, Stigmas and specializations. Save your first build for free or unlock unlimited builds with Plus.\n\nINTERACTIVE MAPS\n\nExplore the world of AION 2 with 7 interactive maps and 1,873 points of interest. Discover bosses, resources, quests, collectibles and hidden locations.\n\nPOWERFUL GAME TOOLS\n\nAccess essential tools to improve your gameplay:\n\n- Character search and inspection\n- Equipment comparison\n- Gear optimization\n- Enhancement and socketing simulators\n- Crafting calculator with 382 recipes\n- Broker tax calculator\n- Odyle Energy tracker\n- Boss and event timers\n- Daily and weekly reset schedules\n- Class finder\n\nCLASS GUIDES & CODEX\n\nMaster all 8 AION 2 classes with dedicated PvE and PvP guides, recommended builds, skills, Stigmas and stat priorities.\n\nExplore more than 3,200 item sheets, including weapons, armor, accessories and other equipment. Maps, guides and item sheets are available offline.\n\nCOLLECTIONS & PROGRESSION\n\nTrack your collections, including pets, wings and equipment. Follow your character's progression, identify potential improvements and organize your gameplay objectives.\n\nBOSS & EVENT TIMERS\n\nConsult AION 2 boss and event schedules converted to your local time. Plan your activities and keep track of daily and weekly resets. Community schedules may vary between servers or after maintenance.\n\nUNLOCK PLUS\n\nGet lifetime access to premium features with a single purchase:\n\n- Unlimited AI questions\n- Personalized AI character recommendations\n- Advanced gear optimization\n- Real character build import\n- Player comparison\n- Detailed Daevanion analysis\n- Character progression tracking\n- Unlimited saved builds\n- Unlimited collection tracking\n- Unlimited premium calculator usage\n\nPay once. Lifetime access. No subscription.\n\nAVAILABLE IN 7 LANGUAGES\n\nEnglish, French, German, Spanish, Italian, Portuguese and Korean. Some game data is available in English only.\n\nAn internet connection is required for AI answers, real character data and purchases. Free AI questions are a one-time allowance and do not reset.\n\nDISCLAIMER\n\nCompanion for AION 2 is an independent, unofficial companion application. It is not affiliated with, endorsed or sponsored by NCSOFT.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/94/a9/ae94a934-8602-78a1-d077-4fd42ec9997d/58225b6e-eeef-437e-933d-f42b03e6527a__U00281_U0029.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/8f/13/1b8f13c5-268e-aca1-a8b9-b54dc240af2d/Planificateur_de_builds_aux_accents_dores.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/0c/ae/5c0caea0-c2d1-f473-62da-f4d04922fb75/Explorez_chaque_territoire_fantastique.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/60/dd/7b60dd84-75d7-494c-aed6-31248ea4f5e9/9ca31133-f997-4a84-9583-b7cc5499a829__U00281_U0029.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/companion-for-aion-2/id6840615317?uo=4",
+    "store": "appstore"
+  },
+  "Grand Theft Auto V Enhanced": {
+    "name": "Grand Theft Auto V Enhanced",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+    "description": "Experience entertainment blockbusters Grand Theft Auto V and Grand Theft Auto Online — now upgraded for a new generation with stunning visuals, faster loading, 3D audio, and more, plus exclusive content for GTA Online players.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.600x338.jpg?t=1781187782",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.600x338.jpg?t=1781187782",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/f2e70b5823510daa062293ff0b03821e1dee2d37/ss_f2e70b5823510daa062293ff0b03821e1dee2d37.600x338.jpg?t=1781187782",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/6959cc5d64cce82cb68a27457cfa46fb4d50f897/ss_6959cc5d64cce82cb68a27457cfa46fb4d50f897.600x338.jpg?t=1781187782"
+    ],
+    "store_url": "https://store.steampowered.com/app/3240220",
+    "store": "steam"
+  },
+  "The Binding of Isaac: Rebirth": {
+    "name": "The Binding of Isaac: Rebirth",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/a7/1c/95/a71c95f3-76f7-aed9-e873-29eff9ec7fbc/AppIcon-iOS-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg",
+    "description": "\"When Isaac’s mother starts hearing the voice of God demanding a sacrifice be made to prove her faith, Isaac escapes into the basement, where he faces droves of deranged enemies, lost brothers and sisters, his fears and eventually his mother.\n\nGameplay\nThe Binding of Isaac: Rebirth is the randomly generated action RPG shooter that started the new roguelike era. Following Isaac on his journey, players will find bizarre treasures that change Isaac’s form, giving him superhuman abilities and enabling him to battle droves of mysterious creatures, discover secrets and fight his way to safety.\n\nKey Features:\nOver 500 hours of gameplay\n4 BILLION Seeded runs!\n20 Challenge runs\n450+ items\nIntegrated controller support for popular control pads\nAnalog directional movement and speed\nTons of feature film-quality animated endings\nOver 100 specialized seeds\n2-player local co-op\nOver 100 co-op characters\nDynamic lighting, visual effects and art direction\nMultiple Save slots\nPoop physics!\nA bunch of achievements\nThe ultimate roguelike\n\nUber secrets including:\n10 Playable Characters\n100+ enemies\nOver 50 bosses\nMystic Runes\nUpgradeable shops\nRooms FULL OF POOP!\"",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/0c/22/76/0c2276c9-33f7-c8fc-0225-8564b6639f4e/3c47b115-1fe6-47af-a246-c8f70f3379e3_iOSsac_Screen01.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/2d/41/61/2d4161a7-22f0-fe69-a7ac-8ef9b1f84324/45bf2c32-791f-4c16-800b-6b212b11e103_iOSsac_Screen02.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/ad/ab/03/adab03c6-40b0-71db-5170-c474577fb68b/f8f6c720-6e2a-451e-b205-d8f83f1b96f8_iOSsac_Screen03.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/9e/1a/4b/9e1a4b3d-5c77-b70e-fe4c-10551e5ca862/f9ff51dd-b4c1-4564-b410-e8a22cb1d381_iOSsac_Screen04.png/406x228bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/the-binding-of-isaac-rebirth/id1069549814?uo=4",
+    "store": "appstore"
+  },
+  "Megabonk": {
+    "name": "Megabonk",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/d06cb39a82a703e42541085fc61b42d80904b3f8/header.jpg?t=1797631950",
+    "description": "Smash your way through endless waves of enemies and grow absurdly powerful! Grab loot, level up, unlock characters and upgrade to create unique and crazy builds as you fend off hordes of creatures!",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/ce4d8d24a3731a91490ab92b8687f07314c600b9/ss_ce4d8d24a3731a91490ab92b8687f07314c600b9.600x338.jpg?t=1797631950",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/9ecc4f12f9031e38e546e80416c98eab310dea8b/ss_9ecc4f12f9031e38e546e80416c98eab310dea8b.600x338.jpg?t=1797631950",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/b1e906ba6bbac4b9017fb786a1b2d88ec3b41578/ss_b1e906ba6bbac4b9017fb786a1b2d88ec3b41578.600x338.jpg?t=1797631950",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/3cb8c4f7ded582a7a26f483de08bbd4f91eea2bc/ss_3cb8c4f7ded582a7a26f483de08bbd4f91eea2bc.600x338.jpg?t=1797631950"
+    ],
+    "store_url": "https://store.steampowered.com/app/3405340",
+    "store": "steam"
+  },
+  "STAR WARS: Galactic Racer": {
+    "name": "STAR WARS: Galactic Racer™",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/97215eb609882139ce6a28419116be23fcf5ac86/header.jpg?t=1797866947",
+    "description": "STAR WARS: Galactic Racer™ is a ​runs-based, ​high-stakes reinvention of racing born in the lawless Outer Rim. With the Empire gone and the galaxy rebuilding, the Galactic League is created: an underground, unsanctioned circuit where syndicates bankroll chaos and champions are forged.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/678c46e3c0b0f82e3af8b0e901b8434057a36966/ss_678c46e3c0b0f82e3af8b0e901b8434057a36966.600x338.jpg?t=1797866947",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/a4730f74ffd9a95e2db6789ba0ebec7b32bac531/ss_a4730f74ffd9a95e2db6789ba0ebec7b32bac531.600x338.jpg?t=1797866947",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/b17162ee3e49e49450b532612e8326cc43d1cceb/ss_b17162ee3e49e49450b532612e8326cc43d1cceb.600x338.jpg?t=1797866947",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/adcaebfacfac26dff5790acb41fee8ca1ad9d1bb/ss_adcaebfacfac26dff5790acb41fee8ca1ad9d1bb.600x338.jpg?t=1797866947"
+    ],
+    "store_url": "https://store.steampowered.com/app/4078430",
+    "store": "steam"
+  },
+  "Path of Exile 2": {
+    "name": "Path of Exile 2",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1797984923",
+    "description": "Path of Exile 2 is a next generation Action RPG from Grinding Gear Games, featuring co-op for up to six players. Set years after the original Path of Exile, you will return to the dark world of Wraeclast and seek to end the corruption that is spreading.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/29a8f70e50291aa9fab22a51ec8334f3eedeb267/ss_29a8f70e50291aa9fab22a51ec8334f3eedeb267.600x338.jpg?t=1797984923",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/31cafb888d499f04022bf47c6bb6ae879ed139ae/ss_31cafb888d499f04022bf47c6bb6ae879ed139ae.600x338.jpg?t=1797984923",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/e91a68cabd08ce676bb1a554a0205ac8b0ca6221/ss_e91a68cabd08ce676bb1a554a0205ac8b0ca6221.600x338.jpg?t=1797984923",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/f4676d0b868f78aef63d15833a1d96afc76dc8d2/ss_f4676d0b868f78aef63d15833a1d96afc76dc8d2.600x338.jpg?t=1797984923"
+    ],
+    "store_url": "https://store.steampowered.com/app/2694490",
+    "store": "steam"
+  },
+  "Forza Horizon 5": {
+    "name": "Forza Horizon 5",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg?t=1788546569",
+    "description": "Explore the vibrant open world landscapes of Mexico with limitless, fun driving action in the world’s greatest cars.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_cf56e25a0290556ba83229eb0ab370d10be0407c.600x338.jpg?t=1788546569",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_00f0090174380eeaf8753bd3d1028b6772c3aebf.600x338.jpg?t=1788546569",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_b65236b365315ebb6da6114ce42cd74b59cab3c8.600x338.jpg?t=1788546569",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_0a13a7ccd38e7c3e6a5f1720050732833b53b6a8.600x338.jpg?t=1788546569"
+    ],
+    "store_url": "https://store.steampowered.com/app/1551360",
+    "store": "steam"
+  },
+  "EA SPORTS FC 26": null,
+  "Assetto Corsa": {
+    "name": "Assetto Corsa",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244210/header.jpg?t=1793288663",
+    "description": "Assetto Corsa v1.16 introduces the new &quot;Laguna Seca&quot; laser-scanned track, 7 new cars among which the eagerly awaited Alfa Romeo Giulia Quadrifoglio! Check the changelog for further info!",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244210/ss_cc532907a14b12117825c609b9c941768ce87e51.600x338.jpg?t=1793288663",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244210/ss_b97afb7a10ad6455c01d0e2a191e105007cf7504.600x338.jpg?t=1793288663",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244210/ss_131963607a54afaf64688397d9742af37149148d.600x338.jpg?t=1793288663",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244210/ss_276544bf9b71fe701254f1d065e97c0be74f65e2.600x338.jpg?t=1793288663"
+    ],
+    "store_url": "https://store.steampowered.com/app/244210",
+    "store": "steam"
+  },
+  "VTOL VR": {
+    "name": "VTOL VR",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/667970/header.jpg?t=1786041518",
+    "description": "VTOL VR is a near-futuristic combat flight game built for Virtual Reality. Pilot advanced multi-role jets, using your hands to flip switches, press buttons, and manipulate the virtual flight controls.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/667970/ss_853f753c2b8ea8b75335a91e3a0b95364bac3fe9.600x338.jpg?t=1786041518",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/667970/ss_9b2215e24860c0ae2d0b601e1661c5ec6ddbf62d.600x338.jpg?t=1786041518",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/667970/ss_68d2d960754b6b36b16b68d8adf3bb3482ba08c5.600x338.jpg?t=1786041518",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/667970/ss_8c02ce5f6ea124a250a03b2b4ea1933367ab4c1c.600x338.jpg?t=1786041518"
+    ],
+    "store_url": "https://store.steampowered.com/app/667970",
+    "store": "steam"
+  },
+  "BONELAB": {
+    "name": "BONELAB",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592190/header.jpg?t=1672959398",
+    "description": "BONELAB is an experimental physics action game. Explore a mysterious lab filled with weapons, enemies, challenges and secrets. Escape your reality, or wreak havoc. No wrong answers.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592190/ss_b269d1801b5f8d7e6c1dac62b3066c87692df2c1.600x338.jpg?t=1672959398",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592190/ss_444851cf308ece25a5a81c575d62aa971dc6985f.600x338.jpg?t=1672959398",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592190/ss_294edcd9127d27756a66971eee601419112cf788.600x338.jpg?t=1672959398",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592190/ss_0eae5108f110988324875c3f76020077d52b624d.600x338.jpg?t=1672959398"
+    ],
+    "store_url": "https://store.steampowered.com/app/1592190",
+    "store": "steam"
+  },
+  "The Elder Scrolls V: Skyrim VR": {
+    "name": "The Elder Scrolls V: Skyrim VR",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/611670/header.jpg?t=1564002443",
+    "description": "A true, full-length open-world game for VR has arrived from Bethesda Game Studios. Skyrim VR reimagines the complete epic fantasy masterpiece with an unparalleled sense of scale, depth, and immersion. Skyrim VR also includes all official add-ons.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/611670/ss_8439fefb3f8efdefae1dfb47aabba1c0ae616ef4.600x338.jpg?t=1564002443",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/611670/ss_3737964d741715847d62317e6598c86847cb1cfa.600x338.jpg?t=1564002443",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/611670/ss_5a9d0f4c3a98873de13e64934e6bf46058aabb25.600x338.jpg?t=1564002443",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/611670/ss_d3fac3f1b058881c7f208cfd8bd53a04e39837c9.600x338.jpg?t=1564002443"
+    ],
+    "store_url": "https://store.steampowered.com/app/611670",
+    "store": "steam"
+  },
+  "Blade and Sorcery": {
+    "name": "Blade and Sorcery",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629730/1ca46516d0d085ac43a2ca0dcb10d0073007fb03/header.jpg?t=1796385007",
+    "description": "Blade &amp; Sorcery is a built-for-VR medieval fantasy with full physics driven melee, ranged and magic combat. Become a powerful warrior, ranger or sorcerer and devastate your enemies.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629730/ss_89659fd0322740ebd0b28d8d262429987a141886.600x338.jpg?t=1796385007",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629730/ss_5d241a6573de42453029c4dbb06130e7d69734bc.600x338.jpg?t=1796385007",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629730/ss_770e551e122f18aa83f9a2daaf169419b8e4d4d8.600x338.jpg?t=1796385007",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629730/ss_6ee6ee99ee263fe0b47d1032a2ffb79c04920f94.600x338.jpg?t=1796385007"
+    ],
+    "store_url": "https://store.steampowered.com/app/629730",
+    "store": "steam"
+  },
+  "Hot Dogs, Horseshoes & Hand Grenades": {
+    "name": "Hot Dogs, Horseshoes & Hand Grenades",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/450540/header.jpg?t=1789742968",
+    "description": "Do you like hot dogs? How about horseshoes? Hand grenades? (everyone likes hand grenades) Anyway, we've got all that, and guns. SO MANY GUNS. So if you like ordnance, meat, and far too many groan-worthy puns, this is the VR sandbox game for you.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/450540/ss_27f20e0577c2ad0ef97711e994268af2e96e20b4.600x338.jpg?t=1789742968",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/450540/ss_d8b7fe121c2fbe3e437e059c729930f1ed4c9ca5.600x338.jpg?t=1789742968",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/450540/ss_db1174f48cb7f622f3c1263353c1414693827109.600x338.jpg?t=1789742968",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/450540/ss_d6b24c9edf607907c9e380a997e28f2d7f15f1fe.600x338.jpg?t=1789742968"
+    ],
+    "store_url": "https://store.steampowered.com/app/450540",
+    "store": "steam"
+  },
+  "Shift At Midnight Multiplayer": {
+    "name": "Shift At Midnight Multiplayer Demo",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4050060/90ea350774a569efde303522f7d377514fdc104d/header.jpg?t=1783688599",
+    "description": "An online co-op detective horror for up to 3 players. Work together across randomly generated shifts to investigate your customers, as some are only pretending to be human. Make one mistake, and you’ll be forced to board up, set traps, and hide.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4050060/4b245b01f544a3ec101ffb5159e6330b5d2650c2/ss_4b245b01f544a3ec101ffb5159e6330b5d2650c2.600x338.jpg?t=1783688599",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4050060/1c62449628755efbfd72771d8864b3d94975ddb2/ss_1c62449628755efbfd72771d8864b3d94975ddb2.600x338.jpg?t=1783688599",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4050060/96c8fbdfc9efd6fa203febc03ab1c3f77957c544/ss_96c8fbdfc9efd6fa203febc03ab1c3f77957c544.600x338.jpg?t=1783688599",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4050060/707d82dfd9568894e23eb7d7418887ce30208123/ss_707d82dfd9568894e23eb7d7418887ce30208123.600x338.jpg?t=1783688599"
+    ],
+    "store_url": "https://store.steampowered.com/app/4050060",
+    "store": "steam"
+  },
+  "Nomad Drive": {
+    "name": "Nomad Drive",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2223980/433d5727162af686f0e7d56de539f8476fb0cf0e/header.jpg?t=1793667805",
+    "description": "Repair your rundown RV and hit the road solo or in 1–4 player co-op through a procedurally generated post-apocalyptic world. Gather resources, customize your RV, and survive as long as you can.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2223980/f6686d6e7fd58b01421aa4d14249e34dff821f49/ss_f6686d6e7fd58b01421aa4d14249e34dff821f49.600x338.jpg?t=1793667805",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2223980/065daa3ff81133216babef99d991b4eb1cf92d40/ss_065daa3ff81133216babef99d991b4eb1cf92d40.600x338.jpg?t=1793667805",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2223980/b7b4a5a85b2e58cf6a854f56161e546f0646f4bf/ss_b7b4a5a85b2e58cf6a854f56161e546f0646f4bf.600x338.jpg?t=1793667805",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2223980/25508f88a4b4a8c131d6d3c719cc558fe142a60a/ss_25508f88a4b4a8c131d6d3c719cc558fe142a60a.600x338.jpg?t=1793667805"
+    ],
+    "store_url": "https://store.steampowered.com/app/2223980",
+    "store": "steam"
+  },
+  "IRON NEST: Heavy Turret Simulator": {
+    "name": "IRON NEST: Heavy Turret Simulator",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950790/c55858080aa70b6d820b80e3a89c1605caaa32f7/header_alt_assets_2.jpg?t=1797588828",
+    "description": "IRON NEST is a brutal dieselpunk heavy-artillery game where you dominate the battlefield through a colossal war machine. Take map measurements based on the received coordinates, strain the hydraulics, and gunlay the cannons to unleash devastating blows ⟹ Will you obey High Command, Operator?",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950790/be3e941061112698ad333230e045b1be84e32235/ss_be3e941061112698ad333230e045b1be84e32235.600x338.jpg?t=1797588828",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950790/40d186452e7d1baf038ea858719f73f8542539e8/ss_40d186452e7d1baf038ea858719f73f8542539e8.600x338.jpg?t=1797588828",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950790/c27067644522be8b011bbad116f31cb177392a7c/ss_c27067644522be8b011bbad116f31cb177392a7c.600x338.jpg?t=1797588828",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950790/9cc17a0ae638e8da7e65d461191c6fda9d14a3a0/ss_9cc17a0ae638e8da7e65d461191c6fda9d14a3a0.600x338.jpg?t=1797588828"
+    ],
+    "store_url": "https://store.steampowered.com/app/2950790",
+    "store": "steam"
+  },
+  "Find The Needle": null,
+  "Soundpad": {
+    "name": "SoundPad: Sampler & DAW",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/04/f6/3f04f6f3-9541-965e-2b24-9348199fbc27/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
+    "description": "Your keyboard just became every instrument you've ever wanted.\n\nConnect a MIDI keyboard by USB or Bluetooth and SoundPad's custom-built audio engine turns your iPhone into a sound module: play grand pianos, vintage synths, strings, and drum kits with instant response — sustain pedal, pitch bend, and velocity included. Plug into a USB keyboard and your sound even plays out through the keyboard's own speakers. No laptop. No interface. Just plug in and play.\n\nAnd when inspiration hits, everything you need to finish the track is already in your pocket.\n\nPLAY\n• Ultra-responsive keys, 16 velocity-sensitive drum pads, and Note Repeat for rolls\n• Load SoundFonts (SF2) — thousands of free instruments available online, plus a built-in store with ready-to-play packs\n• Turn any recording or audio file into a playable instrument\n• Scale lock so every note you hit is in key\n\nCREATE\n• Starter Ideas: pick a genre, get a full groove in one tap — then make it yours\n• Record your performance straight into the sequencer, with metronome and count-in\n• Piano roll editor: tap to place notes, quantize, humanize\n• Classic step sequencer with swing for instant drum patterns\n• Song Builder turns your groove into a complete arrangement\n• Record vocals and live audio over your beat, multitrack style\n\nMIX\n• A real studio mixer: a fader for every channel, mute, solo, pan\n• Per-channel EQ, reverb, delay, filter, drive, lo-fi, and compressor\n• FX send buses and a master strip with limiter and bus compressor\n\nFINISH\n• Export your mix to WAV, MP3, or AIFF — or bounce individual stems\n• Share your track anywhere, straight from the app\n• Everything works offline; your music lives on your device\n\nFOR HARDWARE LOVERS\n• Drive external synths with MIDI out and program changes\n• Map your keyboard's knobs and faders with MIDI Learn\n• Adjustable latency for the tightest possible feel\n\nONE PRICE. YOURS FOREVER.\nSoundPad Pro is a single one-time purchase — no subscription, ever. Unlock all 16 channels, unlimited projects, unlimited FX, stem export, and the full keyboard engine. Start free and upgrade when you're ready.\n\nWhether you're sketching your first beat on the bus or driving a stage keyboard from your phone, SoundPad is the fastest way from idea to finished track.\n\nPlug in. Press record. Make something.",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/65/00/f76500e5-316c-7aff-70c9-fc2d0f981e6a/06_program_rhythms_iOS_1242x2688.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/ec/e5/4eece50e-79c4-e4fe-f0b6-4975371728af/03_start_creating_iOS_1242x2688.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/ae/47/03ae4742-e77e-e624-d11c-0c44ef5a8ccc/05_edit_every_note_iOS_1242x2688.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/99/c9/4099c90c-7196-d81f-486f-c1f6a8979275/07_mix_export_iOS_1242x2688.png/320x480bb.jpg"
+    ],
+    "store_url": "https://apps.apple.com/us/app/soundpad-sampler-daw/id6788076455?uo=4",
+    "store": "appstore"
+  },
+  "Half Sword": {
+    "name": "Half Sword",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397300/54d7f7be1eb9e289186fab6132dc668c3644f826/header.jpg?t=1795706028",
+    "description": "Half Sword is a physics-based medieval combat simulator featuring historically accurate XV-century arms and armor. We are not afraid to show the brutal nature of medieval combat with in-depth blood and gore features.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397300/ss_fbdca9f9e0fb1050c1a782acfe83f4f2a627376b.600x338.jpg?t=1795706028",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397300/705588e3602d0750571bb7c3f670201361ea0a90/ss_705588e3602d0750571bb7c3f670201361ea0a90.600x338.jpg?t=1795706028",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397300/728efec1335bb1c79097104d049fa1c9eac5aa89/ss_728efec1335bb1c79097104d049fa1c9eac5aa89.600x338.jpg?t=1795706028",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2397300/fd11ed9e8c86c3eb2c49463de66cb2fb95881d6d/ss_fd11ed9e8c86c3eb2c49463de66cb2fb95881d6d.600x338.jpg?t=1795706028"
+    ],
+    "store_url": "https://store.steampowered.com/app/2397300",
+    "store": "steam"
+  }
 }
