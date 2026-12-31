@@ -21984,5 +21984,31 @@
     ],
     "store_url": "https://store.steampowered.com/app/2397300",
     "store": "steam"
+  },
+  "Dreams on a Pillow": {
+    "name": "Dreams on a Pillow",
+    "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4438850/df76776a2348b18aed132db778ac215e5abcd41d/header.jpg?t=1790601050",
+    "description": "From an award winning game designer, Dreams on a Pillow is a folk tale based on the true events of the 1948 Nakba. Play as Khadra, a young woman fleeing a massacre in this stealth-puzzle adventure game. From Palestine to Lebanon, join her journey as she endures invasion and perceptual distortion.",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4438850/825ca63ffb95285bb25e263fd512f6680b09121e/ss_825ca63ffb95285bb25e263fd512f6680b09121e.600x338.jpg?t=1790601050",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4438850/2d8aeb33118c571c143b23bf676c637eaad28475/ss_2d8aeb33118c571c143b23bf676c637eaad28475.600x338.jpg?t=1790601050",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4438850/56db3ccca71c9a3e5db857c24c5ecadd758fbe84/ss_56db3ccca71c9a3e5db857c24c5ecadd758fbe84.600x338.jpg?t=1790601050",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4438850/d78e52be49480cf25f84054e2906c603b69aa2e9/ss_d78e52be49480cf25f84054e2906c603b69aa2e9.600x338.jpg?t=1790601050"
+    ],
+    "store_url": "https://store.steampowered.com/app/4438850",
+    "store": "steam"
+  },
+  "Liyla and the Shadows of War": {
+    "name": "Liyla and The Shadows of War",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/bb/63/fb/bb63fb8d-cbbd-aba1-d242-6deea6843b63/mzl.vwtdkjqk.png/512x512bb.jpg",
+    "description": "Liyla and the shadows of war is a game  based on actual events, it tells a story of little girl lives a war zone.\n\nDescription\n\nWhen you live in war zone and death is hunting everyone, things will look different and choices become harder. Face your fate in an unjust war to survive with your family from the shadows of war. \n \nTime is running against you, your family is in danger and there is nowhere to hide or to do but to get them out of home through a hero journey to a safer place. \n \nShooting and bombing everywhere and it will hunt you unless you make fast decisions as you progress through different events where death is inevitable. These events are real and they will make you choose the hard way. Live or die!​ \n\nFeatures \nA story based on Actual events.\nWitness the actual events of war from different point of view.\nEmotional experience that will touch your heart.\nProvoke different feelings in a short space of time.\nExplore amazing atmosphere.\nChallenging decision, events and puzzles awaiting for you.\nEpic music and Sound effects.​",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/31/ab/0e/31ab0e7f-8c05-62b3-14e0-a916c0e13178/pr_source.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/5c/89/8b/5c898b7f-3506-96bc-3f4e-dff300bd351b/mzl.zwbyyzos.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple111/v4/7f/30/f5/7f30f5ef-7180-e50b-93a6-5c92427a3a80/mzl.bhqaqpgv.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple111/v4/f9/cd/1c/f9cd1c2c-77ff-61f0-8da8-2f5e6dcf9dc2/mzl.tgglstcw.png/406x228bb.png"
+    ],
+    "store_url": "https://apps.apple.com/us/app/liyla-and-the-shadows-of-war/id1100839270?uo=4",
+    "store": "appstore"
   }
 }
